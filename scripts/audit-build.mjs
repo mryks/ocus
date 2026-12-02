@@ -28,6 +28,7 @@ for (const module of catalog.modules) for (const pkg of module.packages) for (co
 }
 for (const file of files) {
   if (/(?:^|[\\/])(?:modul|private|reports)(?:[\\/]|$)/.test(file)) throw Error(`Bahan internal ditemukan dalam build: ${file}`)
+  if (/(?:^|[\\/])\.wrangler(?:[\\/]|$)/.test(file)) throw Error(`File sementara server uji ditemukan dalam build: ${file}`)
   if ((/\.(pdf|docx|xlsx|pptx)$/i.test(file) || file.startsWith(path.normalize(`${directory}/assets/content/`))) && !allowedAssets.has(path.normalize(file))) throw Error(`Asset tanpa rujukan paket disetujui ditemukan dalam build: ${file}`)
   if (/\.(js|html|json)$/.test(file)) {
     const text = await readFile(file, 'utf8')

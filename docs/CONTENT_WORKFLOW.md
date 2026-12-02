@@ -1,5 +1,13 @@
 # Workflow bahan dan konten
 
+## Batch tambahan Jopin
+
+Permintaan pembaruan serta keputusan pengguna tercatat pada `content/private/pedo-utm/jopin-2024/user-decisions.json`. Laporan62entri dan22kandidat ada di `reports/pedo-utm-jopin-2024-review.md`. Bank terbaru Pedo76 mempertahankan54soal lama, ditambah17target baru dan5pemulihan ID lama. P036 dan catatanB9 tetap review; catatanB9 tidak mengganti P110 secara otomatis. Nomor P120–P138 disimpan sebagai overlay, tidak dipakai ulang.
+
+Jangan menjalankan pipeline batch awal untuk menimpa versi terbaru. Mulai pembaruan berikutnya dengan scanner incremental, baseline katalog terbaru, ledger batch terdahulu dan keputusan pengguna; tambah provenance tanpa membatalkan keputusan skip. Catatan hafalan dapat dikonversi bila target dan jawabannya jelas serta terverifikasi, dengan asal pengecoh dicatat privat. Fragmen diagnosis/terapi tanpa konteks tetap ditahan.
+
+Riwayat rilis publik pada `src/content/release-history.json` hanya memuat snapshot soal yang sudah disetujui/terbit. Validator memeriksa hash dan melarang perubahan isi pada ID historis. API memulihkan versi lama melalui daftar ID per versi; snapshot tidak dipakai sebagai bank kedua. Thread review yang kemudian masuk katalog tetap tersimpan dan ditandai active berdasarkan ID. `replacesQuestionId` hanya untuk konflik yang secara eksplisit terkait wakil latihan; penerbitan pengelola mengganti satu varian dan mengarsipkan jawaban sebelumnya. Jangan menyalin snapshot katalog runtime ke katalog statis atau menghapus keputusan D1.
+
 ## Tinjauan publik dan aktivasi pengelola
 
 Instruksi pengguna terbaru mengizinkan soal GSM dan Pedo yang ditahan atau dilewati ditampilkan terpisah untuk meminta usulan jawaban publik. Proyeksi khusus `src/content/question-review.json` memuat 58 kelompok GSM dan 52 kelompok Pedo, tanpa kunci kurasi, catatan internal, atau PDF sumber. Fragmen tanpa konteks yang memadai dan gambar esensial yang hilang tetap ditahan lokal. Kode alias tetap ditampilkan bersama; tidak dibuat nomor baru.

@@ -2,7 +2,8 @@ import { test, expect, type Page } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import { readFile, mkdir } from 'node:fs/promises'
 import rawCatalog from '../../src/content/catalog.json' with { type: 'json' }
-import { catalogSchema } from '../../src/domain/content'
+import { catalogSchema, questionsAtVersion } from '../../src/domain/content'
+import releaseHistory from '../../src/content/release-history.json' with { type: 'json' }
 import type { Session } from '../../src/domain/session'
 import { reviewDetailSchema, reviewIndexSchema } from '../../src/domain/question-review'
 
@@ -215,4 +216,26 @@ test('public review separates modules, loads source images and protects publishi
   const rejected = await request.post(apiPath(`/api/admin/review/questions/${pictureQuestion.id}/activate`), { headers: { Authorization: `Bearer ${token}` }, data: {} })
   expect(rejected.status()).toBe(400)
   expect((await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze()).violations).toEqual([])
+})
+
+test('Pedo Jopin release retains version54 and exposes both held cases without activating their keys', async ({ page, request }, info) => {
+  const pedo = catalog.modules.find(m => m.title === 'Pedo utm')!, bank = pedo.packages[0]
+  expect(bank.questions).toHaveLength(76)
+  expect(bank.questions.some(q => q.id === 'pedo-utm-q0036')).toBe(false)
+  const old = releaseHistory.modules.find(m => m.id === pedo.id)!.packages[0]
+  expect(questionsAtVersion(bank, old.contentVersion)).toEqual(old.questions)
+  expect(bank.questions.find(q => q.id === 'pedo-utm-q0110')).toEqual(old.questions.find(q => q.id === 'pedo-utm-q0110'))
+  const index = reviewIndexSchema.parse(await (await request.get(apiPath('/api/review'))).json())
+  const reviewed = index.modules.find(m => m.id === pedo.id)!
+  expect(reviewed.questions.find(q => q.code === 'P036')?.active).toBe(false)
+  const conflict = reviewed.questions.find(q => q.code === 'P110 / B9')!
+  expect(conflict.active).toBe(false)
+  await page.goto(appPath(`/question-review/${pedo.id}/${conflict.id}`))
+  await expect(page.getByRole('heading', { name: 'P110 / B9', exact: true })).toBeVisible()
+  await expect(page.getByLabel('Your answer (required)', { exact: true })).toBeVisible()
+  expect((await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze()).violations).toEqual([])
+  await page.screenshot({ path: `reports/visual/${info.project.name}-jopin-held-production.png`, fullPage: true })
+  await page.goto(appPath(`/question-review/${pedo.id}/pedo-utm-q0001`))
+  await expect(page.getByRole('heading', { name: 'Published answer', exact: true })).toBeVisible()
+  for (const code of ['P001', 'P004', 'P021', 'P072', 'P106']) expect(reviewed.questions.find(q => q.code === code)?.active).toBe(true)
 })

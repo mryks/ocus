@@ -118,6 +118,19 @@ async function drafts(root: string) {
 }
 export async function checkCatalog(root: string, input?: unknown): Promise<Catalog> {
   const catalog = catalogSchema.parse(input ?? JSON.parse(await readFile(path.join(root, 'src/content/catalog.json'), 'utf8')))
+  const historyFile = path.join(root, 'src/content/release-history.json')
+  if (await exists(historyFile)) {
+    const history = z.strictObject({ schemaVersion: z.literal(1), modules: z.array(moduleSchema) }).parse(JSON.parse(await readFile(historyFile, 'utf8')))
+    for (const previous of history.modules) for (const pkg of previous.packages) {
+      if (pkg.approval.status !== 'approved' || contentHash(previous, pkg) !== pkg.contentVersion) throw Error('Riwayat rilis publik tidak valid')
+      const current = catalog.modules.find(m => m.id === previous.id)?.packages.find(p => p.id === pkg.id)
+      if (!current) throw Error('Paket riwayat tidak cocok dengan katalog')
+      for (const q of pkg.questions) {
+        const same = current.questions.find(item => item.id === q.id)
+        if (same && JSON.stringify(same) !== JSON.stringify(q)) throw Error('Isi ID soal historis berubah; gunakan identitas versi baru')
+      }
+    }
+  }
   for (const module of catalog.modules) for (const pkg of module.packages) {
     if (contentHash(module, pkg) !== pkg.contentVersion) throw new Error(`Versi paket ${module.title}/${pkg.title} tidak sesuai isinya. Validasi dan persetujuan ulang diperlukan.`)
     for (const question of pkg.questions) for (const block of [...question.blocks, ...question.explanation]) {

@@ -95,6 +95,8 @@ def main():
     # A newly confirmed duplicate retires its code without assigning that code elsewhere.
     active_anchors = {group['anchor'] for group in groups}
     for prior in registry['records']:
+        if prior.get('externalBatch'):
+            continue  # Incremental overlays own these codes; this historical assembly must not retire them.
         if prior['anchor'] not in active_anchors:
             destination = next((group for group in result if prior['anchor'] in group['members']), None)
             assert destination, 'Retired registry entry has no explicit alias'

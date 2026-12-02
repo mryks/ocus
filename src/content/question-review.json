@@ -4304,6 +4304,25 @@
             "originalNumber": "46"
           },
           "version": "4cd503c49aba0494727252de6f687c4f64ab9afffb8b6f716100446ff76fa05e"
+        },
+        {
+          "id": "pedo-utm-p110-jopin-review",
+          "code": "P110 / B9",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Hasil tes sondasi dan kloretil negatif. Diagnosis dalam catatan adalah karies mencapai pulpa nonvital. Apakah tindakan yang sesuai?"
+            }
+          ],
+          "options": [],
+          "issue": "wording-review",
+          "source": {
+            "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+            "location": "Kelompok B, halaman PDF 1",
+            "originalNumber": "9"
+          },
+          "replacesQuestionId": "pedo-utm-q0110",
+          "version": "27f12db665b478285c6067c89d6363cb2746b68e8f016923ccad70c5696c0ed1"
         }
       ]
     }

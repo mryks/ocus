@@ -54,11 +54,25 @@ def main():
         module['questions'].append(question)
         edits.append({'code': question['code'], 'before': original['blocks'], 'after': blocks})
     modules = list(by_module.values())
+    overlay_path = PRIVATE / 'jopin-review-overlay.json'
+    if overlay_path.exists():
+        for item in json.loads(overlay_path.read_text(encoding='utf-8'))['questions']:
+            module = by_module[item['moduleId']]
+            original = item['question']
+            question = {key: copy.deepcopy(original[key]) for key in ['id', 'code', 'blocks', 'options', 'issue', 'source']}
+            if 'replacesQuestionId' in original:
+                question['replacesQuestionId'] = original['replacesQuestionId']
+            actual_source = (ROOT / 'modul' / module['title'] / question['source']['file']).resolve()
+            assert actual_source.is_relative_to((ROOT / 'modul' / module['title']).resolve()) and actual_source.is_file()
+            question['version'] = digest(question)
+            assert question['id'] not in {q['id'] for q in module['questions']}
+            module['questions'].append(question)
     catalog = {'schemaVersion': 1, 'modules': modules}
     practice = json.loads((ROOT / 'src/content/catalog.json').read_text(encoding='utf-8'))
     active_ids = {q['id'] for m in practice['modules'] for p in m['packages'] for q in p['questions']}
     questions = [q for m in modules for q in m['questions']]
-    assert not active_ids.intersection(q['id'] for q in questions)
+    # Published entries retain their discussion identity and suggestions; the API marks them active.
+    promoted = active_ids.intersection(q['id'] for q in questions)
     assert len({q['id'] for q in questions}) == len(questions)
     for asset in pedo['assets']:
         src = (ROOT / asset['stagingPath']).resolve()
@@ -73,7 +87,7 @@ def main():
     summary = {'purpose': 'Public feedback, not approved practice questions', 'modules': {m['title']: len(m['questions']) for m in modules},
                'images': len(pedo['assets']), 'questionCatalogHash': digest(catalog),
                'authorization': 'User requested skipped and held questions for GSM and Pedo separately, public suggestions, and direct activation only after an administrator decision. All Pedo images explicitly authorized.',
-               'excluded': {'GSM': gsm.get('summary'), 'Pedo': pedo.get('exclusions')}, 'sourceKeysExported': 0}
+               'excluded': {'GSM': gsm.get('summary'), 'Pedo': pedo.get('exclusions')}, 'promotedQuestionIds': sorted(promoted), 'sourceKeysExported': 0}
     (PRIVATE / 'publication-projection.json').write_text(json.dumps(summary, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps({key: summary[key] for key in ['modules', 'images', 'questionCatalogHash', 'sourceKeysExported']}, ensure_ascii=False))
 

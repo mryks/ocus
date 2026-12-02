@@ -1,12 +1,12 @@
 import { handleComplaints, type ReportingEnv } from './complaints.ts'
-import type { Catalog } from '../src/domain/content.ts'
+import type { Catalog, LearningModule } from '../src/domain/content.ts'
 import type { ReviewCatalog } from '../src/domain/question-review.ts'
 import { createRuntimeCatalogLoader } from './runtime-catalog.ts'
 import { handleQuestionReview, reviewMethod } from './question-review.ts'
 
 export type SiteAsset = { body: string; type: string; cache: string }
-export function createApiHandler(catalog: Catalog, reviewCatalog: ReviewCatalog = { schemaVersion: 1, modules: [] }) {
-  const load = createRuntimeCatalogLoader(catalog)
+export function createApiHandler(catalog: Catalog, reviewCatalog: ReviewCatalog = { schemaVersion: 1, modules: [] }, releaseHistory: LearningModule[] = []) {
+  const load = createRuntimeCatalogLoader(catalog, reviewCatalog, releaseHistory)
   return async (request: Request, env: ReportingEnv, address = 'unknown') => {
     const url = new URL(request.url)
     const site = request.headers.get('Sec-Fetch-Site')
@@ -34,8 +34,8 @@ export function createApiHandler(catalog: Catalog, reviewCatalog: ReviewCatalog 
   }
 }
 
-export function createSiteWorker(catalog: Catalog, assets: Record<string, SiteAsset>, csp: string, reviewCatalog: ReviewCatalog = { schemaVersion: 1, modules: [] }) {
-  const handleApi = createApiHandler(catalog, reviewCatalog)
+export function createSiteWorker(catalog: Catalog, assets: Record<string, SiteAsset>, csp: string, reviewCatalog: ReviewCatalog = { schemaVersion: 1, modules: [] }, releaseHistory: LearningModule[] = []) {
+  const handleApi = createApiHandler(catalog, reviewCatalog, releaseHistory)
   const routes = new Set(['/', '/guide', '/privacy', '/admin/reports', '/admin/review', '/question-review', '/panduan', '/privasi', '/pengelola/laporan'])
   for (const module of reviewCatalog.modules) {
     routes.add(`/question-review/${module.id}`)

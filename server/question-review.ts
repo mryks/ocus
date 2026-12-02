@@ -32,7 +32,8 @@ export async function handleQuestionReview(request: Request, env: ReportingEnv, 
       const state = await load(env.REPORTS_DB)
       return json({ modules: manifest.modules.map(module => ({ id: module.id, title: module.title, questions: module.questions.map(q => {
         const decision = [...state.decisions].reverse().find(d => d.questionId === q.id)
-        return { id: q.id, code: q.code, text: (decision?.question.blocks ?? q.blocks).filter(b => b.type === 'paragraph').map(b => b.text).join(' '), active: !!decision }
+        const published = state.catalog.modules.find(m => m.id === module.id)?.packages[0].questions.find(item => item.id === q.id)
+        return { id: q.id, code: q.code, text: (decision?.question.blocks ?? published?.blocks ?? q.blocks).filter(b => b.type === 'paragraph').map(b => b.text).join(' '), active: !!decision || !!published }
       }) })) })
     }
     const moderation = url.pathname.match(/^\/api\/admin\/review\/suggestions\/([a-f0-9-]+)\/moderate$/)
@@ -48,8 +49,10 @@ export async function handleQuestionReview(request: Request, env: ReportingEnv, 
     if (!module || !sourceQuestion) return json({ error: 'Question unavailable.' }, 404)
     const state = await load(env.REPORTS_DB)
     const currentDecision = [...state.decisions].reverse().find(item => item.questionId === sourceQuestion.id) ?? null
-    const question = currentDecision ? { ...sourceQuestion, blocks: currentDecision.question.blocks, options: currentDecision.question.options, issue: 'answer-review' as const } : sourceQuestion
-    if (currentDecision) question.version = await sha256(canonicalJson({ ...question, version: undefined }))
+    const publishedQuestion = state.catalog.modules.find(m => m.id === module.id)?.packages[0].questions.find(q => q.id === sourceQuestion.id) ?? null
+    const effective = currentDecision?.question ?? publishedQuestion
+    const question = effective ? { ...sourceQuestion, blocks: effective.blocks, options: effective.options, issue: 'answer-review' as const } : sourceQuestion
+    if (effective) question.version = await sha256(canonicalJson({ ...question, version: undefined }))
     if (method === 'GET') {
       const cursor = url.searchParams.get('before')
       const parts = cursor?.match(/^(\d{1,16}):([a-f0-9-]{36})$/i)
@@ -60,7 +63,7 @@ export async function handleQuestionReview(request: Request, env: ReportingEnv, 
       const rows = await env.REPORTS_DB.prepare(`SELECT id, snapshot_json, hidden FROM question_suggestions WHERE question_id = ? ${admin ? '' : 'AND hidden = 0'} AND (created_at < ? OR (created_at = ? AND id < ?)) ORDER BY created_at DESC, id DESC LIMIT 51`).bind(question.id, before, before, beforeId).all<SuggestionRow>()
       const suggestions = rows.results.slice(0, 50).map(row => suggestionSchema.parse({ ...JSON.parse(row.snapshot_json), ...(admin ? { hidden: !!row.hidden } : {}) }))
       const last = suggestions[suggestions.length - 1]
-      return json({ moduleId: module.id, moduleTitle: module.title, question, suggestions, decision: currentDecision, nextCursor: rows.results.length > 50 ? `${Date.parse(last.createdAt)}:${last.id}` : null })
+      return json({ moduleId: module.id, moduleTitle: module.title, question, suggestions, decision: currentDecision, publishedQuestion, nextCursor: rows.results.length > 50 ? `${Date.parse(last.createdAt)}:${last.id}` : null })
     }
     if (match[2] === 'suggestions') {
       if (!env.ADMIN_REPORT_TOKEN) return json({ error: 'Suggestions are temporarily unavailable.' }, 503)
@@ -104,7 +107,10 @@ export async function handleQuestionReview(request: Request, env: ReportingEnv, 
     const published = questionSchema.parse({ id: 'live-' + crypto.randomUUID(), blocks: [{ type: 'paragraph', text: input.questionText }, ...question.blocks.filter(b => b.type !== 'paragraph')], options: input.options, correctOptionId: input.correctOptionId,
       explanation: [{ type: 'paragraph', text: input.explanation }], references: [], verification: 'ambiguous', source: { ...question.source, originalKey: 'Answer under review; administrator decision recorded separately' } })
     const signature = plainSignature(published.blocks, published.options)
-    const sameReviewActive = state.decisions.filter(d => d.questionId === question.id).map(d => d.question.id)
+    const targetId = question.replacesQuestionId ?? question.id
+    if (question.replacesQuestionId && ![...practiceModule.packages[0].questions, ...(practiceModule.packages[0].runtimeHistory?.archivedQuestions ?? [])].some(q => q.id === targetId)) return json({ error: 'The linked practice question is unavailable. Reload before publishing.' }, 409)
+    const relatedIds = manifest.modules.find(m => m.id === module.id)!.questions.filter(q => (q.replacesQuestionId ?? q.id) === targetId).map(q => q.id)
+    const sameReviewActive = [targetId, ...state.decisions.filter(d => relatedIds.includes(d.questionId)).map(d => d.question.id)]
     if (practiceModule.packages[0].questions.some(q => !sameReviewActive.includes(q.id) && plainSignature(q.blocks, q.options) === signature)) return json({ error: 'This question is already in the practice bank.' }, 409)
     const receipt: Omit<ReviewDecision, 'revision'> = { id: input.submissionId, moduleId: module.id, questionId: question.id, questionVersion: question.version, createdAt: new Date().toISOString(), question: published, suggestionId: input.suggestionId }
     try {

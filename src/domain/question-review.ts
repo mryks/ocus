@@ -8,6 +8,7 @@ export const reviewQuestionSchema = z.strictObject({
   blocks: z.array(blockSchema).min(1),
   options: z.array(z.strictObject({ id: idSchema, text: z.string().trim().min(1).max(2000) })).max(26),
   issue: z.enum(['answer-review', 'incomplete-options', 'wording-review', 'image-review']),
+  replacesQuestionId: idSchema.optional(),
   source: z.strictObject({ file: z.string().min(1), location: z.string().min(1), originalNumber: z.string().min(1) }),
 })
 export type ReviewQuestion = z.infer<typeof reviewQuestionSchema>
@@ -42,7 +43,7 @@ export const decisionSchema = z.strictObject({
 })
 export type ReviewDecision = z.infer<typeof decisionSchema>
 export const reviewDetailSchema = z.object({ moduleId: idSchema, moduleTitle: z.string(), question: reviewQuestionSchema,
-  suggestions: z.array(suggestionSchema), nextCursor: z.string().nullable(), decision: decisionSchema.nullable(),
+  suggestions: z.array(suggestionSchema), nextCursor: z.string().nullable(), decision: decisionSchema.nullable(), publishedQuestion: questionSchema.nullable().optional(),
 })
 export type ReviewDetail = z.infer<typeof reviewDetailSchema>
 export const reviewIndexSchema = z.object({ modules: z.array(z.object({ id: idSchema, title: z.string(), questions: z.array(z.object({ id: idSchema, code: z.string(), text: z.string(), active: z.boolean() })) })) })

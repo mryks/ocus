@@ -38,8 +38,8 @@ export const packageSchema = z.strictObject({
   recommendedMinutes: z.number().int().min(1).max(1440).optional(),
   questions: z.array(questionSchema).min(1),
   runtimeHistory: z.strictObject({
-    versions: z.array(z.strictObject({ contentVersion: z.string().regex(/^[a-f0-9]{64}$/), revision: z.number().int().nonnegative(), questionCount: z.number().int().positive() })),
-    variants: z.array(z.strictObject({ questionId: idSchema, introduced: z.number().int().positive(), retired: z.number().int().positive().nullable(), position: z.number().int().nonnegative() })),
+    versions: z.array(z.strictObject({ contentVersion: z.string().regex(/^[a-f0-9]{64}$/), revision: z.number().int().nonnegative(), questionCount: z.number().int().positive(), questionIds: z.array(idSchema).optional() })),
+    variants: z.array(z.strictObject({ questionId: idSchema, introduced: z.number().int().nonnegative(), retired: z.number().int().positive().nullable(), position: z.number().int().nonnegative() })),
     archivedQuestions: z.array(questionSchema),
   }).optional(),
   approval: z.strictObject({
@@ -82,6 +82,11 @@ export function questionsAtVersion(pkg: ExamPackage, version: string): Question[
   const history = pkg.runtimeHistory
   const previous = history?.versions.find(v => v.contentVersion === version)
   if (!history || !previous) return null
+  if (previous.questionIds) {
+    const available = new Map([...pkg.questions, ...history.archivedQuestions].map(q => [q.id, q]))
+    const questions = previous.questionIds.map(id => available.get(id))
+    return questions.length === previous.questionCount && new Set(previous.questionIds).size === questions.length && questions.every((q): q is Question => !!q) ? questions : null
+  }
   const variants = new Map(history.variants.map(v => [v.questionId, v]))
   const questions = [...pkg.questions, ...history.archivedQuestions].filter(q => {
     const variant = variants.get(q.id)

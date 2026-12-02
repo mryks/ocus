@@ -11478,7 +11478,7 @@
         {
           "id": "pedo-utm-d8611fe08e07-bank",
           "title": "Pedo utm",
-          "contentVersion": "52983e036eb56c824ec95d93067ec2ec433b4843424c585db348d8f8d3d5f929",
+          "contentVersion": "1a89162847c99eb877af241d1aaa172bdad2b0e98053d9bab47a126721356fb4",
           "questions": [
             {
               "id": "pedo-utm-q0005",
@@ -14504,13 +14504,1087 @@
                 "originalNumber": "40",
                 "originalKey": "A"
               }
+            },
+            {
+              "id": "pedo-utm-q0001",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Kelompok parameter manakah yang seluruhnya merupakan parameter antropometri anak?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0001-a",
+                  "text": "Berat badan, tinggi atau panjang badan, indeks massa tubuh, lingkar kepala, dan lingkar lengan atas"
+                },
+                {
+                  "id": "pedo-utm-q0001-b",
+                  "text": "Suhu tubuh, denyut nadi, tekanan darah, frekuensi napas, dan saturasi oksigen"
+                },
+                {
+                  "id": "pedo-utm-q0001-c",
+                  "text": "Kadar hemoglobin, kadar glukosa darah, jumlah leukosit, jumlah trombosit, dan hematokrit"
+                },
+                {
+                  "id": "pedo-utm-q0001-d",
+                  "text": "Refleks pupil, refleks patela, refleks kornea, refleks muntah, dan refleks plantar"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0001-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Antropometri menilai ukuran fisik tubuh dan indeks yang dihitung darinya. Berat dan tinggi atau panjang badan, lingkar kepala, serta lingkar lengan atas termasuk ukuran antropometri; indeks massa tubuh dihitung dari berat dan tinggi badan."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "Kontrol Infeksi & Pemeriksaan Umum Anak.pdf, halaman PDF 18. Materi lokal yang diperiksa untuk konsep ini."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "WHO Child Growth Standards — indicators. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.who.int/toolkits/child-growth-standards/standards"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok A, halaman PDF 1",
+                "originalNumber": "1",
+                "originalKey": "Catatan jawaban eksplisit: Berat badan, tinggi atau panjang badan, indeks massa tubuh, lingkar kepala, dan lingkar lengan atas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0004",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Dalam pengelompokan kadar Streptococcus mutans dalam saliva, kategori jumlah koloni rendah adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0004-a",
+                  "text": "Kurang dari 10⁵ CFU/mL"
+                },
+                {
+                  "id": "pedo-utm-q0004-b",
+                  "text": "10⁵ sampai 10⁶ CFU/mL"
+                },
+                {
+                  "id": "pedo-utm-q0004-c",
+                  "text": "Lebih dari 10⁶ CFU/mL"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0004-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Pada pengelompokan jumlah koloni ini, kadar rendah berada di bawah 10⁵ CFU/mL. Jumlah bakteri merupakan salah satu faktor yang dinilai; kategori risiko karies pasien tetap mempertimbangkan faktor lain, seperti riwayat karies, diet, dan paparan fluorida."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "✅5 - Penilaian Risiko Karies Gigi Anak - Dok Sri Ratna.pdf, halaman PDF 19. Materi lokal yang diperiksa untuk konsep ini."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "AAPD — Caries-risk Assessment and Management, 2026 reference manual. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.aapd.org/globalassets/media/policies_guidelines/bp_cariesriskassessment26.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 2",
+                "originalNumber": "19",
+                "originalKey": "Catatan jawaban eksplisit: Kurang dari 10⁵ CFU/mL"
+              }
+            },
+            {
+              "id": "pedo-utm-q0021",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Faktor klinis terkait kesehatan gigi ibu yang berkaitan dengan risiko karies anak adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0021-a",
+                  "text": "Riwayat atau pengalaman karies ibu"
+                },
+                {
+                  "id": "pedo-utm-q0021-b",
+                  "text": "Tingkat pendidikan ibu"
+                },
+                {
+                  "id": "pedo-utm-q0021-c",
+                  "text": "Pengetahuan ibu tentang kesehatan gigi"
+                },
+                {
+                  "id": "pedo-utm-q0021-d",
+                  "text": "Jadwal pekerjaan ibu"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0021-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Riwayat karies pada ibu atau pengasuh merupakan informasi yang relevan dalam penilaian risiko karies anak. Penilaian tetap dilakukan bersama faktor lain pada anak dan lingkungannya; riwayat ibu bukan satu-satunya penentu."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "✅5 - Penilaian Risiko Karies Gigi Anak - Dok Sri Ratna.pdf, halaman PDF 9, 19. Materi lokal yang diperiksa untuk konsep ini."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "ADA — Caries Risk Assessment and Management. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.ada.org/resources/ada-library/oral-health-topics/caries-risk-assessment-and-management/"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok A, halaman PDF 1",
+                "originalNumber": "7",
+                "originalKey": "Catatan jawaban eksplisit: Riwayat atau pengalaman karies ibu"
+              }
+            },
+            {
+              "id": "pedo-utm-q0072",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bentuk wajah yang panjang dan sempit disebut …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0072-a",
+                  "text": "Mesoprosopic"
+                },
+                {
+                  "id": "pedo-utm-q0072-b",
+                  "text": "Leptoprosopic"
+                },
+                {
+                  "id": "pedo-utm-q0072-c",
+                  "text": "Euryprosopic"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0072-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Leptoprosopic menggambarkan bentuk wajah yang relatif panjang dan sempit. Istilah mesoprosopic digunakan untuk bentuk wajah sedang, sedangkan euryprosopic menggambarkan wajah yang relatif lebar."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "Nasofacial Anthropometric Study Among Students of Shiraz University of Medical Sciences, Iran: A Population Based Study. Diperiksa 2 Desember 2026.",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6582008/"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok C, halaman PDF 3",
+                "originalNumber": "3",
+                "originalKey": "Catatan jawaban eksplisit: Leptoprosopic"
+              }
+            },
+            {
+              "id": "pedo-utm-q0106",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Dalam klasifikasi GIC berdasarkan kegunaannya, tipe yang digunakan sebagai bahan restorasi atau penumpatan adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0106-a",
+                  "text": "Tipe I"
+                },
+                {
+                  "id": "pedo-utm-q0106-b",
+                  "text": "Tipe II"
+                },
+                {
+                  "id": "pedo-utm-q0106-c",
+                  "text": "Tipe III"
+                },
+                {
+                  "id": "pedo-utm-q0106-d",
+                  "text": "Tipe IV"
+                },
+                {
+                  "id": "pedo-utm-q0106-e",
+                  "text": "Tipe V"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0106-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "GIC tipe II digunakan sebagai semen restoratif untuk penumpatan. Dalam klasifikasi dasar berdasarkan kegunaan, tipe I digunakan untuk sementasi, sedangkan tipe III digunakan sebagai liner atau basis."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "9 - Restorasi Gigi Sulung - Dok Dhyani.pdf, halaman PDF 43–44. Materi lokal yang diperiksa untuk konsep ini."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok C, halaman PDF 3",
+                "originalNumber": "6",
+                "originalKey": "Catatan jawaban eksplisit: Tipe II"
+              }
+            },
+            {
+              "id": "pedo-utm-q0120",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bagaimanakah cara melepas gown yang bagian luarnya terkontaminasi darah atau saliva?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0120-a",
+                  "text": "Lepaskan ikatan, lepaskan gown tanpa menyentuh sisi luar dengan kulit, lalu gulung sisi luar ke dalam"
+                },
+                {
+                  "id": "pedo-utm-q0120-b",
+                  "text": "Lepaskan ikatan, lalu gulung sisi luar ke luar agar bagian terkontaminasi mudah terlihat"
+                },
+                {
+                  "id": "pedo-utm-q0120-c",
+                  "text": "Pegang bagian depan gown dengan tangan telanjang, lalu tarik melewati kepala"
+                },
+                {
+                  "id": "pedo-utm-q0120-d",
+                  "text": "Balik sisi dalam ke luar saat gown masih melekat pada tubuh"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0120-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Permukaan luar gown dianggap terkontaminasi. Saat gown dilepas, sisi tersebut dilipat atau digulung ke dalam agar tidak menyentuh kulit dan pakaian; setelah pelepasan APD, lakukan kebersihan tangan."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "CDC — Example of Safe Donning and Removal of PPE. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-figure.html"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 1",
+                "originalNumber": "4",
+                "originalKey": "Catatan jawaban eksplisit: Lepaskan ikatan, lepaskan gown tanpa menyentuh sisi luar dengan kulit, lalu gulung sisi luar ke dalam"
+              }
+            },
+            {
+              "id": "pedo-utm-q0121",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pengumpulan riwayat kesehatan anak melalui wawancara dengan ibunya disebut …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0121-a",
+                  "text": "Autoanamnesis"
+                },
+                {
+                  "id": "pedo-utm-q0121-b",
+                  "text": "Alloanamnesis"
+                },
+                {
+                  "id": "pedo-utm-q0121-c",
+                  "text": "Inspeksi"
+                },
+                {
+                  "id": "pedo-utm-q0121-d",
+                  "text": "Auskultasi"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0121-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Alloanamnesis memperoleh informasi dari orang lain yang mengetahui kondisi pasien, misalnya ibu, ayah, atau pengasuh. Jika informasi diperoleh langsung dari pasien, istilahnya autoanamnesis."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "Kontrol Infeksi & Pemeriksaan Umum Anak.pdf, halaman PDF 21. Materi lokal yang diperiksa untuk konsep ini."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok C, halaman PDF 3",
+                "originalNumber": "10",
+                "originalKey": "Catatan jawaban eksplisit: Alloanamnesis"
+              }
+            },
+            {
+              "id": "pedo-utm-q0122",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Menurut indeks plak Silness dan Löe, plak tipis pada margin gingiva yang tidak tampak secara visual tetapi terdeteksi dengan explorer mendapat skor …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0122-a",
+                  "text": "0"
+                },
+                {
+                  "id": "pedo-utm-q0122-b",
+                  "text": "1"
+                },
+                {
+                  "id": "pedo-utm-q0122-c",
+                  "text": "2"
+                },
+                {
+                  "id": "pedo-utm-q0122-d",
+                  "text": "3"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0122-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Skor 1 menunjukkan lapisan plak tipis pada margin gingiva yang terdeteksi dengan explorer. Skor 0 berarti tidak ada plak, sedangkan skor 2 dan 3 menunjukkan akumulasi yang makin jelas terlihat."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "Pemeriksaan Lengkap.pdf, halaman PDF 36. Materi lokal yang diperiksa untuk konsep ini."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok C, halaman PDF 3",
+                "originalNumber": "5",
+                "originalKey": "Catatan jawaban eksplisit: 1"
+              }
+            },
+            {
+              "id": "pedo-utm-q0123",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bahan restorasi giomer mengandung filler dengan teknologi …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0123-a",
+                  "text": "Surface pre-reacted glass ionomer (S-PRG)"
+                },
+                {
+                  "id": "pedo-utm-q0123-b",
+                  "text": "Paduan perak dan merkuri"
+                },
+                {
+                  "id": "pedo-utm-q0123-c",
+                  "text": "Seng oksida dan eugenol"
+                },
+                {
+                  "id": "pedo-utm-q0123-d",
+                  "text": "Seng fosfat tanpa komponen resin"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0123-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Bahan restorasi giomer menggunakan filler S-PRG di dalam sistem berbasis resin. Teknologi filler ini memberikan kemampuan pelepasan dan pengisian ulang fluorida."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "SHOFU — Giomer and S-PRG technology. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.shofu.com/global/technology/"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "SHOFU Beautifil II — S-PRG restorative composite. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.shofu.com/wp-content/uploads/Beautifil-II-BRO-US.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 2",
+                "originalNumber": "12",
+                "originalKey": "Catatan jawaban eksplisit: Surface pre-reacted glass ionomer (S-PRG)"
+              }
+            },
+            {
+              "id": "pedo-utm-q0124",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ion yang dapat dilepaskan giomer dan berperan dalam manfaat antikariesnya adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0124-a",
+                  "text": "Fluorida"
+                },
+                {
+                  "id": "pedo-utm-q0124-b",
+                  "text": "Iodida"
+                },
+                {
+                  "id": "pedo-utm-q0124-c",
+                  "text": "Bromida"
+                },
+                {
+                  "id": "pedo-utm-q0124-d",
+                  "text": "Klorida"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0124-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Filler S-PRG pada giomer dapat melepaskan fluorida dan menyerapnya kembali ketika tersedia di lingkungan mulut. Pelepasan fluorida merupakan salah satu sifat yang membedakannya dari resin komposit konvensional."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "SHOFU — Giomer and S-PRG technology. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.shofu.com/global/technology/"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok C, halaman PDF 3",
+                "originalNumber": "9",
+                "originalKey": "Catatan jawaban eksplisit: Fluorida"
+              }
+            },
+            {
+              "id": "pedo-utm-q0125",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Prinsip sistem adhesif self-etch pada dentin adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0125-a",
+                  "text": "Monomer asam melakukan etsa dan priming tanpa tahap etsa-bilas terpisah"
+                },
+                {
+                  "id": "pedo-utm-q0125-b",
+                  "text": "Dentin selalu dietsa dengan asam fosfat terpisah, lalu dibilas sebelum primer"
+                },
+                {
+                  "id": "pedo-utm-q0125-c",
+                  "text": "Smear layer dihilangkan dengan instrumen mekanis tanpa bahan adhesif"
+                },
+                {
+                  "id": "pedo-utm-q0125-d",
+                  "text": "Perlekatan diperoleh hanya dari retensi kavitas tanpa interaksi adhesif"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0125-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Pada sistem self-etch, komponen asam pada primer atau adhesif mengondisikan dentin tanpa tahap pembilasan etsa yang terpisah. Hal ini berbeda dari pendekatan etch-and-rinse; etsa selektif pada email tetap dapat digunakan sesuai sistem adhesifnya."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "Kuraray Noritake — CLEARFIL SE BOND, self-etch primer and no-rinse application. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.kuraraynoritake.eu/uk/clearfil-se-bond"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "Kuraray Noritake — CLEARFIL SE BOND 2, selective enamel etch option. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.kuraraynoritake.com/world/product/adhesives/clearfil_se_bond2.html"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 2",
+                "originalNumber": "18",
+                "originalKey": "Catatan jawaban eksplisit: Monomer asam melakukan etsa dan priming tanpa tahap etsa-bilas terpisah"
+              }
+            },
+            {
+              "id": "pedo-utm-q0126",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Urutan kategori Frankl Behavior Rating Scale dari skor 1 sampai 4 adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0126-a",
+                  "text": "Sangat negatif → negatif → positif → sangat positif"
+                },
+                {
+                  "id": "pedo-utm-q0126-b",
+                  "text": "Negatif → sangat negatif → positif → sangat positif"
+                },
+                {
+                  "id": "pedo-utm-q0126-c",
+                  "text": "Sangat negatif → positif → negatif → sangat positif"
+                },
+                {
+                  "id": "pedo-utm-q0126-d",
+                  "text": "Sangat positif → positif → negatif → sangat negatif"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0126-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Skala Frankl terdiri atas empat kategori: skor 1 sangat negatif, skor 2 negatif, skor 3 positif, dan skor 4 sangat positif. Urutan ini menunjukkan peningkatan penerimaan anak terhadap perawatan."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "✅ 4 - Perilaku Anak pada Perawatan Gigi - Dok Ari.pdf, halaman PDF 20. Materi lokal yang diperiksa untuk konsep ini."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 2",
+                "originalNumber": "16",
+                "originalKey": "Catatan jawaban eksplisit: Sangat negatif → negatif → positif → sangat positif"
+              }
+            },
+            {
+              "id": "pedo-utm-q0127",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Tiga kategori perilaku anak menurut klasifikasi Wright adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0127-a",
+                  "text": "Kooperatif, kurang mampu bekerja sama, dan berpotensi bekerja sama"
+                },
+                {
+                  "id": "pedo-utm-q0127-b",
+                  "text": "Sangat negatif, negatif, dan sangat positif"
+                },
+                {
+                  "id": "pedo-utm-q0127-c",
+                  "text": "Takut objektif, takut subjektif, dan tidak takut"
+                },
+                {
+                  "id": "pedo-utm-q0127-d",
+                  "text": "Otoriter, liberal, dan developmental"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0127-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Klasifikasi Wright membedakan anak yang mampu bekerja sama, kurang mampu bekerja sama, dan berpotensi bekerja sama. Kategori ini berbeda dari empat tingkat penilaian perilaku pada skala Frankl."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "✅ 4 - Perilaku Anak pada Perawatan Gigi - Dok Ari.pdf, halaman PDF 25. Materi lokal yang diperiksa untuk konsep ini."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 2",
+                "originalNumber": "17",
+                "originalKey": "Catatan jawaban eksplisit: Kooperatif, kurang mampu bekerja sama, dan berpotensi bekerja sama"
+              }
+            },
+            {
+              "id": "pedo-utm-q0128",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Instrumen yang tepat untuk membantu pemeriksaan karies adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0128-a",
+                  "text": "Sonde halfmoon"
+                },
+                {
+                  "id": "pedo-utm-q0128-b",
+                  "text": "Sonde lurus"
+                },
+                {
+                  "id": "pedo-utm-q0128-c",
+                  "text": "Ball-ended probe"
+                },
+                {
+                  "id": "pedo-utm-q0128-d",
+                  "text": "Sonde dycal"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0128-c",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Pemeriksaan karies mengutamakan pengamatan visual pada gigi yang bersih dengan pencahayaan dan pengeringan yang memadai. Ball-ended probe membantu pemeriksaan dengan ujung tumpul; sonde tajam tidak digunakan untuk menusuk lesi karies."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "1 ✅- Diagnosis Karies Gigi Anak.pdf, halaman PDF 2. Materi lokal yang diperiksa untuk konsep ini."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok E, halaman PDF 4",
+                "originalNumber": "4",
+                "originalKey": "C"
+              }
+            },
+            {
+              "id": "pedo-utm-q0129",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Three-way syringe pada unit dental dapat mengeluarkan …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0129-a",
+                  "text": "Udara, air, atau campuran udara dan air"
+                },
+                {
+                  "id": "pedo-utm-q0129-b",
+                  "text": "Saliva dan debris melalui pengisapan"
+                },
+                {
+                  "id": "pedo-utm-q0129-c",
+                  "text": "Bahan restorasi ke dalam kavitas"
+                },
+                {
+                  "id": "pedo-utm-q0129-d",
+                  "text": "Medikamen untuk pengisian saluran akar"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0129-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Three-way syringe memiliki fungsi semprotan udara, semprotan air, dan spray campuran keduanya. Fungsi ini membantu membilas serta mengeringkan area kerja, berbeda dari alat pengisap saliva."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "A-dec — Non-Quick Disconnect Syringes Instructions for Use. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.a-dec.com/-/media/adecdotcom/resource-center/product-information/support-information/instructions-for-use/86072800.pdf?sc_lang=en"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok C, halaman PDF 3",
+                "originalNumber": "2",
+                "originalKey": "Catatan jawaban eksplisit: Udara, air, atau campuran udara dan air"
+              }
+            },
+            {
+              "id": "pedo-utm-q0130",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Menurut klasifikasi Black, kavitas pada permukaan proksimal gigi anterior yang melibatkan sudut insisal termasuk kelas …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0130-a",
+                  "text": "I"
+                },
+                {
+                  "id": "pedo-utm-q0130-b",
+                  "text": "II"
+                },
+                {
+                  "id": "pedo-utm-q0130-c",
+                  "text": "III"
+                },
+                {
+                  "id": "pedo-utm-q0130-d",
+                  "text": "IV"
+                },
+                {
+                  "id": "pedo-utm-q0130-e",
+                  "text": "V"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0130-d",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Kelas IV melibatkan permukaan proksimal gigi anterior beserta sudut insisal. Jika sudut insisal tidak terlibat, kavitas proksimal gigi anterior termasuk kelas III."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "9 - Restorasi Gigi Sulung - Dok Dhyani.pdf, halaman PDF 83, 88–91. Materi lokal yang diperiksa untuk konsep ini."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 2",
+                "originalNumber": "25",
+                "originalKey": "Catatan jawaban eksplisit: IV"
+              }
+            },
+            {
+              "id": "pedo-utm-q0131",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Tujuan utama aplikasi fluorida topikal pada gigi adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0131-a",
+                  "text": "Mencegah karies dan meningkatkan ketahanan email terhadap asam"
+                },
+                {
+                  "id": "pedo-utm-q0131-b",
+                  "text": "Menghilangkan kalkulus yang telah terbentuk"
+                },
+                {
+                  "id": "pedo-utm-q0131-c",
+                  "text": "Memutihkan seluruh perubahan warna intrinsik"
+                },
+                {
+                  "id": "pedo-utm-q0131-d",
+                  "text": "Menggantikan perawatan pulpa pada gigi nonvital"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0131-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Fluorida topikal bekerja pada permukaan gigi untuk membantu menghambat demineralisasi dan mendukung remineralisasi. Efek ini meningkatkan ketahanan terhadap proses karies, tetapi tidak menggantikan perawatan lesi atau kelainan pulpa yang sudah membutuhkan tindakan."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "CDC — About Fluoride. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.cdc.gov/oral-health/prevention/about-fluoride.html"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "ADA — Fluoride: Topical and Systemic Supplements. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.ada.org/resources/ada-library/oral-health-topics/fluoride-topical-and-systemic-supplements"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 2",
+                "originalNumber": "26",
+                "originalKey": "Catatan jawaban eksplisit: Mencegah karies dan meningkatkan ketahanan email terhadap asam"
+              }
+            },
+            {
+              "id": "pedo-utm-q0132",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pada lip-licking cheilitis, iritan yang berulang kali mengenai bibir dan kulit di sekitarnya adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0132-a",
+                  "text": "Saliva"
+                },
+                {
+                  "id": "pedo-utm-q0132-b",
+                  "text": "Virus herpes simpleks"
+                },
+                {
+                  "id": "pedo-utm-q0132-c",
+                  "text": "Protein lateks"
+                },
+                {
+                  "id": "pedo-utm-q0132-d",
+                  "text": "Kekurangan vitamin C"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0132-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Paparan saliva yang berulang akibat menjilat bibir membentuk siklus basah-kering dan mengganggu sawar kulit. Peradangan yang timbul dapat membuat bibir makin tidak nyaman sehingga kebiasaan menjilat berlanjut."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF 10. Materi lokal yang diperiksa untuk konsep ini."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DermNet — Lip licker’s dermatitis. Diperiksa 2 Desember 2026.",
+                  "url": "https://dermnetnz.org/topics/lip-lickers-dermatitis"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 2",
+                "originalNumber": "14",
+                "originalKey": "Catatan jawaban eksplisit: Saliva"
+              }
+            },
+            {
+              "id": "pedo-utm-q0133",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Geographic tongue dikenal juga dengan istilah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0133-a",
+                  "text": "Benign migratory glossitis"
+                },
+                {
+                  "id": "pedo-utm-q0133-b",
+                  "text": "Median rhomboid glossitis"
+                },
+                {
+                  "id": "pedo-utm-q0133-c",
+                  "text": "Black hairy tongue"
+                },
+                {
+                  "id": "pedo-utm-q0133-d",
+                  "text": "Fissured tongue"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0133-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Benign migratory glossitis merupakan nama lain geographic tongue. Istilah migratory menggambarkan bercak yang dapat menghilang di satu lokasi lalu muncul di bagian lidah yang lain."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "American Academy of Oral Medicine — Geographic Tongue. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.aaom.com/geographic-tongue"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 2",
+                "originalNumber": "15",
+                "originalKey": "Catatan jawaban eksplisit: Benign migratory glossitis"
+              }
+            },
+            {
+              "id": "pedo-utm-q0134",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Dalam klasifikasi dasar GIC berdasarkan kegunaannya, tipe untuk liner dan basis adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0134-a",
+                  "text": "Tipe I"
+                },
+                {
+                  "id": "pedo-utm-q0134-b",
+                  "text": "Tipe II"
+                },
+                {
+                  "id": "pedo-utm-q0134-c",
+                  "text": "Tipe III"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0134-c",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "GIC tipe III digunakan sebagai liner dan basis. Pada klasifikasi dasar yang sama, tipe I digunakan untuk sementasi, sedangkan tipe II digunakan untuk restorasi."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "9 - Restorasi Gigi Sulung - Dok Dhyani.pdf, halaman PDF 43–44. Materi lokal yang diperiksa untuk konsep ini."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok A, halaman PDF 1",
+                "originalNumber": "10",
+                "originalKey": "Catatan jawaban eksplisit: Tipe III"
+              }
+            },
+            {
+              "id": "pedo-utm-q0135",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Urutan pokok pemrosesan instrumen dental pakai ulang, mulai dari pembersihan hingga sterilisasi, adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0135-a",
+                  "text": "Pembersihan dan pembilasan → pengeringan → pengemasan → sterilisasi"
+                },
+                {
+                  "id": "pedo-utm-q0135-b",
+                  "text": "Pembersihan dan pembilasan → pengemasan → pengeringan → sterilisasi"
+                },
+                {
+                  "id": "pedo-utm-q0135-c",
+                  "text": "Pengeringan → pengemasan → sterilisasi → pembersihan dan pembilasan"
+                },
+                {
+                  "id": "pedo-utm-q0135-d",
+                  "text": "Pengemasan → pembersihan dan pembilasan → pengeringan → sterilisasi"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0135-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Kotoran dan sisa bahan dibersihkan serta dibilas sebelum instrumen dikeringkan. Instrumen kering kemudian diperiksa dan dikemas sebelum sterilisasi sesuai petunjuk pabrik; kemasan membantu mempertahankan sterilitas setelah proses selesai."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "CDC — Best Practices for Sterilization in Dental Settings. Diperiksa 2 Desember 2026.",
+                  "url": "https://www.cdc.gov/dental-infection-control/hcp/dental-ipc-faqs/dental-sterilization.html"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 2",
+                "originalNumber": "10",
+                "originalKey": "Catatan jawaban eksplisit: Pembersihan dan pembilasan → pengeringan → pengemasan → sterilisasi"
+              }
+            },
+            {
+              "id": "pedo-utm-q0136",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Teknik tell-show-do termasuk pendekatan pengelolaan perilaku …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0136-a",
+                  "text": "Nonfarmakologis"
+                },
+                {
+                  "id": "pedo-utm-q0136-b",
+                  "text": "Sedasi inhalasi"
+                },
+                {
+                  "id": "pedo-utm-q0136-c",
+                  "text": "Sedasi oral"
+                },
+                {
+                  "id": "pedo-utm-q0136-d",
+                  "text": "Anestesi umum"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0136-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Tell-show-do merupakan pendekatan nonfarmakologis: tindakan dijelaskan dengan bahasa yang sesuai, diperagakan, lalu dilakukan. Tujuannya membantu anak memahami prosedur tanpa mengandalkan pemberian obat sedatif."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "✅ 4 - Perilaku Anak pada Perawatan Gigi - Dok Ari.pdf, halaman PDF 48, 52. Materi lokal yang diperiksa untuk konsep ini."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/pedo UTM par 1 2024 jopin.pdf",
+                "location": "Kelompok B, halaman PDF 2",
+                "originalNumber": "23",
+                "originalKey": "Catatan jawaban eksplisit: Nonfarmakologis"
+              }
             }
           ],
           "approval": {
             "status": "approved",
             "approvedBy": "Pemilik proyek melalui percakapan",
-            "approvedAt": "2026-12-02T01:24:54.384Z",
-            "decisionReference": "Instruksi pengguna langsung di chat pada 2 Desember 2026, membalas persetujuan draf hash 52983e036eb56c824ec95d93067ec2ec433b4843424c585db348d8f8d3d5f929. Kutipan: publikasi 54 soal dan semua gambar diizinkan untuk dipublikasi juga. silakan Enam kelompok P018/P019/P020/P023/P032/P038 tetap skip. Persetujuan gambar tidak mengubah kunci atau memasukkan soal lain secara otomatis."
+            "approvedAt": "2026-12-02T14:00:53.808Z",
+            "decisionReference": "Permintaan pengguna memperbarui website dari pedo UTM par 1 2024 jopin.pdf; setelah laporan22kandidat (17baru+5pemulihan), pengguna memutuskan: hafalan jadikan pilihan ganda, p036 skip masukin ke review, kelompok b no 9 skip masukin review. Versi76 ini mempertahankan54soal lama dan menahan P036 serta catatanB9 dari latihan."
           }
         }
       ]

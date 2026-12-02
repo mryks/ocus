@@ -7,7 +7,8 @@ import { authorized, handleComplaints } from './complaints.ts'
 import { sqliteAdapter } from './sqlite.ts'
 import publicCatalog from '../src/content/catalog.json' with { type: 'json' }
 import { fixtureCatalog } from '../src/dev/fixture.ts'
-import { catalogSchema } from '../src/domain/content.ts'
+import { catalogSchema, moduleSchema } from '../src/domain/content.ts'
+import releaseHistory from '../src/content/release-history.json' with { type: 'json' }
 import { createDraftPreviewLoader, localPreviewRequestAllowed, previewHeaders } from './draft-preview.ts'
 import { createApiHandler } from './site-handler.ts'
 import { createRuntimeCatalogLoader } from './runtime-catalog.ts'
@@ -31,13 +32,14 @@ export function localReportingPlugin(secret: string): Plugin {
     database.exec(readFileSync(path.join(process.cwd(), 'migrations/0001_complaints.sql'), 'utf8'))
     database.exec(readFileSync(path.join(process.cwd(), 'drizzle/0002_question_review.sql'), 'utf8'))
     const env = { REPORTS_DB: sqliteAdapter(database), ADMIN_REPORT_TOKEN: secret }
-    const api = createApiHandler(catalogSchema.parse(publicCatalog), reviewCatalogSchema.parse(reviewData))
+    const history = releaseHistory.modules.map(m => moduleSchema.parse(m))
+    const api = createApiHandler(catalogSchema.parse(publicCatalog), reviewCatalogSchema.parse(reviewData), history)
     const fixtureDatabase = new DatabaseSync(':memory:')
     fixtureDatabase.exec(readFileSync(path.join(process.cwd(), 'migrations/0001_complaints.sql'), 'utf8'))
     fixtureDatabase.exec(readFileSync(path.join(process.cwd(), 'drizzle/0002_question_review.sql'), 'utf8'))
     const fixtureEnv = { REPORTS_DB: sqliteAdapter(fixtureDatabase), ADMIN_REPORT_TOKEN: secret }
     const fixtureApi = createApiHandler(fixtureReviewPracticeCatalog, fixtureReviewCatalog)
-    const loadReportingCatalog = createRuntimeCatalogLoader(catalogSchema.parse({ schemaVersion: 1, modules: [...publicCatalog.modules, ...fixtureCatalog.modules] }))
+    const loadReportingCatalog = createRuntimeCatalogLoader(catalogSchema.parse({ schemaVersion: 1, modules: [...publicCatalog.modules, ...fixtureCatalog.modules] }), reviewCatalogSchema.parse(reviewData), history)
     server.httpServer?.once('close', () => { database.close(); fixtureDatabase.close() })
     server.middlewares.use(async (req, res, next) => {
       const requestUrl = new URL(req.url ?? '/', `http://${req.headers.host ?? '127.0.0.1'}`)

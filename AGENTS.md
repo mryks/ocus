@@ -1,5 +1,14 @@
 # OCUS.
 
+## Tambahan Pedo Jopin — 2 Desember 2026
+
+- Pengguna meminta pembaruan dari `pedo UTM par 1 2024 jopin.pdf`, lalu menyetujui hafalan menjadi pilihan ganda dan memutuskan P036 serta KelompokB9 skip dari latihan, tetap di review. Semua4halaman/62entri ditinjau. Draf22kandidat (17baru+5pemulihan P001/P004/P021/P072/P106) telah dipaparkan sebelum keputusan. Bank Pedo menjadi76, GSM209identik; hash Pedo76 `1a89162847c99eb877af241d1aaa172bdad2b0e98053d9bab47a126721356fb4`. Receipt instruksi dan keputusan tersimpan privat di `content/private/pedo-utm/jopin-2024/user-decisions.json` dan approvals.json.
+- P036 tetap satu thread lama, tidak dipublikasikan sebagai latihan. CatatanB9 menjadi `P110 / B9` pada ID `pedo-utm-p110-jopin-review`, tanpa kunci sumber diekspor; konteks belum lengkap. P110 lama tetap memakai pulpektomi, tidak dicabut. `replacesQuestionId` mengaitkan diskusiB9 ke P110 agar keputusan admin kelak mengoreksi satu wakil, bukan membuat duplikat. Sesi lama menyimpan varian sebelumnya.
+- Review menyimpan111thread (GSM58/Pedo53); lima soal yang dipulihkan ditandai active dan disembunyikan dari daftar pending default, thread/usulan tetap ada. Sebelum keputusan admin lain, pending GSM58/Pedo48. Jangan menghapus thread atau usulan untuk membersihkan daftar.
+- `src/content/release-history.json` menyimpan hanya snapshot Pedo54 yang sudah terbit, bukan bahan privat. API menyertakan riwayat dengan daftar ID soal per versi, menjaga sesi54 serta keputusan admin yang dibuat sebelum/selama pergantian sumber. ID soal yang pernah diterbitkan tidak boleh dipakai untuk isi/kunci berbeda; koreksi memakai ID varian baru. Hash/versionPayload katalog statis tetap dipisahkan dari hash chain runtime.
+- Pipeline batch ini privat: prepare_batch.py → reviewed-mapping.json → prepare_proposal.py → validate-proposal.ts → apply-user-decisions.ts di folder jopin-2024, lalu integrasi terfilter modul. Baseline54, sumber62entri dan registry sebelum perubahan dibekukan. Jangan menjalankan ulang skrip draft awal54 untuk menimpa Pedo76. Registry P120–P138 adalah overlay batch ini (P137/P138 masih ditahan); perakitan historis melewati record externalBatch saat memproses retirement kode. Pembaruan berikutnya mengambil release76 sebagai baseline dan tetap membaca keputusan batch ini.
+- Tidak ada gambar baru pada rilis76. FotoE1 merupakan padanan P043 yang masih ditahan. Dua belas aset review Pedo yang sudah diizinkan tetap dipertahankan. Materi9PDF/650halaman hanya diperiksa pada halaman relevan; jangan mengklaim seluruh650halaman diverifikasi ulang.
+
 ## Peninjauan publik dan aktivasi langsung — 2 Desember 2026
 
 - Instruksi terbaru: modul yang baru ditambahkan tampil pertama di kiri atas. Katalog mempertahankan urutan penambahan (modul baru di-append); UI menampilkan urutan terbalik melalui data/DOM, bukan CSS order. Pembaruan kunci modul lama tidak mengubah urutan modul.

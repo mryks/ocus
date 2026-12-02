@@ -1,5 +1,7 @@
 # Rencana implementasi
 
+18. Tambahan Pedo Jopin:62entri/4halaman ditinjau,22kandidat dikonversi/dipulihkan dengan opsi dan pembahasan, menjadi Pedo76. Pengguna memilih hafalan sebagai MCQ dan menahan P036 serta catatanB9 untuk review. Lima thread yang kini aktif tetap menyimpan usulan lama. Riwayat Pedo54 dipertahankan untuk sesi lama; koreksi diskusi yang terkait soal aktif mengganti satu wakil. Rilis memakai GitHub Pages dan backend Sites/D1 yang sama.
+
 Jenis produk: software, aplikasi latihan CBT kedokteran gigi.
 
 ## Keputusan pengguna

@@ -1,5 +1,23 @@
 # Workflow bahan dan konten
 
+## Batch Pedo utm — Desember 2026
+
+`modul/Pedo utm/` merupakan sumber read-only untuk satu bank gabungan. Batch awal terdiri atas empat PDF soal (133 halaman) dan sembilan PDF materi (650 halaman). Materi diindeks seluruhnya; verifikasi medis merujuk halaman relevan, bukan klaim membaca seluruh 650 halaman. Semua hasil kurasi, gambar sementara, registry kode P, dan keputusan pengguna disimpan di `content/private/pedo-utm/`; ringkasan terdapat di `reports/pedo-utm-review.md`.
+
+Urutan lokal:
+
+1. Jalankan `python scripts/scan_module_sources.py --module "Pedo utm" --out content/private/pedo-utm`. Manifest mencatat hash, berkas baru/berubah/hilang, dan memakai cache untuk berkas identik. Berkas baru tetap memerlukan ekstraksi visual dan kurasi; skrip tidak membuat soal dari PDF secara otomatis.
+2. Tinjau ledger sumber dan perbarui `combined-ledger.json` serta `grouping-review.json` secara privat. Kelompok semantik menyimpan semua kemunculan dan konflik kunci. Registry kode P bersifat append-only; kode yang menjadi alias tidak dipakai ulang. Bahan sumber tidak diedit.
+3. Jalankan `python scripts/assemble_pedo_review.py`, lalu `python scripts/link_pedo_markers.py`. Bukti geometri lingkaran pada berkas bertulisan tangan hanya petunjuk sumber; opsi/kunci tidak boleh diimpor otomatis dari parser. Nomor yang berulang, isian kosong, dan fragmen dipisahkan dari soal siap.
+4. Jalankan `python scripts/prepare_pedo_draft.py`, lalu `node --experimental-strip-types scripts/validate-pedo-draft.ts`. Keduanya hanya membuat draf pending dan ledger redaksi. Validator memeriksa skema, hash isi, fingerprint inventaris, dan katalog publik yang tetap identik dengan baseline.
+5. Jalankan `npm run content:validate` dan `npm run content:check`. Integrasi, receipt persetujuan, ekspor gambar, dan deployment tidak dilakukan oleh perintah Pedo tersebut. Ikuti persetujuan hash isi dan aturan integrasi di bawah.
+
+Persetujuan eksplisit 2 Desember 2026 mencakup rilis teks54 dengan hash `52983e036eb56c824ec95d93067ec2ec433b4843424c585db348d8f8d3d5f929` dan seluruh gambar Pedo. Receipt tetap privat; publikasi soal bergambar menunggu kurasi masing-masing soal. Integrasi rilis ini memakai `npm run content:integrate -- --module pedo-utm-d8611fe08e07`, sehingga draf historis GSM47 tidak ikut diintegrasikan. Tanpa filter, perilaku lama tetap memproses semua draf dan menolak sumber/persetujuan yang tidak cocok. Baseline rilis baru disimpan privat terpisah dari baseline awal untuk pemeriksaan pembaruan berikutnya.
+
+Keputusan skip berlaku pada seluruh kemunculan dalam kelompok yang ditinjau, bukan hanya satu PDF. Signature mengikat keputusan ke isi dan anggota kelompok. Penambahan berkas tidak boleh menimpa keputusan atau menambah duplikat; perubahan kelompok yang sudah diputuskan harus ditinjau secara eksplisit. Izin gambar Pedo terpisah dari izin gambar GSM lama. Soal yang dapat dijawab lengkap dari teks tidak memerlukan gambar insidental.
+
+Jangan menjalankan pipeline arsip GSM untuk memasukkan Pedo atau menimpa redaksi GSM terbaru. Draf Pedo tidak mengubah 209 soal GSM yang sudah terbit.
+
 ## 1. Tambahkan bahan lokal
 
 ```

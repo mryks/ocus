@@ -1,5 +1,14 @@
 # OCUS.
 
+## Pedo utm — batch awal Desember 2026
+
+- Pengguna meminta modul berikutnya `Pedo utm` diproses dengan workflow GSM; sumber saat ini belum final dan dapat ditambah kemudian. Gunakan judul folder persis, satu bank gabungan, tanpa mengubah bank GSM.
+- Empat PDF soal/133 halaman ditinjau; sembilan PDF materi/650 halaman diindeks, halaman relevan dipakai untuk verifikasi. Hasil privat ada di `content/private/pedo-utm/`, laporan `reports/pedo-utm-review.md`. Jangan mengklaim seluruh materi sudah diverifikasi atau seluruh kandidat siap terbit.
+- Registry P append-only. P018/P019/P020/P023/P032/P038 diputuskan pengguna untuk skip pada 2 Desember 2026; seluruh padanan kelompok ikut ditahan. Keputusan terikat signature pada `user-decisions.json`. Jangan menanyakan ulang atau menghidupkan lewat varian.
+- Pengguna pada 2 Desember 2026 secara eksplisit mengizinkan publikasi 54 soal versi `52983e036eb56c824ec95d93067ec2ec433b4843424c585db348d8f8d3d5f929` dan seluruh gambar Pedo. Receipt nyata dicatat dan bank 54 telah diintegrasikan, tanpa mengubah GSM209. Soal lain tetap ditahan sampai lolos kurasi/keputusan kunci; izin gambar bukan persetujuan kunci. Rilis 54 berisi teks dan tidak memerlukan ekspor gambar.
+- Integrasi modul baru dapat dibatasi dengan `npm run content:integrate -- --module ID_MODUL`; gunakan untuk menghindari draf arsip GSM47. Jangan memindahkan draf arsip yang masih dipakai preview. Baseline katalog awal tetap disimpan privat; baseline rilis terkini disimpan terpisah setelah persetujuan yang cocok agar kurasi berkas tambahan tidak menimpa rilis berjalan.
+- Jalur reproduksi privat: `scan_module_sources.py` → ledger ditinjau → `assemble_pedo_review.py` → `link_pedo_markers.py` → `prepare_pedo_draft.py` → `validate-pedo-draft.ts`. Detail di `docs/CONTENT_WORKFLOW.md`. Skrip tidak mengarang isi medis atau menyetujui publikasi otomatis. Berkas baru tetap perlu kurasi manual; berkas identik memakai cache. Pipeline GSM arsip tidak boleh menimpa hasil baru.
+
 Bahasa komunikasi dan dokumentasi utama Indonesia. Arahan terbaru: chrome UI berbahasa Inggris; soal/pembahasan tetap Indonesia, isi Guide dan Storage & privacy memakai Indonesia yang natural. Baca `docs/PROJECT_SPEC.md` dan `docs/IMPLEMENTATION_PLAN.md` sebelum mengubah proyek. Dokumen spesifikasi diberikan pengguna sebagai instruksi proyek.
 
 ## Keputusan tetap

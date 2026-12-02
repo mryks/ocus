@@ -154,8 +154,10 @@ async function validate(root: string, inv: Inventory) {
     await writeFile(path.join(root, `reports/validation-${module.id}.md`), lines.join('\n'), 'utf8')
   }
 }
-export async function integrate(root: string, inv: Inventory) {
-  const inputs = await drafts(root)
+export async function integrate(root: string, inv: Inventory, selectedModuleId?: string) {
+  const allInputs = await drafts(root)
+  const inputs = selectedModuleId ? allInputs.filter(({ data }) => data.module.id === selectedModuleId) : allInputs
+  if (selectedModuleId && !inputs.length) throw new Error(`Draft modul ${selectedModuleId} tidak ditemukan; katalog tidak diubah.`)
   if (!inputs.length) throw new Error('Belum ada draft; katalog yang ada tidak diubah.')
   const approvals = approvalSchema.parse(JSON.parse(await readFile(path.join(root, 'content/private/approvals.json'), 'utf8')))
   const catalog = await checkCatalog(root)
@@ -202,7 +204,11 @@ async function main() {
   if (action === 'inventory') await inventoryReport(root, inv)
   else if (action === 'extract') { await extract(root, inv); await inventoryReport(root, inv) }
   else if (action === 'validate') await validate(root, inv)
-  else if (action === 'integrate') await integrate(root, inv)
+  else if (action === 'integrate') {
+    const args = process.argv.slice(3)
+    if (args.length && (args.length !== 2 || args[0] !== '--module' || !args[1])) throw new Error('Gunakan integrate [--module ID_MODUL].')
+    await integrate(root, inv, args[1])
+  }
   else throw new Error('Gunakan inventory, extract, validate, check, atau integrate.')
   console.log(`${inv.modules.length} modul, ${inv.modules.reduce((total, module) => total + module.files.length, 0)} file sumber.`)
 }

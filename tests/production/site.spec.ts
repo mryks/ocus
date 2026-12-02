@@ -112,3 +112,71 @@ test('production pre-practice report and subset score work independently of a fu
   await page.getByRole('button',{name:'Submit answers',exact:true}).click()
   await expect(page.locator('.score-display strong')).toHaveText('50')
 })
+
+test('Pedo utm: sesi terpisah dari GSM, subset dinilai benar dan laporan diterima backend', async ({ page, request }, info) => {
+  const pedo = catalog.modules.find(item => item.title === 'Pedo utm')!
+  expect(pedo).toBeDefined()
+  const bank = pedo.packages[0]
+  const pedoKey = `cbt:v1:${pedo.id}:${bank.id}`
+  const errors: string[] = []
+  page.on('pageerror', error => errors.push(error.message))
+  await page.goto(appPath('/'))
+  await expect(page.getByRole('heading', { name: 'GSM', exact: true })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Pedo utm', exact: true })).toBeVisible()
+  await page.goto(base)
+  await page.getByLabel('Number of questions', { exact: true }).fill('1')
+  await page.getByRole('button', { name: 'Start practice', exact: true }).click()
+  await expect(page.locator('.question-surface')).toBeVisible()
+  const gsmSession = await page.evaluate(k => localStorage.getItem(k), key)
+  expect(gsmSession).not.toBeNull()
+  await page.goto(appPath(`/module/${pedo.id}`))
+  await page.getByRole('button', { name: 'Report an answer', exact: true }).click()
+  const dialog = page.getByRole('dialog')
+  await dialog.getByLabel('Find a question').fill('1')
+  await dialog.locator('.question-picker-item').first().click()
+  const reason = `Uji deployment OCUS Pedo utm ${info.project.name} ${crypto.randomUUID()}`
+  await dialog.getByLabel('Reason (required)', { exact: true }).fill(reason)
+  await dialog.getByLabel('Name or initials (optional)').fill('QA')
+  const sent = page.waitForResponse(r => r.url().endsWith('/api/complaints') && r.request().method() === 'POST')
+  await dialog.getByRole('button', { name: 'Send report', exact: true }).click()
+  const response = await sent
+  expect(response.status()).toBe(201)
+  const receipt = await response.json()
+  await expect(dialog.getByRole('heading', { name: 'Report received', exact: true })).toBeVisible()
+  await dialog.getByRole('button', { name: 'Close', exact: true }).click()
+  expect(await page.evaluate(k => localStorage.getItem(k), pedoKey)).toBeNull()
+  await page.getByLabel('Number of questions', { exact: true }).fill('3')
+  await page.getByRole('button', { name: 'Start practice', exact: true }).click()
+  await expect(page.locator('.question-surface')).toBeVisible()
+  const session: Session = await page.evaluate(k => JSON.parse(localStorage.getItem(k)!), pedoKey)
+  expect(new Set(session.order).size).toBe(3)
+  expect(session.order.every(id => bank.questions.some(q => q.id === id))).toBe(true)
+  const first = bank.questions.find(q => q.id === session.order[0])!
+  await page.getByRole('radio').nth(session.optionOrder[first.id].indexOf(first.correctOptionId)).check()
+  await page.reload()
+  await page.getByRole('link', { name: 'Resume practice', exact: true }).click()
+  await expect(page.getByRole('radio').nth(session.optionOrder[first.id].indexOf(first.correctOptionId))).toBeChecked()
+  await number(page, 2)
+  const second = bank.questions.find(q => q.id === session.order[1])!
+  const wrong = session.optionOrder[second.id].find(id => id !== second.correctOptionId)!
+  await page.getByRole('radio').nth(session.optionOrder[second.id].indexOf(wrong)).check()
+  expect((await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze()).violations).toEqual([])
+  await mkdir('reports/visual', { recursive: true })
+  await page.screenshot({ path: `reports/visual/${info.project.name}-pedo-exam.png` })
+  await page.getByRole('button', { name: 'Finish practice', exact: true }).filter({ visible: true }).click()
+  await page.getByRole('button', { name: 'Submit answers', exact: true }).click()
+  await expect(page.getByText('1 correct out of 3 questions', { exact: true })).toBeVisible()
+  await expect(page.locator('.score-display strong')).toHaveText('33.3')
+  await page.getByRole('link', { name: 'Review answers', exact: true }).click()
+  await expect(page.locator('.question-surface')).toBeVisible()
+  expect(await page.evaluate(k => localStorage.getItem(k), key)).toBe(gsmSession)
+  const env = await readFile('.env.production.local', 'utf8')
+  const token = /^ADMIN_REPORT_TOKEN=(.+)$/m.exec(env)?.[1].trim()
+  if (!token) throw Error('Kunci pengelola produksi belum tersedia.')
+  const reports = await request.get(apiPath('/api/admin/complaints'), { headers: { Authorization: `Bearer ${token}` } })
+  expect(reports.status()).toBe(200)
+  expect((await reports.json()).reports.find((r: { id: string }) => r.id === receipt.id)).toMatchObject({
+    reason, moduleId: pedo.id, packageId: bank.id, contentVersion: bank.contentVersion,
+  })
+  expect(errors).toEqual([])
+})

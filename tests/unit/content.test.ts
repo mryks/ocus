@@ -131,4 +131,40 @@ describe('Pipeline lokal dan persetujuan', () => {
     module.title = 'Berubah'
     await expect(checkCatalog(root, catalog)).rejects.toThrow('tidak sesuai isinya')
   })
+  it('integrasi modul baru mengabaikan draf arsip modul lain dan mempertahankan bank yang sudah terbit', async () => {
+    const root = await workspace()
+    for (const title of ['GSM', 'Pedo utm']) {
+      await mkdir(path.join(root, 'modul', title), { recursive: true })
+      await writeFile(path.join(root, 'modul', title, 'sumber.md'), 'Fixture nonmedis untuk integrasi')
+    }
+    const inv = await inventory(root)
+    const makeModule = (title: string) => {
+      const module = structuredClone(fixtureCatalog.modules[0])
+      module.id = moduleId(title); module.title = title
+      for (const q of module.packages[0].questions) q.source.file = 'sumber.md'
+      module.packages[0].contentVersion = contentHash(module, module.packages[0])
+      return module
+    }
+    const gsm = makeModule('GSM'), pedo = makeModule('Pedo utm')
+    const catalogFile = path.join(root, 'src/content/catalog.json')
+    await writeFile(catalogFile, JSON.stringify({ schemaVersion: 1, modules: [gsm] }))
+    await mkdir(path.join(root, 'content/private/drafts'), { recursive: true })
+    await writeFile(path.join(root, 'content/private/drafts/archive-gsm.json'), JSON.stringify({ sourceInventoryHash: '0'.repeat(64), module: gsm }))
+    pedo.packages[0].approval = { status: 'pending' }
+    await writeFile(path.join(root, 'content/private/drafts/pedo.json'), JSON.stringify({ sourceInventoryHash: inv.modules.find(m => m.id === pedo.id)!.sourceHash, module: pedo }))
+    await writeFile(path.join(root, 'content/private/approvals.json'), JSON.stringify([{
+      moduleId: pedo.id, packageId: pedo.packages[0].id, contentVersion: pedo.packages[0].contentVersion,
+      approvedBy: 'Tes', approvedAt: '2026-12-02T00:00:00Z', decisionReference: 'Persetujuan fixture nonmedis',
+    }]))
+    await integrate(root, inv, pedo.id)
+    const result = await checkCatalog(root)
+    expect(result.modules).toHaveLength(2)
+    expect(result.modules.find(m => m.id === gsm.id)).toEqual(gsm)
+    expect(result.modules.find(m => m.id === pedo.id)?.packages[0].approval.status).toBe('approved')
+    const before = await readFile(catalogFile, 'utf8')
+    await expect(integrate(root, inv, 'unknown-module')).rejects.toThrow('tidak ditemukan')
+    expect(await readFile(catalogFile, 'utf8')).toBe(before)
+    await expect(integrate(root, inv)).rejects.toThrow('Sumber GSM tidak cocok')
+    expect(await readFile(catalogFile, 'utf8')).toBe(before)
+  })
 })

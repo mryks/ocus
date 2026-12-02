@@ -11470,6 +11470,3050 @@
           }
         }
       ]
+    },
+    {
+      "id": "pedo-utm-d8611fe08e07",
+      "title": "Pedo utm",
+      "packages": [
+        {
+          "id": "pedo-utm-d8611fe08e07-bank",
+          "title": "Pedo utm",
+          "contentVersion": "52983e036eb56c824ec95d93067ec2ec433b4843424c585db348d8f8d3d5f929",
+          "questions": [
+            {
+              "id": "pedo-utm-q0005",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 5 tahun datang bersama ibunya dengan keluhan luka pada bibir bawah setelah mendapat suntikan 1 hari sebelumnya. Anak merasa tidak nyaman dan tidak mau makan karena bibir nyeri saat tersentuh makanan. Bibir kiri bawah sedikit bengkak, dengan ulkus berdasar rata, berbatas merah keputihan, dan ditutupi pseudomembran tipis keabu-abuan. Kebersihan mulut baik. Apakah penyebab kelainan tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0005-a",
+                  "text": "Stres"
+                },
+                {
+                  "id": "pedo-utm-q0005-b",
+                  "text": "Reaksi alergi"
+                },
+                {
+                  "id": "pedo-utm-q0005-c",
+                  "text": "Trauma kronis akibat gigi tajam"
+                },
+                {
+                  "id": "pedo-utm-q0005-d",
+                  "text": "Kebiasaan menjilat atau menggigit bibir"
+                },
+                {
+                  "id": "pedo-utm-q0005-e",
+                  "text": "Menggigit bibir yang masih baal setelah anestesi"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0005-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Bibir yang masih baal setelah anestesi dapat tergigit tanpa disadari dan menimbulkan ulkus traumatik. Hubungan waktu dengan suntikan dan lokasi luka mendukung penyebab tersebut."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF2,3, nomor5. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "AAPD, Use of Local Anesthesia for Pediatric Dental Patients, trauma jaringan lunak dan instruksi mencegah gigitan bibir.",
+                  "url": "https://www.aapd.org/globalassets/media/policies_guidelines/bp_localanesthesia.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 2, 3",
+                "originalNumber": "5",
+                "originalKey": "E"
+              }
+            },
+            {
+              "id": "pedo-utm-q0006",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 7 tahun tidak memiliki keluhan ekstraoral. Gigi 36 memiliki pit dan fisur dalam, gigi 46 mengalami karies email pada pit dan fisur dalam, serta gigi 54 mengalami karies dentin proksimal. Gigi 64 mengalami karies mencapai pulpa nonvital dengan fistula bukal. Tindakan manakah yang termasuk pencegahan sekunder?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0006-a",
+                  "text": "Pendidikan kesehatan gigi"
+                },
+                {
+                  "id": "pedo-utm-q0006-b",
+                  "text": "Pit and fissure sealant pada gigi 36"
+                },
+                {
+                  "id": "pedo-utm-q0006-c",
+                  "text": "Aplikasi fluorida topikal"
+                },
+                {
+                  "id": "pedo-utm-q0006-d",
+                  "text": "Pembukaan gigi 64 untuk drainase"
+                },
+                {
+                  "id": "pedo-utm-q0006-e",
+                  "text": "Penumpatan tetap gigi 54"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0006-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Dalam tingkatan pencegahan, perawatan lesi karies yang sudah terbentuk sebelum kerusakan lebih lanjut termasuk pencegahan sekunder. Pada skenario ini, penumpatan lesi dentin gigi 54 berbeda dari pencegahan primer pada gigi sehat dan penanganan infeksi pulpa lanjut."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM 6519 angk 21 PASLUL.pdf, halaman PDF 10, UTM 6519 Angkatan 21 Par 1, no.20"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅6 - Preventive Pediatric Dentistry - Dok Sri Ratna.pdf, halaman PDF 7–9. Materi kuliah lokal, diperiksa untuk konsep yang ditanyakan."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM 6519 angk 21 PASLUL.pdf",
+                "location": "UTM 6519 Angkatan 21 Par 1, halaman PDF 10",
+                "originalNumber": "20",
+                "originalKey": "E"
+              }
+            },
+            {
+              "id": "pedo-utm-q0007",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 8 tahun mengalami pembengkakan gusi depan. Bibir bawah hipotonus dan mandibula berada di posisi retrusif. Gingiva anterior meradang, kemerahan, membengkak, dan mudah berdarah. Mukosa serta gingiva kering, dengan kebersihan mulut buruk. Kelainan gingiva tersebut termasuk …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0007-a",
+                  "text": "Gingivitis hiperplastik"
+                },
+                {
+                  "id": "pedo-utm-q0007-b",
+                  "text": "Gingivitis pellagra"
+                },
+                {
+                  "id": "pedo-utm-q0007-c",
+                  "text": "Gingivitis skorbutik"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0007-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Bibir hipotonus dan mukosa anterior yang kering mendukung pengaruh pernapasan melalui mulut. Kekeringan serta kebersihan mulut buruk dapat memperberat peradangan dan pembesaran gingiva anterior."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF3, nomor7. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅8 - Kelainan dan Penatalaksanaan Jaringan Penyangga pada Anak - Dok SR.pdf, halaman PDF 27–32."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "AAPD, Periodontal Conditions in Pediatric Dental Patients, halaman PDF2: jarak CEJ–crest primer dan permanen berbeda; halaman8 pengaruh pernapasan mulut.",
+                  "url": "https://www.aapd.org/globalassets/media/policies_guidelines/bp_periotherapy26.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 3",
+                "originalNumber": "7",
+                "originalKey": "A"
+              }
+            },
+            {
+              "id": "pedo-utm-q0009",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pemberian vitamin C pada pasien dengan gingivitis bertujuan untuk …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0009-a",
+                  "text": "Memperbaiki kebersihan mulut"
+                },
+                {
+                  "id": "pedo-utm-q0009-b",
+                  "text": "Menghilangkan faktor risiko"
+                },
+                {
+                  "id": "pedo-utm-q0009-c",
+                  "text": "Memperbaiki jaringan periapikal"
+                },
+                {
+                  "id": "pedo-utm-q0009-d",
+                  "text": "Memperbaiki ketidakseimbangan hormon"
+                },
+                {
+                  "id": "pedo-utm-q0009-e",
+                  "text": "Memperbaiki integritas jaringan periodontal dan produksi jaringan ikat"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0009-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Vitamin C diperlukan untuk pembentukan kolagen yang menjaga kekuatan jaringan ikat dan mendukung penyembuhan. Kekurangannya menyebabkan jaringan gingiva lebih rapuh dan mudah berdarah."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF3, nomor9. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅8 - Kelainan dan Penatalaksanaan Jaringan Penyangga pada Anak - Dok SR.pdf, halaman PDF 14,33–35."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "NIH Office of Dietary Supplements, Vitamin C Fact Sheet for Health Professionals, collagen dan scurvy.",
+                  "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 3",
+                "originalNumber": "9",
+                "originalKey": "E"
+              }
+            },
+            {
+              "id": "pedo-utm-q0010",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pemeriksaan suara napas, bunyi atau bising jantung, peristaltik usus, dan aliran darah dengan stetoskop disebut …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0010-a",
+                  "text": "Perkusi"
+                },
+                {
+                  "id": "pedo-utm-q0010-b",
+                  "text": "Palpasi"
+                },
+                {
+                  "id": "pedo-utm-q0010-c",
+                  "text": "Inspeksi"
+                },
+                {
+                  "id": "pedo-utm-q0010-d",
+                  "text": "Auskultasi"
+                },
+                {
+                  "id": "pedo-utm-q0010-e",
+                  "text": "Antropometri"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0010-d",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Auskultasi adalah mendengarkan suara dalam tubuh, biasanya dengan stetoskop. Pemeriksaan ini digunakan untuk menilai suara napas, bunyi jantung, dan bising usus."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF4, nomor10. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "Kontrol Infeksi & Pemeriksaan Umum Anak.pdf, halaman PDF 20,33–34."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 4",
+                "originalNumber": "10",
+                "originalKey": "D"
+              }
+            },
+            {
+              "id": "pedo-utm-q0011",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 6 tahun datang untuk kontrol berkala bersama orang tuanya. Pemeriksaan belum dapat dilakukan karena anak ketakutan, mengamuk, menangis keras, menolak pencabutan, dan meminta dokter giginya. Ibu berulang kali bertanya apakah gigi anak akan dicabut serta meminta dokter berhati-hati. Faktor apakah yang memengaruhi perilaku anak?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0011-a",
+                  "text": "Riwayat medis sebelumnya"
+                },
+                {
+                  "id": "pedo-utm-q0011-b",
+                  "text": "Kekhawatiran atau kecemasan orang tua"
+                },
+                {
+                  "id": "pedo-utm-q0011-c",
+                  "text": "Usia pasien"
+                },
+                {
+                  "id": "pedo-utm-q0011-d",
+                  "text": "Jenis kelamin pasien"
+                },
+                {
+                  "id": "pedo-utm-q0011-e",
+                  "text": "Hubungan antarsaudara kandung"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0011-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Kecemasan orang tua dapat memengaruhi respons anak terhadap perawatan. Pertanyaan ibu yang berulang mengenai pencabutan merupakan petunjuk faktor tersebut pada skenario."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF4, nomor11. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅ 4 - Perilaku Anak pada Perawatan Gigi - Dok Ari.pdf, halaman PDF 12–13."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "AAPD, Behavior Guidance for the Pediatric Dental Patient, parental influences, tell-show-do dan Appendix2 Frankl scale.",
+                  "url": "https://www.aapd.org/globalassets/media/policies_guidelines/bp_behavguide.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 4",
+                "originalNumber": "11",
+                "originalKey": "B"
+              }
+            },
+            {
+              "id": "pedo-utm-q0012",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Trauma lokal yang disertai gangguan psikis akut, gangguan gizi, kebersihan mulut buruk, dan invasi bakteri spiroketa berkaitan dengan …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0012-a",
+                  "text": "Periodontitis prapubertas"
+                },
+                {
+                  "id": "pedo-utm-q0012-b",
+                  "text": "Periodontitis juvenil"
+                },
+                {
+                  "id": "pedo-utm-q0012-c",
+                  "text": "Gingivitis leukemia"
+                },
+                {
+                  "id": "pedo-utm-q0012-d",
+                  "text": "Gingivitis diabetik"
+                },
+                {
+                  "id": "pedo-utm-q0012-e",
+                  "text": "Acute necrotizing ulcerative gingivitis (ANUG)"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0012-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "ANUG berkaitan dengan infeksi mikroba yang melibatkan spiroketa pada kondisi pertahanan tubuh menurun. Stres, gangguan gizi, dan kebersihan mulut buruk merupakan faktor predisposisinya."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF4, nomor12. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅8 - Kelainan dan Penatalaksanaan Jaringan Penyangga pada Anak - Dok SR.pdf, halaman PDF 53–56."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "AAPD, Periodontal Diseases of Children and Adolescents, Necrotizing periodontal diseases: spirochetes, malnutrition dan emotional stress.",
+                  "url": "https://pre-prod.aapd.org/globalassets/media/policies_guidelines/e_periodontaldiseases.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 4",
+                "originalNumber": "12",
+                "originalKey": "E"
+              }
+            },
+            {
+              "id": "pedo-utm-q0014",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sebelum merestorasi gigi dengan GIC, dokter gigi menggunakan dentin conditioner. Apakah fungsinya?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0014-a",
+                  "text": "Menghilangkan smear layer"
+                },
+                {
+                  "id": "pedo-utm-q0014-b",
+                  "text": "Demineralisasi email"
+                },
+                {
+                  "id": "pedo-utm-q0014-c",
+                  "text": "Menghilangkan sisa makanan"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0014-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Dentin conditioner membantu menghilangkan smear layer sehingga permukaan gigi lebih siap berikatan dengan GIC. Kondisioner yang lazim digunakan mengandung asam poliakrilat ringan."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF4, nomor14. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "9 - Restorasi Gigi Sulung - Dok Dhyani.pdf, halaman PDF 45,63."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "GC, Cavity Conditioner Instructions for Use, indikasi: remove smear layer dan meningkatkan ikatan GIC.",
+                  "url": "https://www.gc.dental/europe/sites/europe.gc.dental/files/products/downloads/cavityconditioner/ifu/IFU_Cavity_Conditioner_W_1710412AH.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 4",
+                "originalNumber": "14",
+                "originalKey": "A"
+              }
+            },
+            {
+              "id": "pedo-utm-q0022",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 4 tahun datang untuk kontrol berkala bersama orang tuanya. Anak memiliki hambatan perkembangan intelektual dan lahir saat ibunya berusia 45 tahun. Pemeriksaan belum dapat dilakukan karena anak ketakutan, mengamuk, menangis keras, dan menolak disentuh. Menurut Frankl Behavior Rating Scale, perilaku anak termasuk kategori …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0022-a",
+                  "text": "Negatif"
+                },
+                {
+                  "id": "pedo-utm-q0022-b",
+                  "text": "Positif"
+                },
+                {
+                  "id": "pedo-utm-q0022-c",
+                  "text": "Sangat negatif"
+                },
+                {
+                  "id": "pedo-utm-q0022-d",
+                  "text": "Sangat positif"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0022-c",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Dalam skala Frankl, penolakan perawatan yang disertai tangisan keras dan ketakutan nyata termasuk sangat negatif. Penilaian didasarkan pada perilaku yang diamati, bukan pada diagnosis disabilitas anak."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF6, nomor22. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅ 4 - Perilaku Anak pada Perawatan Gigi - Dok Ari.pdf, halaman PDF 20–24."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "AAPD, Behavior Guidance for the Pediatric Dental Patient, parental influences, tell-show-do dan Appendix2 Frankl scale.",
+                  "url": "https://www.aapd.org/globalassets/media/policies_guidelines/bp_behavguide.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 6",
+                "originalNumber": "22",
+                "originalKey": "C"
+              }
+            },
+            {
+              "id": "pedo-utm-q0024",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 9 tahun datang dengan garis kehitaman pada gigi belakang tanpa nyeri. Gigi 46 mengalami karies superfisial pada pit dan fisura. Perawatan apakah yang tepat?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0024-a",
+                  "text": "PRR tipe A"
+                },
+                {
+                  "id": "pedo-utm-q0024-b",
+                  "text": "PRR tipe B"
+                },
+                {
+                  "id": "pedo-utm-q0024-c",
+                  "text": "PRR tipe C"
+                },
+                {
+                  "id": "pedo-utm-q0024-d",
+                  "text": "Kompomer"
+                },
+                {
+                  "id": "pedo-utm-q0024-e",
+                  "text": "GIC"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0024-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "PRR tipe A digunakan untuk lesi kecil yang terbatas pada email di pit dan fisura gigi permanen. Pendekatan ini mempertahankan jaringan sehat sambil menutup daerah yang rentan karies."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF7, nomor24. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "1 ✅- Diagnosis Karies Gigi Anak.pdf, halaman PDF 16."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "✅6 - Preventive Pediatric Dentistry - Dok Sri Ratna.pdf, halaman PDF 48."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 7",
+                "originalNumber": "24",
+                "originalKey": "A"
+              }
+            },
+            {
+              "id": "pedo-utm-q0025",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Gigi 46 mengalami karies superfisial pada pit dan fisura. Apakah diagnosisnya?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0025-a",
+                  "text": "Karies dentin dengan pulpa normal"
+                },
+                {
+                  "id": "pedo-utm-q0025-b",
+                  "text": "Karies email dengan pulpa normal"
+                },
+                {
+                  "id": "pedo-utm-q0025-c",
+                  "text": "Karies mencapai pulpa nonvital"
+                },
+                {
+                  "id": "pedo-utm-q0025-d",
+                  "text": "Karies mencapai pulpa vital"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0025-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Karies superfisial terbatas pada email dan belum mencapai dentin maupun pulpa. Pada klasifikasi kasus ini, keadaan tersebut dipasangkan dengan pulpa normal."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF9, nomor34. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "1 ✅- Diagnosis Karies Gigi Anak.pdf, halaman PDF 6,16."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 9",
+                "originalNumber": "34",
+                "originalKey": "B"
+              }
+            },
+            {
+              "id": "pedo-utm-q0026",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Aplikasi fluorida secara topikal dapat dilakukan melalui …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0026-a",
+                  "text": "Pasta gigi berfluorida dan obat kumur berfluorida"
+                },
+                {
+                  "id": "pedo-utm-q0026-b",
+                  "text": "Varnis fluorida dan susu berfluorida"
+                },
+                {
+                  "id": "pedo-utm-q0026-c",
+                  "text": "Fluoridasi air minum dan suplemen fluorida"
+                },
+                {
+                  "id": "pedo-utm-q0026-d",
+                  "text": "Gel fluorida dan fluoridasi air minum"
+                },
+                {
+                  "id": "pedo-utm-q0026-e",
+                  "text": "Varnis fluorida dan suplemen fluorida"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0026-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Fluorida topikal bekerja melalui kontak langsung dengan permukaan gigi. Pasta gigi dan obat kumur berfluorida termasuk cara pemberian topikal, sedangkan suplemen dan fluoridasi air minum dikelompokkan sebagai pemberian sistemik."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF7, nomor26. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "AAPD, Fluoride Therapy, pembagian fluoride sistemik dan topikal.",
+                  "url": "https://www.aapd.org/research/oral-health-policies--recommendations/fluoride-therapy/"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 7",
+                "originalNumber": "26",
+                "originalKey": "A"
+              }
+            },
+            {
+              "id": "pedo-utm-q0030",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 8 tahun datang bersama ibunya karena lidah tampak seperti berpulau-pulau. Kelainan tidak nyeri, dapat hilang, lalu muncul kembali di bagian lidah lain. Anak merasa malu karena diejek teman. Keadaan umum sehat, tidak sedang berobat atau mengonsumsi obat. Pemeriksaan ekstraoral normal. Dorsum lidah menunjukkan bercak merah yang rata dan licin, berbatas jelas dengan tepi keputihan. Apakah penyebab permukaan licin tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0030-a",
+                  "text": "Hipertrofi papila filiformis"
+                },
+                {
+                  "id": "pedo-utm-q0030-b",
+                  "text": "Kehilangan, deskuamasi, atau atrofi papila filiformis"
+                },
+                {
+                  "id": "pedo-utm-q0030-c",
+                  "text": "Pertumbuhan Candida di sela papila filiformis"
+                },
+                {
+                  "id": "pedo-utm-q0030-d",
+                  "text": "Akumulasi keratin dan pemanjangan papila filiformis"
+                },
+                {
+                  "id": "pedo-utm-q0030-e",
+                  "text": "Pigmen yang terperangkap di antara papila filiformis"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0030-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Hilangnya papila filiformis membuat daerah lidah tampak merah dan licin. Pola berpindah dengan tepi keputihan khas untuk geographic tongue, suatu kelainan yang umumnya jinak."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF8, nomor30. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF 32,35–36."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "IARC, Digital Manual for Early Diagnosis of Oral Neoplasia, geographic tongue: desquamation filiform papillae.",
+                  "url": "https://screening.iarc.fr/atlasoral_list.php?cat=F1&lang=1"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 8",
+                "originalNumber": "30",
+                "originalKey": "B"
+              }
+            },
+            {
+              "id": "pedo-utm-q0033",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 6 tahun datang dengan nyeri pada gigi belakang kiri bawah saat minum dingin. Gigi 75 mengalami karies berdiameter 2 mm pada permukaan mesial yang mencapai dentin. Sondasi(+), tes kloretil(+), serta perkusi dan palpasi(−). Apakah rencana perawatan yang tepat?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0033-a",
+                  "text": "Tumpatan kelas I dengan GIC"
+                },
+                {
+                  "id": "pedo-utm-q0033-b",
+                  "text": "Tumpatan kelas II dengan kompomer"
+                },
+                {
+                  "id": "pedo-utm-q0033-c",
+                  "text": "Tumpatan kelas III dengan kompomer"
+                },
+                {
+                  "id": "pedo-utm-q0033-d",
+                  "text": "Tumpatan kelas IV dengan kompomer"
+                },
+                {
+                  "id": "pedo-utm-q0033-e",
+                  "text": "Conservative adhesive restoration"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0033-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Kavitas pada permukaan mesial gigi molar termasuk kelas II karena mengenai permukaan proksimal gigi posterior. Kompomer merupakan salah satu bahan adhesif untuk merestorasi gigi sulung pada lokasi tersebut."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF9, nomor33. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "9 - Restorasi Gigi Sulung - Dok Dhyani.pdf, halaman PDF 16,54,82."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "ADA, Evidence-based Clinical Practice Guideline on Restorative Treatments for Caries Lesions, Chairside Guide Primary Teeth, klasifikasi permukaan: kelasI pit/fissure, kelasII proksimal posterior, kelasV servikal.",
+                  "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/13406_chairside_guide_caries_lesions_primary_teeth.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 9",
+                "originalNumber": "33",
+                "originalKey": "B"
+              }
+            },
+            {
+              "id": "pedo-utm-q0034",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Gigi 46 mengalami karies media pada pit dan fisura. Apakah diagnosisnya?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0034-a",
+                  "text": "Karies dentin dengan pulpa normal"
+                },
+                {
+                  "id": "pedo-utm-q0034-b",
+                  "text": "Karies email dengan pulpa normal"
+                },
+                {
+                  "id": "pedo-utm-q0034-c",
+                  "text": "Karies mencapai pulpa nonvital"
+                },
+                {
+                  "id": "pedo-utm-q0034-d",
+                  "text": "Karies mencapai pulpa vital"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0034-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Karies media mengenai dentin, tetapi belum mencapai pulpa. Dalam klasifikasi kedalaman lesi pada kasus ini, pilihan yang sesuai adalah karies dentin dengan pulpa normal."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF9, nomor35. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "1 ✅- Diagnosis Karies Gigi Anak.pdf, halaman PDF 6,17."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 9",
+                "originalNumber": "35",
+                "originalKey": "A"
+              }
+            },
+            {
+              "id": "pedo-utm-q0037",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 12 tahun datang bersama ibunya karena lidah terlihat berbelah-belah, tetapi tidak nyeri. Kelainan baru disadari ketika anak menjulurkan lidah saat bercanda. Ibu khawatir kelainan tersebut menandakan penyakit berat. Pemeriksaan ekstraoral dan intraoral tidak menunjukkan kelainan lain; kebersihan mulut baik. Apakah diagnosisnya?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0037-a",
+                  "text": "Makroglosia"
+                },
+                {
+                  "id": "pedo-utm-q0037-b",
+                  "text": "Ankiloglosia"
+                },
+                {
+                  "id": "pedo-utm-q0037-c",
+                  "text": "Fissured tongue"
+                },
+                {
+                  "id": "pedo-utm-q0037-d",
+                  "text": "Black hairy tongue"
+                },
+                {
+                  "id": "pedo-utm-q0037-e",
+                  "text": "Geographic tongue"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0037-c",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Fissured tongue berupa alur atau fisura pada permukaan lidah dan sering tidak menimbulkan nyeri. Kondisi ini umumnya merupakan variasi jinak; kebersihan lidah penting agar sisa makanan tidak terperangkap."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF10, nomor38. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF 22–25."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "IARC, Digital Manual for Early Diagnosis of Oral Neoplasia, fissured tongue.",
+                  "url": "https://screening.iarc.fr/atlasoral_list.php?cat=F2&lang=1"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 10",
+                "originalNumber": "38",
+                "originalKey": "C"
+              }
+            },
+            {
+              "id": "pedo-utm-q0040",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Proses pemusnahan hampir semua mikroorganisme patogen pada benda mati, kecuali sejumlah besar endospora bakteri, sehingga kontaminasi berkurang ke tingkat yang dapat diterima, disebut …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0040-a",
+                  "text": "Disinfeksi"
+                },
+                {
+                  "id": "pedo-utm-q0040-b",
+                  "text": "Sterilisasi"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0040-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Disinfeksi menurunkan atau menghilangkan banyak mikroorganisme patogen pada benda mati, tetapi tidak selalu mematikan spora bakteri. Sterilisasi bertujuan menghilangkan seluruh bentuk kehidupan mikroba, termasuk spora."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF11, nomor41. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "Kontrol Infeksi & Pemeriksaan Umum Anak.pdf, halaman PDF 4."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "CDC, Guideline for Disinfection and Sterilization, Definition of Terms.",
+                  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/introduction-methods-definition-of-terms.html"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 11",
+                "originalNumber": "41",
+                "originalKey": "A"
+              }
+            },
+            {
+              "id": "pedo-utm-q0042",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Salah satu temuan pemeriksaan pada karies yang mencapai pulpa vital adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0042-a",
+                  "text": "Sondasi negatif"
+                },
+                {
+                  "id": "pedo-utm-q0042-b",
+                  "text": "Nyeri spontan"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0042-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Nyeri spontan dapat ditemukan ketika karies sudah melibatkan pulpa vital yang meradang. Temuan tersebut perlu dipadukan dengan anamnesis dan pemeriksaan lain untuk menilai kondisi pulpa."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF11, nomor43. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "1 ✅- Diagnosis Karies Gigi Anak.pdf, halaman PDF 6,8,20."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 11",
+                "originalNumber": "43",
+                "originalKey": "B"
+              }
+            },
+            {
+              "id": "pedo-utm-q0044",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Tanda klinis abses dentoalveolar kronis adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0044-a",
+                  "text": "Fistula"
+                },
+                {
+                  "id": "pedo-utm-q0044-b",
+                  "text": "Trismus"
+                },
+                {
+                  "id": "pedo-utm-q0044-c",
+                  "text": "Mukobukal fold terangkat"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0044-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Fistula menjadi saluran drainase pus pada abses dentoalveolar kronis. Drainase dapat mengurangi tekanan dan nyeri, tetapi sumber infeksi tetap memerlukan penanganan."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF11, nomor47. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "1 ✅- Diagnosis Karies Gigi Anak.pdf, halaman PDF 24–25."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 11",
+                "originalNumber": "47",
+                "originalKey": "A"
+              }
+            },
+            {
+              "id": "pedo-utm-q0045",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sebuah gigi molar memiliki kavitas pada permukaan oklusal. Preparasi dan restorasi apakah yang sesuai?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0045-a",
+                  "text": "Preparasi dan restorasi kelas II"
+                },
+                {
+                  "id": "pedo-utm-q0045-b",
+                  "text": "Preparasi SSC"
+                },
+                {
+                  "id": "pedo-utm-q0045-c",
+                  "text": "Preparasi dan restorasi kelas I"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0045-c",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Kavitas pada pit dan fisura permukaan oklusal gigi posterior termasuk kelas I. Kelas II digunakan untuk keterlibatan permukaan proksimal gigi posterior."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF11, nomor48. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "9 - Restorasi Gigi Sulung - Dok Dhyani.pdf, halaman PDF 13,96."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "ADA, Evidence-based Clinical Practice Guideline on Restorative Treatments for Caries Lesions, Chairside Guide Primary Teeth, klasifikasi permukaan: kelasI pit/fissure, kelasII proksimal posterior, kelasV servikal.",
+                  "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/13406_chairside_guide_caries_lesions_primary_teeth.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 11",
+                "originalNumber": "48",
+                "originalKey": "C"
+              }
+            },
+            {
+              "id": "pedo-utm-q0046",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 5 tahun yang merupakan artis cilik memiliki karies servikal pada gigi 62. Berdasarkan lokasi kavitas, gigi 62 termasuk kelas …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0046-a",
+                  "text": "Kelas I"
+                },
+                {
+                  "id": "pedo-utm-q0046-b",
+                  "text": "Kelas II"
+                },
+                {
+                  "id": "pedo-utm-q0046-c",
+                  "text": "Kelas III"
+                },
+                {
+                  "id": "pedo-utm-q0046-d",
+                  "text": "Kelas IV"
+                },
+                {
+                  "id": "pedo-utm-q0046-e",
+                  "text": "Kelas V"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0046-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Kavitas di daerah servikal gigi anterior maupun posterior termasuk kelas V. Penentuan kelas didasarkan pada lokasi kavitas, bukan usia pasien atau kebutuhan estetiknya."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF11,12, nomor49. Sorotan dan anotasi ditinjau visual; bukan kunci resmi dosen."
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "9 - Restorasi Gigi Sulung - Dok Dhyani.pdf, halaman PDF 13."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "633880893399761057_23 UTM 6519 GITAR 🎸.pdf, halaman PDF12: catatan tertulis KARIES SERVIKAL dan legenda kelasV→servikal; lokasi klinis dinyatakan eksplisit tanpa perlu foto."
+                },
+                {
+                  "id": "ref-4",
+                  "citation": "ADA, Evidence-based Clinical Practice Guideline on Restorative Treatments for Caries Lesions, Chairside Guide Primary Teeth, klasifikasi permukaan: kelasI pit/fissure, kelasII proksimal posterior, kelasV servikal.",
+                  "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/13406_chairside_guide_caries_lesions_primary_teeth.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+                "location": "UTM 2023 par 1 (6519), halaman PDF 11, 12",
+                "originalNumber": "49",
+                "originalKey": "E"
+              }
+            },
+            {
+              "id": "pedo-utm-q0048",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 5 tahun datang bersama ibunya dengan keluhan perih dan rasa terbakar pada bibir. Anak sehat, tidak sedang menjalani perawatan, dan tidak mengonsumsi obat. Anak memiliki kebiasaan mengisap serta menjilat bibir. Pada pemeriksaan ekstraoral, vermilion tampak kering, kemerahan, terkelupas, dan pecah-pecah. Kelainan meluas ke kulit di sekitar bibir. Pemeriksaan intraoral tidak menunjukkan kelainan. Daerah manakah yang biasanya terkena kelainan tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0048-a",
+                  "text": "Kulit wajah sekitar bibir, vermilion dan sudut bibir"
+                },
+                {
+                  "id": "pedo-utm-q0048-b",
+                  "text": "Mukosa bukal, mukosa labial dan lidah"
+                },
+                {
+                  "id": "pedo-utm-q0048-c",
+                  "text": "Mukosa bukal"
+                },
+                {
+                  "id": "pedo-utm-q0048-d",
+                  "text": "Mukosa labial"
+                },
+                {
+                  "id": "pedo-utm-q0048-e",
+                  "text": "Lidah"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0048-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Kebiasaan menjilat bibir menimbulkan iritasi saliva pada vermilion dan kulit perioral. Batas kelainan dapat melintasi tepi merah bibir; sudut mulut juga dapat terkena."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF1, UTM6519 utama, no.2"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF10,22-25,32-36,60-65. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "DermNet, Lip licker’s dermatitis, bagian clinical features: eritema, kering, bersisik, dapat melintasi batas vermilion.",
+                  "url": "https://dermnetnz.org/topics/lip-lickers-dermatitis"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 1",
+                "originalNumber": "2",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0051",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 12 tahun datang bersama ibunya karena lidah terlihat berbelah-belah dan menyeramkan, tetapi tidak nyeri. Kelainan baru disadari ketika anak menjulurkan lidah saat bergurau. Ibu khawatir kelainan ini merupakan penyakit berat. Pemeriksaan ekstraoral dan intraoral tidak menunjukkan kelainan lain. Kebersihan mulut baik. Perawatan manakah yang tidak perlu diberikan?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0051-a",
+                  "text": "Instruksi menjaga kebersihan mulut tetap baik"
+                },
+                {
+                  "id": "pedo-utm-q0051-b",
+                  "text": "Instruksi menyikat lidah agar tetap bersih"
+                },
+                {
+                  "id": "pedo-utm-q0051-c",
+                  "text": "Diberikan kortikosteroid topikal dan antijamur"
+                },
+                {
+                  "id": "pedo-utm-q0051-d",
+                  "text": "Tidak perlu perawatan selama tidak ada keluhan sakit"
+                },
+                {
+                  "id": "pedo-utm-q0051-e",
+                  "text": "Penerangan pada ibu dan pasien bahwa bukan merupakan penyakit berat"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0051-c",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Lidah berfisura tanpa gejala umumnya tidak memerlukan obat. Perawatan berfokus pada kebersihan rongga mulut dan pembersihan celah lidah, serta penjelasan bahwa kondisi ini biasanya tidak berbahaya."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF3,4, UTM6519 utama, no.5"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF10,22-25,32-36,60-65. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "AAOM, Fissured Tongue, bagian diagnosis/treatment: variasi normal tidak berbahaya, higiene termasuk pembersihan lidah.",
+                  "url": "https://www.aaom.com/fissured-tongue"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 3, 4",
+                "originalNumber": "5",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0052",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pada pemeriksaan anak digunakan posisi knee-to-knee. Apa alasan penggunaan posisi tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0052-a",
+                  "text": "Dokter gigi dapat menahan pergerakan kaki anak"
+                },
+                {
+                  "id": "pedo-utm-q0052-b",
+                  "text": "Asisten dokter gigi dapat menahan pergerakan kaki anak"
+                },
+                {
+                  "id": "pedo-utm-q0052-c",
+                  "text": "Asisten dokter gigi dapat melihat keadaan rongga mulut anak dan mencatatnya"
+                },
+                {
+                  "id": "pedo-utm-q0052-d",
+                  "text": "Anak dapat melihat wajah ibunya, sementara ibunya dapat mengontrol pergerakan anaknya"
+                },
+                {
+                  "id": "pedo-utm-q0052-e",
+                  "text": "Asisten dokter gigi dapat dengan mudah mendengar dan mencatat hasil temuan dalam rongga mulut pasien yang didiktekan oleh dokter gigi"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0052-d",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Pada posisi knee-to-knee, kepala anak bertumpu pada pangkuan pemeriksa sementara tubuhnya tetap ditopang orang tua. Anak masih dapat melihat orang tuanya, dan orang tua membantu mendukung serta menstabilkan posisi anak."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF5, UTM6519 utama, no.7"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "Illinois Department of Public Health, Guidelines for Oral Health Care Providers Treating Pediatric Patients, halaman PDF2: anak dapat melihat orang tua dan memegang tangannya saat knee-to-knee.",
+                  "url": "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/prevention-wellness/oral-health/maternal-and-child-oral-health-programs/oral-health-in-illinois/Oral-Health-in-Illinois-Guidelines-for-Oral-Health-Care-Providers-Treating-Pediatric-Patients_Nov.17.2021.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 5",
+                "originalNumber": "7",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0054",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki usia 5 tahun datang diantar oleh ibunya ke RSGM dengan keluhan gigi bawah berlubang dan anak sering memasukkan tangan ke dalam mulut untuk mengorek sisa makan yang tertinggal. Pemeriksaan klinis menunjukkan karies dentin pada gigi75,74,84, dan85. Tindakan yang sesuai prinsip pada kasus di atas menurut skala prioritas dalam total patient care termasuk dalam …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0054-a",
+                  "text": "Control of disease"
+                },
+                {
+                  "id": "pedo-utm-q0054-b",
+                  "text": "Education dan motivation"
+                },
+                {
+                  "id": "pedo-utm-q0054-c",
+                  "text": "Restoration of function"
+                },
+                {
+                  "id": "pedo-utm-q0054-d",
+                  "text": "Maintenance of oral health"
+                },
+                {
+                  "id": "pedo-utm-q0054-e",
+                  "text": "Development of host resistance"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0054-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Keluhan sisa makanan dan karies aktif perlu ditangani pada tahap control of disease. Tahap ini mengurangi beban penyakit sebelum edukasi berkelanjutan, penguatan ketahanan gigi, dan pemulihan fungsi."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF6,7, UTM6519 utama, no.9"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "Pemeriksaan Lengkap.pdf, halaman PDF60-65. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 6, 7",
+                "originalNumber": "9",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0056",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Metode penilaian risiko karies yang secara manual mengelompokkan risiko berdasarkan faktor biologis, faktor protektif, dan kondisi klinis adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0056-a",
+                  "text": "American Academy of Pediatric Dentistry (AAPD) caries risk assessment tool"
+                },
+                {
+                  "id": "pedo-utm-q0056-b",
+                  "text": "(AAP) oral health risk assessment tool"
+                },
+                {
+                  "id": "pedo-utm-q0056-c",
+                  "text": "Cariogram"
+                },
+                {
+                  "id": "pedo-utm-q0056-d",
+                  "text": "Pre-vizer"
+                },
+                {
+                  "id": "pedo-utm-q0056-e",
+                  "text": "Irene’s donut"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0056-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Perangkat AAPD menggunakan formulir penilaian dengan faktor biologis, faktor protektif, dan temuan klinis. Hasilnya membantu menentukan tingkat risiko serta rencana pencegahan yang sesuai."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF8, UTM6519 utama, no.12"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅5 - Penilaian Risiko Karies Gigi Anak - Dok Sri Ratna.pdf, halaman PDF4,6-9,11-19. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "AAPD, Caries-risk Assessment and Management for Infants, Children, and Adolescents; revisi2022, forms dan perencanaan.",
+                  "url": "https://www.aapd.org/research/oral-health-policies--recommendations/caries-risk-assessment-and-management-for-infants-children-and-adolescents/"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 8",
+                "originalNumber": "12",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0057",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Kontraindikasi pemakaian CPP-ACP adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0057-a",
+                  "text": "Pasien datang dengan ECC"
+                },
+                {
+                  "id": "pedo-utm-q0057-b",
+                  "text": "Pasien anak alergi protein susu sapi"
+                },
+                {
+                  "id": "pedo-utm-q0057-c",
+                  "text": "Pasien anak berkebutuhan khusus"
+                },
+                {
+                  "id": "pedo-utm-q0057-d",
+                  "text": "Gigi permanen"
+                },
+                {
+                  "id": "pedo-utm-q0057-e",
+                  "text": "Gigi sulung"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0057-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "CPP-ACP mengandung kasein yang berasal dari protein susu. Karena itu, alergi protein susu merupakan kontraindikasi; alergi protein susu berbeda dari intoleransi laktosa."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF8,9, UTM6519 utama, no.13"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "GC Australasia, GC Tooth Mousse: CPP-ACP berasal dari susu, kontraindikasi alergi protein susu.",
+                  "url": "https://www.gc.dental/australasia/products/operatory/preventive/gc-tooth-moussetm"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 8, 9",
+                "originalNumber": "13",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0058",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 10 tahun datang bersama ayahnya dengan keluhan gigi belakang kiri bawah sering nyeri berdenyut. Ini merupakan kunjungan pertamanya ke dokter gigi. Hubungan anak dengan ayah kurang harmonis. Ayah sangat disiplin, sering memberi hukuman keras, dan mengancam akan memukul serta mencabut gigi anak. Di klinik, anak ketakutan, meronta-ronta, dan menolak pemeriksaan. Setelah dibujuk serta diajak melihat teman sebaya yang kooperatif saat dirawat, anak akhirnya bersedia menjalani perawatan. Faktor apakah yang memengaruhi perilaku anak tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0058-a",
+                  "text": "Perilaku orang tua yang terlalu melindungi"
+                },
+                {
+                  "id": "pedo-utm-q0058-b",
+                  "text": "Hubungan dengan saudara kandung"
+                },
+                {
+                  "id": "pedo-utm-q0058-c",
+                  "text": "Falsafah mendidik otoriter"
+                },
+                {
+                  "id": "pedo-utm-q0058-d",
+                  "text": "Kecemasan orang tua"
+                },
+                {
+                  "id": "pedo-utm-q0058-e",
+                  "text": "Usia anak"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0058-c",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Ancaman dan hukuman keras dalam pengasuhan mencerminkan pola otoriter. Pengalaman interaksi tersebut dapat meningkatkan kecemasan serta penolakan anak ketika menghadapi perawatan gigi."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF9,10, UTM6519 utama, no.14"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅ 4 - Perilaku Anak pada Perawatan Gigi - Dok Ari.pdf, halaman PDF20-42,47-59. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 9, 10",
+                "originalNumber": "14",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0059",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Contoh gingivitis akibat defisiensi vitamin adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0059-a",
+                  "text": "Gingivitis pellagra, gingivitis marginalis"
+                },
+                {
+                  "id": "pedo-utm-q0059-b",
+                  "text": "Gingivitis skorbutik dan Gingivitis pellagra"
+                },
+                {
+                  "id": "pedo-utm-q0059-c",
+                  "text": "Gingivitis hiperplastik sodium dilantin"
+                },
+                {
+                  "id": "pedo-utm-q0059-d",
+                  "text": "Gingivitis hiperplastik dan Gingivitis pellagra"
+                },
+                {
+                  "id": "pedo-utm-q0059-e",
+                  "text": "Gingivitis marginalis dan gingivitis skorbutik"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0059-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Gingivitis skorbutik berkaitan dengan kekurangan vitamin C, sedangkan pellagra berkaitan dengan defisiensi niasin atau vitamin B3. Keduanya berada dalam kelompok kelainan gingiva yang dipengaruhi keadaan sistemik."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF10, UTM6519 utama, no.15"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅8 - Kelainan dan Penatalaksanaan Jaringan Penyangga pada Anak - Dok SR.pdf, halaman PDF23-40,49-56. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 10",
+                "originalNumber": "15",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0061",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 6 tahun datang bersama ayahnya dengan keluhan gigi belakang kiri bawah nyeri setelah makan. Gigi 75 mengalami karies mencapai pulpa. Gingiva bukal tampak bengkak dan kemerahan. Tes sondasi, kloretil, perkusi, dan palpasi negatif. Radiograf tidak menunjukkan kelainan di sekitar akar; resorpsi akar mencapai sepertiga apikal. Apakah diagnosis gigi tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0061-a",
+                  "text": "Karies dentin"
+                },
+                {
+                  "id": "pedo-utm-q0061-b",
+                  "text": "karies mencapai pulpa vital"
+                },
+                {
+                  "id": "pedo-utm-q0061-c",
+                  "text": "karies mencapai pulpa nonvital"
+                },
+                {
+                  "id": "pedo-utm-q0061-d",
+                  "text": "abses dentoalveolar akut regio 75 karena 75 karies mencapai pulpa vital"
+                },
+                {
+                  "id": "pedo-utm-q0061-e",
+                  "text": "abses dentoalveolar kronis regio 75 karena 75 karies mencapai pulpa nonvital"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0061-c",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Tidak adanya respons pada tes sondasi dan dingin mengarah pada pulpa yang sudah tidak vital. Diagnosis tetap dinilai bersama keluhan, pemeriksaan jaringan sekitar, dan temuan radiografis."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF11,12, UTM6519 utama, no.17"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "AAPD, Pulp Therapy for Primary and Immature Permanent Teeth, diagnosis dan kandidat nonvital pulp treatment; restorability dipertimbangkan.",
+                  "url": "https://www.aapd.org/media/Policies_Guidelines/BP_PulpTherapy.pdf"
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "✅8 - Kelainan dan Penatalaksanaan Jaringan Penyangga pada Anak - Dok SR.pdf, halaman PDF23-40,49-56. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 11, 12",
+                "originalNumber": "17",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0062",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 11 tahun datang bersama ibunya karena sulit berbicara dengan jelas dan tidak dapat melafalkan huruf r. Anak sering diejek teman karena keluhan tersebut dan dirujuk oleh terapis wicara. Pemeriksaan ekstraoral tidak menunjukkan kelainan. Gerak lidah terbatas dan lidah tampak melekat pada dasar mulut. Kebersihan mulut baik. Apakah perawatan untuk kelainan tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0062-a",
+                  "text": "Biopsi"
+                },
+                {
+                  "id": "pedo-utm-q0062-b",
+                  "text": "Frenektomi"
+                },
+                {
+                  "id": "pedo-utm-q0062-c",
+                  "text": "Beri obat antijamur"
+                },
+                {
+                  "id": "pedo-utm-q0062-d",
+                  "text": "Beri keratolytic agent"
+                },
+                {
+                  "id": "pedo-utm-q0062-e",
+                  "text": "Beri obat kortikosteroid"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0062-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Perlekatan frenulum lingual yang membatasi gerak lidah dapat mengganggu fungsi bicara. Pada kasus yang membutuhkan koreksi setelah penilaian fungsi, pelepasan frenulum merupakan pilihan tindakan."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF13, UTM6519 utama, no.20"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF38–40: ankyloglossia, frenulum pendek/malposisi, keterbatasan gerak dan penatalaksanaan kasus berat."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 13",
+                "originalNumber": "20",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0064",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 5 tahun datang bersama ibunya dengan luka pada bibir bawah. Sehari sebelumnya, anak mendapat anestesi lokal untuk perawatan gigi. Setelah penyuntikan, anak rewel dan mengeluh tidak nyaman di sekitar mulut sebelah kiri. Ibu baru menyadari luka setelah pulang dari perawatan. Anak tidak mau makan karena bibir nyeri saat tersentuh makanan. Bibir kiri bawah agak bengkak, dengan ulkus berdasar rata, berbatas merah keputihan, dan ditutupi pseudomembran tipis keabu-abuan. Pemeriksaan intraoral menunjukkan tambalan sementara pada gigi 74 dan 75; gigi lain sehat. Kebersihan mulut baik. Apakah diagnosis kelainan bibir tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0064-a",
+                  "text": "Chemical burn"
+                },
+                {
+                  "id": "pedo-utm-q0064-b",
+                  "text": "Ulkus dekubitalis"
+                },
+                {
+                  "id": "pedo-utm-q0064-c",
+                  "text": "Ulkus traumatikus"
+                },
+                {
+                  "id": "pedo-utm-q0064-d",
+                  "text": "Exfoliative cheilitis"
+                },
+                {
+                  "id": "pedo-utm-q0064-e",
+                  "text": "Lip-licking cheilitis"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0064-c",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Bibir yang masih baal setelah anestesi dapat tergigit tanpa disadari sehingga terbentuk ulkus traumatik. Hubungan waktu dengan tindakan dan lokasi luka mendukung penyebab mekanis ini."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF14,15, UTM6519 utama, no.23"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF10,22-25,32-36,60-65. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "AAPD, Use of Local Anesthesia, postoperative instructions dan risiko tergigitnya bibir/pipi/lidah saat masih baal.",
+                  "url": "https://www.aapd.org/media/Policies_Guidelines/BP_LocalAnesthesia.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 14, 15",
+                "originalNumber": "23",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0065",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Manakah pernyataan yang salah tentang penyakit periodontal pada anak?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0065-a",
+                  "text": "Dapat disebabkan oleh keadaan defisiensi vitamin"
+                },
+                {
+                  "id": "pedo-utm-q0065-b",
+                  "text": "Insidensinya tinggi pada anak dibandingkan pada orang dewasa"
+                },
+                {
+                  "id": "pedo-utm-q0065-c",
+                  "text": "Gingivitis merupakan kelainan periodontal yang paling banyak dijumpai pada anak"
+                },
+                {
+                  "id": "pedo-utm-q0065-d",
+                  "text": "Terapi utamanya adalah menghilangkan faktor iritasi dan peningkatan kebersihan mulut"
+                },
+                {
+                  "id": "pedo-utm-q0065-e",
+                  "text": "Pencegahan yang perlu dilakukan adalah dengan melakukan pendidikan kesehatan gigi dan kontrol diet"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0065-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Gingivitis memang sering ditemukan pada anak, tetapi pernyataan bahwa seluruh penyakit periodontal lebih sering terjadi pada anak dibandingkan dewasa tidak tepat. Kerusakan periodontal lanjut lebih banyak ditemukan pada kelompok usia yang lebih tua."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF15,16, UTM6519 utama, no.24"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅8 - Kelainan dan Penatalaksanaan Jaringan Penyangga pada Anak - Dok SR.pdf, halaman PDF23-40,49-56. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 15, 16",
+                "originalNumber": "24",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0066",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pemeriksaan subjektif terdiri atas …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0066-a",
+                  "text": "Informasi statistik, informed consent, alasan atau tujuan kunjungan, dan riwayat kesehatan umum"
+                },
+                {
+                  "id": "pedo-utm-q0066-b",
+                  "text": "Pemeriksaan klinis termasuk berat dan tinggi badan"
+                },
+                {
+                  "id": "pedo-utm-q0066-c",
+                  "text": "Pemeriksaan ekstraoral dan intraoral"
+                },
+                {
+                  "id": "pedo-utm-q0066-d",
+                  "text": "Pemeriksaan radiografis"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0066-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Pemeriksaan subjektif menghimpun informasi melalui anamnesis, termasuk identitas, tujuan kunjungan, dan riwayat kesehatan. Pemeriksaan fisik, radiografis, serta penunjang merupakan kelompok objektif."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF17, UTM6519 utama, no.26"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "Pemeriksaan Lengkap.pdf, halaman PDF7-17,36-37. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 17",
+                "originalNumber": "26",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0067",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 11 tahun datang bersama ibunya karena sulit berbicara dengan jelas dan tidak dapat melafalkan huruf r. Anak sering diejek teman karena keluhan tersebut dan dirujuk oleh terapis wicara. Pemeriksaan ekstraoral tidak menunjukkan kelainan. Gerak lidah terbatas dan lidah tampak melekat pada dasar mulut. Kebersihan mulut baik. Apakah diagnosis kelainan tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0067-a",
+                  "text": "Lingua nigra"
+                },
+                {
+                  "id": "pedo-utm-q0067-b",
+                  "text": "Ankyloglossia"
+                },
+                {
+                  "id": "pedo-utm-q0067-c",
+                  "text": "Fissured tongue"
+                },
+                {
+                  "id": "pedo-utm-q0067-d",
+                  "text": "Geographic tongue"
+                },
+                {
+                  "id": "pedo-utm-q0067-e",
+                  "text": "Black hairy tongue"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0067-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Ankyloglossia terjadi ketika frenulum lingual membatasi mobilitas lidah. Temuan lidah melekat pada dasar mulut disertai keterbatasan pelafalan mendukung kelainan ini."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF18, UTM6519 utama, no.28"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF38–40: ankyloglossia, frenulum pendek/malposisi, keterbatasan gerak dan penatalaksanaan kasus berat."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 18",
+                "originalNumber": "28",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0068",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Informed consent merupakan bagian dari …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0068-a",
+                  "text": "Pemeriksaan tambahan"
+                },
+                {
+                  "id": "pedo-utm-q0068-b",
+                  "text": "Pemeriksaan subjektif"
+                },
+                {
+                  "id": "pedo-utm-q0068-c",
+                  "text": "Pemeriksaan objektif"
+                },
+                {
+                  "id": "pedo-utm-q0068-d",
+                  "text": "Pemeriksaan umum"
+                },
+                {
+                  "id": "pedo-utm-q0068-e",
+                  "text": "Pemeriksaan Klinis"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0068-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Dalam susunan pemeriksaan subjektif, dokumen persetujuan dicatat bersama identitas dan informasi kunjungan pasien. Persetujuan tetap merupakan proses komunikasi, bukan hanya pengisian formulir."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF18, UTM6519 utama, no.29"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "Pemeriksaan Lengkap.pdf, halaman PDF7-17,36-37. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 18",
+                "originalNumber": "29",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0073",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Dalam pemeriksaan lengkap indeks kebersihan mulut merupakan bagian dari …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0073-a",
+                  "text": "Wawancara"
+                },
+                {
+                  "id": "pedo-utm-q0073-b",
+                  "text": "Pemeriksaan klinis"
+                },
+                {
+                  "id": "pedo-utm-q0073-c",
+                  "text": "Pemeriksaan umum"
+                },
+                {
+                  "id": "pedo-utm-q0073-d",
+                  "text": "Pemeriksaan intraoral"
+                },
+                {
+                  "id": "pedo-utm-q0073-e",
+                  "text": "Pemeriksaan tambahan"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0073-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Indeks kebersihan mulut merupakan tes tambahan untuk melengkapi penilaian klinis. Nilai indeks membantu memantau plak dan kebersihan mulut secara lebih terukur."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF21,22, UTM6519 utama, no.35"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "Pemeriksaan Lengkap.pdf, halaman PDF7-17,36-37. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 21, 22",
+                "originalNumber": "35",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0074",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak berusia 6 tahun datang bersama ibunya dengan keluhan gigi berlubang dan nyeri saat makan. Ini merupakan kunjungan pertamanya ke dokter gigi. Pemeriksaan belum dapat dilakukan karena anak takut, mengamuk, menangis keras, dan menolak disentuh. Menurut klasifikasi Wright, anak tersebut termasuk kelompok berpotensi kooperatif. Apakah alasan pengelompokan tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0074-a",
+                  "text": "Memiliki keluhan sakit gigi"
+                },
+                {
+                  "id": "pedo-utm-q0074-b",
+                  "text": "Jenis kelamin pasien perempuan"
+                },
+                {
+                  "id": "pedo-utm-q0074-c",
+                  "text": "Pasien dalam tahap prakooperatif"
+                },
+                {
+                  "id": "pedo-utm-q0074-d",
+                  "text": "Kunjungan pertama pasien ke dokter gigi"
+                },
+                {
+                  "id": "pedo-utm-q0074-e",
+                  "text": "Pasien menunjukkan perilaku tidak terkontrol"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0074-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Perilaku tidak terkontrol termasuk dalam kelompok berpotensi kooperatif menurut Wright. Kemampuan anak untuk bekerja sama dapat dikembangkan dengan pendekatan yang sesuai terhadap rasa takutnya."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF22, UTM6519 utama, no.36"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅ 4 - Perilaku Anak pada Perawatan Gigi - Dok Ari.pdf, halaman PDF20-42,47-59. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 22",
+                "originalNumber": "36",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0075",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Hal-hal berikut adalah salah mengenai obat kumur mengandung fluor:"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0075-a",
+                  "text": "Mengandung sediaan fluor berupa NaF"
+                },
+                {
+                  "id": "pedo-utm-q0075-b",
+                  "text": "Kontraindikasi bagi anak di bawah 6 tahun"
+                },
+                {
+                  "id": "pedo-utm-q0075-c",
+                  "text": "Baik digunakan pada pasien dengan xerostomia pascaradiasi"
+                },
+                {
+                  "id": "pedo-utm-q0075-d",
+                  "text": "Baik digunakan pada pasien dengan alat ortodonti"
+                },
+                {
+                  "id": "pedo-utm-q0075-e",
+                  "text": "Kontraindikasi bagi anak yang tidak dapat menyikat gigi sendiri"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0075-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Ketidakmampuan menyikat gigi sendiri bukan kontraindikasi mutlak obat kumur fluor. Kemampuan berkumur dan meludah, usia, serta pengawasan perlu dinilai untuk mengurangi risiko larutan tertelan."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF23, UTM6519 utama, no.38"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "ADA, Fluoride: Topical and Systemic Supplements, mouthrinses umumnya untuk anak6tahun ke atas karena risiko tertelan.",
+                  "url": "https://www.ada.org/resources/ada-library/oral-health-topics/fluoride-topical-and-systemic-supplements/"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 23",
+                "originalNumber": "38",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0078",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 11 tahun datang bersama ibunya karena sulit berbicara dengan jelas dan tidak dapat melafalkan huruf r. Anak sering diejek teman karena keluhan tersebut dan dirujuk oleh terapis wicara. Pemeriksaan ekstraoral tidak menunjukkan kelainan. Gerak lidah terbatas dan lidah tampak melekat pada dasar mulut. Kebersihan mulut baik. Apakah penyebab keadaan lidah tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0078-a",
+                  "text": "Malposisi frenulum lingualis yang terlalu tebal dan pendek"
+                },
+                {
+                  "id": "pedo-utm-q0078-b",
+                  "text": "Malposisi frenulum labialis yang terlalu tebal dan pendek"
+                },
+                {
+                  "id": "pedo-utm-q0078-c",
+                  "text": "Akumulasi keratin dan pemanjangan papila filiformis (black hairy tongue)"
+                },
+                {
+                  "id": "pedo-utm-q0078-d",
+                  "text": "Kehilangan / deskuamasi papila filiformis (geographic tongue)"
+                },
+                {
+                  "id": "pedo-utm-q0078-e",
+                  "text": "Pembesaran / hypertrophy pada lidah (macroglossia)"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0078-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Frenulum lingual yang pendek, tebal, atau melekat tidak tepat dapat membatasi gerak lidah. Hal ini menjelaskan ankyloglossia; kelainan papila atau pembesaran lidah merupakan proses yang berbeda."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF24, UTM6519 utama, no.41"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF38–40: ankyloglossia, frenulum pendek/malposisi, keterbatasan gerak dan penatalaksanaan kasus berat."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 24",
+                "originalNumber": "41",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0080",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Gingivitis yang pada pemeriksaan klinis ditemukan jaringan nekrosis adalah:"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0080-a",
+                  "text": "Gingivitis erupsi dan gingivitis leukemia"
+                },
+                {
+                  "id": "pedo-utm-q0080-b",
+                  "text": "Gingivitis diabetik dan gingivitis pellagra"
+                },
+                {
+                  "id": "pedo-utm-q0080-c",
+                  "text": "Gingivitis diabetik dan gingivitis skorbutik"
+                },
+                {
+                  "id": "pedo-utm-q0080-d",
+                  "text": "Gingivitis pellagrous dan gingivitis marginalis"
+                },
+                {
+                  "id": "pedo-utm-q0080-e",
+                  "text": "Gingivitis hiperplastika dilantin dan gingivitis logam berat"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0080-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Pellagra dan diabetes yang tidak terkontrol dapat berkaitan dengan perubahan gingiva berat, termasuk nekrosis. Gambaran ini berbeda dari pembesaran gingiva fibrotik akibat obat atau gingivitis marginal sederhana."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF25, UTM6519 utama, no.45"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅8 - Kelainan dan Penatalaksanaan Jaringan Penyangga pada Anak - Dok SR.pdf, halaman PDF23-40,49-56. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 25",
+                "originalNumber": "45",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0082",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 8 tahun datang bersama ibunya ke RSGM FKG Usakti karena lidah tampak seperti berpulau-pulau. Kelainan tidak nyeri, dapat hilang, lalu muncul kembali di bagian lidah lain. Anak merasa malu karena sering diejek teman. Anak sehat, tidak sedang menjalani perawatan, dan tidak mengonsumsi obat. Pemeriksaan ekstraoral tidak menunjukkan kelainan. Pada dorsum lidah terdapat bercak merah dengan permukaan rata dan licin, berbatas jelas dengan tepi keputihan. Apakah diagnosis kelainan tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0082-a",
+                  "text": "Macroglossia"
+                },
+                {
+                  "id": "pedo-utm-q0082-b",
+                  "text": "Ankyloglossia"
+                },
+                {
+                  "id": "pedo-utm-q0082-c",
+                  "text": "Fissured tongue"
+                },
+                {
+                  "id": "pedo-utm-q0082-d",
+                  "text": "Black hairy tongue"
+                },
+                {
+                  "id": "pedo-utm-q0082-e",
+                  "text": "Geographic tongue"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0082-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Bercak merah licin yang berpindah tempat dan dibatasi tepi keputihan khas geographic tongue. Polanya dapat menghilang lalu muncul di lokasi lain tanpa menunjukkan penyakit berat."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF26,27, UTM6519 utama, no.47"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF10,22-25,32-36,60-65. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "CDC/NHANESIII, Oral Examination Component, kriteria lesi lidah: geographic tongue dan kehilangan papila filiformis.",
+                  "url": "https://wwwn.cdc.gov/nchs/data/nhanes3/manuals/dental.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 26, 27",
+                "originalNumber": "47",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0084",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 10 tahun datang bersama ayahnya dengan keluhan gigi belakang kiri bawah sering nyeri berdenyut. Ini merupakan kunjungan pertamanya ke dokter gigi. Hubungan anak dengan ayah kurang harmonis. Ayah sangat disiplin, sering memberi hukuman keras, dan mengancam akan memukul serta mencabut gigi anak. Di klinik, anak ketakutan, meronta-ronta, dan menolak pemeriksaan. Setelah dibujuk serta diajak melihat teman sebaya yang kooperatif saat dirawat, anak akhirnya bersedia menjalani perawatan. Apakah jenis rasa takut yang dialami anak tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0084-a",
+                  "text": "Rasa takut akibat rangsang tidak enak yang pernah dialami orangtua pasien"
+                },
+                {
+                  "id": "pedo-utm-q0084-b",
+                  "text": "Rasa takut akibat yang diceritakan oleh teman pasien"
+                },
+                {
+                  "id": "pedo-utm-q0084-c",
+                  "text": "Rasa takut akibat usia anak terlalu muda"
+                },
+                {
+                  "id": "pedo-utm-q0084-d",
+                  "text": "Rasa takut subjektif"
+                },
+                {
+                  "id": "pedo-utm-q0084-e",
+                  "text": "Rasa takut objektif"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0084-d",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Rasa takut subjektif timbul dari informasi atau sugesti orang lain tanpa harus mengalami tindakan yang menakutkan sendiri. Ancaman tentang pencabutan dari ayah merupakan petunjuk utama pada kunjungan pertama ini."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF28,29, UTM6519 utama, no.51"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅ 4 - Perilaku Anak pada Perawatan Gigi - Dok Ari.pdf, halaman PDF20-42,47-59. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 28, 29",
+                "originalNumber": "51",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0086",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak laki-laki berusia 5 tahun datang bersama ibunya dengan keluhan gigi belakang kanan bawah nyeri saat minum dingin, tanpa nyeri spontan. Gigi 84 mengalami karies berdiameter 2 mm pada permukaan distal yang mencapai pulpa. Hasil sondasi (+), tes kloretil (++), serta perkusi dan palpasi (−). Apakah diagnosis gigi tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0086-a",
+                  "text": "Karies email"
+                },
+                {
+                  "id": "pedo-utm-q0086-b",
+                  "text": "Karies dentin"
+                },
+                {
+                  "id": "pedo-utm-q0086-c",
+                  "text": "Karies mencapai pulpa vital"
+                },
+                {
+                  "id": "pedo-utm-q0086-d",
+                  "text": "Karies mencapai pulpa nonvital"
+                },
+                {
+                  "id": "pedo-utm-q0086-e",
+                  "text": "Karies mencapai pulpa nonvital disertai dento alveolar abses kronis"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0086-c",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Respons positif terhadap rangsangan dingin dan sondasi menunjukkan masih adanya jaringan pulpa yang responsif. Pada pilihan yang tersedia, temuan ini sesuai karies mencapai pulpa vital, bukan pulpa yang sudah nekrotik."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF29,30, UTM6519 utama, no.54"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "AAPD, Pulp Therapy for Primary and Immature Permanent Teeth, diagnosis dan kandidat nonvital pulp treatment; restorability dipertimbangkan.",
+                  "url": "https://www.aapd.org/media/Policies_Guidelines/BP_PulpTherapy.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 29, 30",
+                "originalNumber": "54",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0087",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Skor Apgar merupakan salah satu penilaian fisik bayi yang secara rutin dilakukan pada …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0087-a",
+                  "text": "Menit kelima dan menit kesepuluh setelah bayi lahir"
+                },
+                {
+                  "id": "pedo-utm-q0087-b",
+                  "text": "Menit kedua dan menit kelima belas setelah bayi lahir"
+                },
+                {
+                  "id": "pedo-utm-q0087-c",
+                  "text": "Menit pertama dan menit kesepuluh setelah bayi lahir"
+                },
+                {
+                  "id": "pedo-utm-q0087-d",
+                  "text": "Menit ketiga dan menit keenam setelah bayi lahir"
+                },
+                {
+                  "id": "pedo-utm-q0087-e",
+                  "text": "Menit pertama dan menit kelima setelah bayi lahir"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0087-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Skor Apgar dinilai pada menit pertama dan kelima setelah kelahiran. Penilaian menggambarkan keadaan awal bayi dan respons adaptasinya, bukan prediksi tunggal kesehatan jangka panjang."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF30,31, UTM6519 utama, no.56"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "Kontrol Infeksi & Pemeriksaan Umum Anak.pdf, halaman PDF18-24,27. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "MedlinePlus/NLM, Apgar score: pemeriksaan pada menit1 dan5 setelah lahir.",
+                  "url": "https://medlineplus.gov/ency/article/003402.htm"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 30, 31",
+                "originalNumber": "56",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0088",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pengukuran suhu tubuh, frekuensi nadi, tekanan darah, dan laju napas termasuk pemeriksaan …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0088-a",
+                  "text": "Tanda vital"
+                },
+                {
+                  "id": "pedo-utm-q0088-b",
+                  "text": "Keadaan umum"
+                },
+                {
+                  "id": "pedo-utm-q0088-c",
+                  "text": "Data antropometri (berat badan dan tinggi badan, lingkar dada tangan kepala)"
+                },
+                {
+                  "id": "pedo-utm-q0088-d",
+                  "text": "Pemeriksaan umum"
+                },
+                {
+                  "id": "pedo-utm-q0088-e",
+                  "text": "Pemeriksaan sistem organ"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0088-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Suhu tubuh, frekuensi nadi, tekanan darah, dan laju napas adalah tanda vital. Pengukurannya membantu menilai keadaan fisiologis umum anak sebelum perawatan."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF31, UTM6519 utama, no.57"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "Kontrol Infeksi & Pemeriksaan Umum Anak.pdf, halaman PDF18-24,27. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 31",
+                "originalNumber": "57",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0090",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pernyataan manakah yang salah mengenai preventive resin restoration (PRR)?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0090-a",
+                  "text": "PRR tipe B dan C memerlukan bahan pelindung pulpa atau basis"
+                },
+                {
+                  "id": "pedo-utm-q0090-b",
+                  "text": "PRR tipe A menggunakan bahan tumpatan resin yang flowable"
+                },
+                {
+                  "id": "pedo-utm-q0090-c",
+                  "text": "Dilakukan pada gigi dengan karies email hingga dentin"
+                },
+                {
+                  "id": "pedo-utm-q0090-d",
+                  "text": "Pengambilan jaringan karies dengan intervensi minimal"
+                },
+                {
+                  "id": "pedo-utm-q0090-e",
+                  "text": "Bahan yang dapat digunakan antara lain komposit"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0090-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "PRR tipe B terbatas pada dentin yang relatif dangkal, sedangkan tipe C menjangkau dentin yang lebih dalam. Kebutuhan bahan pelindung pulpa ditentukan oleh kedalaman kavitas, sehingga tidak selalu diperlukan pada kedua tipe."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF32,33, UTM6519 utama, no.59"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅6 - Preventive Pediatric Dentistry - Dok Sri Ratna.pdf, halaman PDF41-48. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 32, 33",
+                "originalNumber": "59",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0093",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pernyataan manakah yang salah mengenai penilaian risiko karies pada anak?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0093-a",
+                  "text": "Sebagai alat memotivasi pasien"
+                },
+                {
+                  "id": "pedo-utm-q0093-b",
+                  "text": "Sarana pemanggilan ulang pasien"
+                },
+                {
+                  "id": "pedo-utm-q0093-c",
+                  "text": "Untuk identifikasi individu yang rentan"
+                },
+                {
+                  "id": "pedo-utm-q0093-d",
+                  "text": "Dapat dilakukan secara elektronik ataupun manual"
+                },
+                {
+                  "id": "pedo-utm-q0093-e",
+                  "text": "Sebaiknya dilakukan di akhir perawatan untuk bahan evaluasi"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0093-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Penilaian risiko dilakukan sejak awal untuk membantu memilih tindakan pencegahan dan perawatan. Risiko perlu ditinjau ulang selama pemantauan, bukan baru dinilai setelah seluruh perawatan berakhir."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF34,35, UTM6519 utama, no.63"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅5 - Penilaian Risiko Karies Gigi Anak - Dok Sri Ratna.pdf, halaman PDF4,6-9,11-19. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 34, 35",
+                "originalNumber": "63",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0097",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 5 tahun datang bersama ibunya karena banyak gigi berlubang. Gigi 84 dan 85 mengalami karies dentin pada permukaan mesio-oklusal dan disto-oklusal. Gigi 53, 52, 51, dan 63 mengalami karies dentin di daerah servikal labial, mesial, dan distal. Gigi 73, 72, 71, 81, dan 82 mengalami karies email. Pada permukaan bukal gigi 83 terlihat white spot. Apakah jenis karies pada anak tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0097-a",
+                  "text": "Karies permukaan licin"
+                },
+                {
+                  "id": "pedo-utm-q0097-b",
+                  "text": "Karies rampan"
+                },
+                {
+                  "id": "pedo-utm-q0097-c",
+                  "text": "Karies kronis"
+                },
+                {
+                  "id": "pedo-utm-q0097-d",
+                  "text": "Karies botol"
+                },
+                {
+                  "id": "pedo-utm-q0097-e",
+                  "text": "Karies akut"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0097-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Karies yang melibatkan banyak gigi dan berbagai permukaan, termasuk gigi anterior bawah, menunjukkan pola karies yang meluas. Pola distribusi ini mendukung istilah karies rampan pada pilihan yang tersedia."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF37, UTM6519 utama, no.69"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅5 - Penilaian Risiko Karies Gigi Anak - Dok Sri Ratna.pdf, halaman PDF4,6-9,11-19. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "Ripa LW, Nursing caries: a comprehensive review. Pediatric Dentistry1988;10(4):268–282; halaman PDF1 membedakan nursing caries dari classical rampant caries melalui keterlibatan insisivus mandibula.",
+                  "url": "https://www.aapd.org/globalassets/media/publications/archives/ripa-10-04.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 37",
+                "originalNumber": "69",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0098",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 5 tahun datang bersama ibunya dengan keluhan perih dan rasa terbakar pada bibir. Anak sehat, tidak sedang menjalani perawatan, dan tidak mengonsumsi obat. Anak memiliki kebiasaan mengisap serta menjilat bibir. Pada pemeriksaan ekstraoral, vermilion tampak kering, kemerahan, terkelupas, dan pecah-pecah. Kelainan meluas ke kulit di sekitar bibir. Pemeriksaan intraoral tidak menunjukkan kelainan. Apakah diagnosis kelainan bibir tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0098-a",
+                  "text": "Chemical burn"
+                },
+                {
+                  "id": "pedo-utm-q0098-b",
+                  "text": "Ulkus Dekubitalis"
+                },
+                {
+                  "id": "pedo-utm-q0098-c",
+                  "text": "Lip-licking Cheilitis"
+                },
+                {
+                  "id": "pedo-utm-q0098-d",
+                  "text": "Ulkus Traumatikus"
+                },
+                {
+                  "id": "pedo-utm-q0098-e",
+                  "text": "Angioneurotic Edema"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0098-c",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Menjilat bibir berulang menyebabkan iritasi saliva pada bibir dan kulit sekitarnya. Bibir kering, kemerahan, pecah-pecah, dan kelainan yang meluas melewati vermilion sesuai lip-licking cheilitis."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF38, UTM6519 utama, no.71"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF10,22-25,32-36,60-65. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "DermNet, Lip licker’s dermatitis, bagian clinical features: eritema, kering, bersisik, dapat melintasi batas vermilion.",
+                  "url": "https://dermnetnz.org/topics/lip-lickers-dermatitis"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 38",
+                "originalNumber": "71",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0100",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Prosedur untuk memperkirakan timbulnya karies pada masa mendatang, sebelum penyakit tampak secara klinis, disebut …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0100-a",
+                  "text": "Prosedur mengamati onset terjadinya karies"
+                },
+                {
+                  "id": "pedo-utm-q0100-b",
+                  "text": "Penentuan rencana perawatan karies"
+                },
+                {
+                  "id": "pedo-utm-q0100-c",
+                  "text": "Prosedur melihat prognosis karies"
+                },
+                {
+                  "id": "pedo-utm-q0100-d",
+                  "text": "Penilaian risiko karies"
+                },
+                {
+                  "id": "pedo-utm-q0100-e",
+                  "text": "Penegakan diagnosis"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0100-d",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Penilaian risiko karies memperkirakan kemungkinan munculnya karies di masa mendatang. Hasilnya dipakai untuk menyesuaikan pencegahan, interval kontrol, dan kebutuhan perawatan."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF39, UTM6519 utama, no.73"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "✅5 - Penilaian Risiko Karies Gigi Anak - Dok Sri Ratna.pdf, halaman PDF4,6-9,11-19. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 39",
+                "originalNumber": "73",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0101",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak perempuan berusia 12 tahun datang bersama ibunya karena lidah terlihat berbelah-belah dan menyeramkan, tetapi tidak nyeri. Kelainan baru disadari ketika anak menjulurkan lidah saat bergurau. Ibu khawatir kelainan ini merupakan penyakit berat. Pemeriksaan ekstraoral dan intraoral tidak menunjukkan kelainan lain. Kebersihan mulut baik. Apakah penyebab keadaan lidah tersebut?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0101-a",
+                  "text": "Pembesaran/ hypertrophy pada lidah"
+                },
+                {
+                  "id": "pedo-utm-q0101-b",
+                  "text": "Kehilangan/ deskuamasi papila filiformis"
+                },
+                {
+                  "id": "pedo-utm-q0101-c",
+                  "text": "Akumulasi keratin dan pemanjangan papila filiformis"
+                },
+                {
+                  "id": "pedo-utm-q0101-d",
+                  "text": "Malposisi frenulum lingualis yang terlalu tebal dan pendek"
+                },
+                {
+                  "id": "pedo-utm-q0101-e",
+                  "text": "Merupakan salah satu bentuk kelainan/ variasi tumbuh kembang lidah"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0101-e",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Lidah berfisura umumnya dipandang sebagai variasi bentuk atau perkembangan lidah. Penyebab pastinya belum diketahui; kelainan ini berbeda dari kehilangan papila, hipertrofi papila, atau perlekatan frenulum."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf, halaman PDF39, UTM6519 utama, no.74"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "DW. ADG_ 5.13 Jaringan Lunak 2026_September.pdf, halaman PDF10,22-25,32-36,60-65. Materi lokal yang diberikan pengguna; konteks konsep ditinjau."
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "AAOM, Fissured Tongue, bagian diagnosis/treatment: variasi normal tidak berbahaya, higiene termasuk pembersihan lidah.",
+                  "url": "https://www.aaom.com/fissured-tongue"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+                "location": "UTM6519 utama, halaman PDF 39",
+                "originalNumber": "74",
+                "originalKey": "Tidak ditandai pada berkas"
+              }
+            },
+            {
+              "id": "pedo-utm-q0110",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pada gigi sulung dengan karies mencapai pulpa nonvital, pilihan perawatan pulpa yang sesuai adalah …."
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0110-a",
+                  "text": "Pulp capping"
+                },
+                {
+                  "id": "pedo-utm-q0110-b",
+                  "text": "Perawatan saluran akar (pulpektomi)"
+                },
+                {
+                  "id": "pedo-utm-q0110-c",
+                  "text": "Pulpotomi"
+                },
+                {
+                  "id": "pedo-utm-q0110-d",
+                  "text": "Restorasi kompomer"
+                },
+                {
+                  "id": "pedo-utm-q0110-e",
+                  "text": "Restorasi GIC"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0110-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Pulpektomi mengangkat jaringan pulpa yang terinfeksi atau nekrotik dari kamar dan saluran akar. Pada gigi sulung nonvital yang masih layak dipertahankan, tindakan ini berbeda dari pulpotomi yang ditujukan untuk mempertahankan pulpa radikular yang masih vital."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM 6519 angk 21 PASLUL.pdf, halaman PDF 21, UTM 6519 Angkatan 21 Par 2, no.14"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "AAPD, Pulp Therapy for Primary and Immature Permanent Teeth, halaman PDF4: pulpektomi untuk gigi sulung dengan nekrosis/irreversible pulpitis; pemilihan bergantung restorabilitas dan akar.",
+                  "url": "https://www.aapd.org/globalassets/media/policies_guidelines/bp_pulptherapy.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM 6519 angk 21 PASLUL.pdf",
+                "location": "UTM 6519 Angkatan 21 Par 2, halaman PDF 21",
+                "originalNumber": "14",
+                "originalKey": "B"
+              }
+            },
+            {
+              "id": "pedo-utm-q0116",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Gigi 75 telah menjalani perawatan saluran akar dan ditumpat dengan GIC. Apakah perawatan selanjutnya?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-utm-q0116-a",
+                  "text": "Stainless steel crown"
+                },
+                {
+                  "id": "pedo-utm-q0116-b",
+                  "text": "Aplikasi pit and fissure sealant saja"
+                },
+                {
+                  "id": "pedo-utm-q0116-c",
+                  "text": "Pemutihan gigi"
+                },
+                {
+                  "id": "pedo-utm-q0116-d",
+                  "text": "Aplikasi fluorida topikal saja"
+                }
+              ],
+              "correctOptionId": "pedo-utm-q0116-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Stainless steel crown memberikan perlindungan menyeluruh pada mahkota molar sulung setelah perawatan pulpa. Kebutuhannya tetap dinilai dari sisa struktur gigi dan kondisi restorasi, bukan berarti semua gigi dengan tumpatan GIC otomatis memerlukan mahkota."
+                }
+              ],
+              "references": [
+                {
+                  "id": "ref-1",
+                  "citation": "UTM 6519 angk 21 PASLUL.pdf, halaman PDF 25, UTM 6519 Angkatan 21 Par 2, no.40"
+                },
+                {
+                  "id": "ref-2",
+                  "citation": "AAPD, Pediatric Restorative Dentistry, preformedmetal/SSC indications mencakup gigi pascaterapi pulpa.",
+                  "url": "https://www.aapd.org/globalassets/media/policies_guidelines/bp_restorativedent.pdf"
+                },
+                {
+                  "id": "ref-3",
+                  "citation": "AAPD, Pulp Therapy for Primary and Immature Permanent Teeth, halaman PDF4: pulpektomi untuk gigi sulung dengan nekrosis/irreversible pulpitis; pemilihan bergantung restorabilitas dan akar.",
+                  "url": "https://www.aapd.org/globalassets/media/policies_guidelines/bp_pulptherapy.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "soal/UTM 6519 angk 21 PASLUL.pdf",
+                "location": "UTM 6519 Angkatan 21 Par 2, halaman PDF 25",
+                "originalNumber": "40",
+                "originalKey": "A"
+              }
+            }
+          ],
+          "approval": {
+            "status": "approved",
+            "approvedBy": "Pemilik proyek melalui percakapan",
+            "approvedAt": "2026-12-02T01:24:54.384Z",
+            "decisionReference": "Instruksi pengguna langsung di chat pada 2 Desember 2026, membalas persetujuan draf hash 52983e036eb56c824ec95d93067ec2ec433b4843424c585db348d8f8d3d5f929. Kutipan: publikasi 54 soal dan semua gambar diizinkan untuk dipublikasi juga. silakan Enam kelompok P018/P019/P020/P023/P032/P038 tetap skip. Persetujuan gambar tidak mengubah kunci atau memasukkan soal lain secara otomatis."
+          }
+        }
+      ]
     }
   ]
 }

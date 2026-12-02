@@ -1,5 +1,15 @@
 # Workflow bahan dan konten
 
+## Tinjauan publik dan aktivasi pengelola
+
+Instruksi pengguna terbaru mengizinkan soal GSM dan Pedo yang ditahan atau dilewati ditampilkan terpisah untuk meminta usulan jawaban publik. Proyeksi khusus `src/content/question-review.json` memuat 58 kelompok GSM dan 52 kelompok Pedo, tanpa kunci kurasi, catatan internal, atau PDF sumber. Fragmen tanpa konteks yang memadai dan gambar esensial yang hilang tetap ditahan lokal. Kode alias tetap ditampilkan bersama; tidak dibuat nomor baru.
+
+Manifest tinjauan bukan bank latihan. `scripts/prepare-question-review.py` hanya mengekspor proyeksi yang ditinjau, lalu `npm run content:check-review` memeriksa skema, hash versi, dan aset. Izin gambar seluruh Pedo telah diberikan pengguna; 12 gambar untuk 13 soal tinjauan disalin dari crop sumber yang diizinkan. Bahan mentah dan ledger tetap privat.
+
+Mahasiswa dapat mengirim usulan langsung di Question review dan melihat usulan lainnya. Pengelola menetapkan teks soal lengkap, opsi, satu jawaban benar, serta pembahasan melalui `/admin/review` dengan kunci pengelola yang sama. Keputusan autentik tersimpan sebagai receipt per-ID di D1 dan langsung menambah bank untuk sesi baru, tanpa build atau deployment ulang. Status ilmiah tetap ambiguous berdasarkan keputusan pengelola. Usulan mahasiswa sendiri tidak mengaktifkan soal.
+
+`/api/catalog` menyatukan katalog statis yang telah disetujui dengan keputusan pengelola. Setiap koreksi menghasilkan versi baru; varian terdahulu tetap tersedia untuk sesi, penilaian, dan laporan lama. Jangan menghapus riwayat keputusan, mereset D1, atau menimpa katalog statis dengan keluaran API. Jika API tidak tersedia, frontend memakai salinan publik terakhir atau katalog statis dan menampilkan status pemulihannya. Rincian akses, moderasi, dan endpoint: `REPORTING.md`.
+
 ## Batch Pedo utm — Desember 2026
 
 `modul/Pedo utm/` merupakan sumber read-only untuk satu bank gabungan. Batch awal terdiri atas empat PDF soal (133 halaman) dan sembilan PDF materi (650 halaman). Materi diindeks seluruhnya; verifikasi medis merujuk halaman relevan, bukan klaim membaca seluruh 650 halaman. Semua hasil kurasi, gambar sementara, registry kode P, dan keputusan pengguna disimpan di `content/private/pedo-utm/`; ringkasan terdapat di `reports/pedo-utm-review.md`.

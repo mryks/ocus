@@ -37,6 +37,11 @@ export const packageSchema = z.strictObject({
   contentVersion: z.string().regex(/^[a-f0-9]{64}$/),
   recommendedMinutes: z.number().int().min(1).max(1440).optional(),
   questions: z.array(questionSchema).min(1),
+  runtimeHistory: z.strictObject({
+    versions: z.array(z.strictObject({ contentVersion: z.string().regex(/^[a-f0-9]{64}$/), revision: z.number().int().nonnegative(), questionCount: z.number().int().positive() })),
+    variants: z.array(z.strictObject({ questionId: idSchema, introduced: z.number().int().positive(), retired: z.number().int().positive().nullable(), position: z.number().int().nonnegative() })),
+    archivedQuestions: z.array(questionSchema),
+  }).optional(),
   approval: z.strictObject({
     status: z.enum(['pending', 'approved']),
     approvedBy: text.optional(), approvedAt: z.iso.datetime().optional(), decisionReference: text.optional(),
@@ -46,6 +51,10 @@ export const packageSchema = z.strictObject({
   if (new Set(pkg.questions.map((question) => question.id)).size !== pkg.questions.length) ctx.addIssue({ code: 'custom', message: 'ID soal duplikat' })
   const signatures = pkg.questions.map((q) => canonicalJson({ blocks: q.blocks, options: q.options.map(o => o.text.normalize('NFKC').toLowerCase()).sort() }).normalize('NFKC').toLowerCase())
   if (new Set(signatures).size !== signatures.length) ctx.addIssue({ code: 'custom', message: 'Terdapat pertanyaan dengan isi duplikat; perlu pemeriksaan' })
+  if (pkg.runtimeHistory) {
+    const all = [...pkg.questions, ...pkg.runtimeHistory.archivedQuestions]
+    if (new Set(all.map(q => q.id)).size !== all.length || new Set(pkg.runtimeHistory.variants.map(v => v.questionId)).size !== pkg.runtimeHistory.variants.length || pkg.runtimeHistory.variants.some(v => !all.some(q => q.id === v.questionId) || v.retired !== null && v.retired <= v.introduced)) ctx.addIssue({ code: 'custom', message: 'Riwayat versi soal tidak konsisten' })
+  }
   if (pkg.approval.status === 'approved') {
     if (!pkg.approval.approvedBy || !pkg.approval.approvedAt || !pkg.approval.decisionReference) ctx.addIssue({ code: 'custom', message: 'Bukti persetujuan belum lengkap' })
     const decisions = pkg.approval.sourceKeyDecisions ?? []
@@ -66,6 +75,23 @@ export type Question = z.infer<typeof questionSchema>
 export type ExamPackage = z.infer<typeof packageSchema>
 export type LearningModule = z.infer<typeof moduleSchema>
 export type Catalog = z.infer<typeof catalogSchema>
+
+/** Published revisions remain available for existing sessions; only current questions start new sessions. */
+export function questionsAtVersion(pkg: ExamPackage, version: string): Question[] | null {
+  if (version === pkg.contentVersion) return pkg.questions
+  const history = pkg.runtimeHistory
+  const previous = history?.versions.find(v => v.contentVersion === version)
+  if (!history || !previous) return null
+  const variants = new Map(history.variants.map(v => [v.questionId, v]))
+  const questions = [...pkg.questions, ...history.archivedQuestions].filter(q => {
+    const variant = variants.get(q.id)
+    return !variant || variant.introduced <= previous.revision && (variant.retired === null || variant.retired > previous.revision)
+  }).sort((a, b) => (variants.get(a.id)?.position ?? pkg.questions.indexOf(a)) - (variants.get(b.id)?.position ?? pkg.questions.indexOf(b)))
+  return questions.length === previous.questionCount ? questions : null
+}
+export function questionForSession(pkg: ExamPackage, id: string): Question | undefined {
+  return pkg.questions.find(q => q.id === id) ?? pkg.runtimeHistory?.archivedQuestions.find(q => q.id === id)
+}
 
 /** Bentuk deterministik untuk mengikat versi dan persetujuan pada isi, termasuk judul modul. */
 export function canonicalJson(value: unknown): string {

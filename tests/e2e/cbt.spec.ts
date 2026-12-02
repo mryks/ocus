@@ -28,7 +28,7 @@ async function finish(page: Page) {
 test('katalog publik GSM tersedia; bahan mentah dan laporan tidak disajikan dev server', async ({ page, request }) => {
   await page.goto('/')
   await expect(page.getByRole('heading', { name: 'GSM', exact: true })).toBeVisible()
-  await expect(page.locator('.module-count')).toContainText('questions')
+  await expect(page.locator('.module-count').first()).toContainText('questions')
   await expect(page).toHaveTitle('Modules | OCUS.')
   await expect(page.getByRole('link', { name: 'OCUS., home', exact: true })).toBeVisible()
   await expect(page.getByRole('img', { name: 'OCUS.', exact: true })).toBeVisible()
@@ -81,6 +81,7 @@ test('urutan acak dan deadline bertahan setelah refresh; sesi kadaluarsa submit 
   await page.getByRole('radio').first().check()
   const before = JSON.parse((await page.evaluate((k) => localStorage.getItem(k), key))!)
   await page.reload()
+  await expect(page.getByRole('link', { name: 'Resume practice', exact: true })).toBeVisible()
   const after = JSON.parse((await page.evaluate((k) => localStorage.getItem(k), key))!)
   expect(after.order).toEqual(before.order); expect(after.optionOrder).toEqual(before.optionOrder); expect(after.deadline).toBe(before.deadline)
   await page.evaluate((k) => { const s = JSON.parse(localStorage.getItem(k)!); s.startedAt = Date.now() - 120000; s.deadline = s.startedAt + s.settings.minutes * 60000; localStorage.setItem(k, JSON.stringify(s)) }, key)

@@ -27,7 +27,7 @@ export const complaintListSchema = z.object({ reports: z.array(storedComplaintSc
 export const complaintReceiptSchema = z.object({ id: z.string().min(1), accepted: z.literal(true) })
 
 export function complaintInput(module: LearningModule, pkg: ExamPackage, question: Question, session: Session | null, fields: Pick<ComplaintInput, 'submissionId' | 'reason' | 'proposedOptionId'> & Partial<Pick<ComplaintInput, 'reference' | 'senderName'>>): ComplaintInput {
-  return complaintInputSchema.parse({ ...fields, moduleId: module.id, packageId: pkg.id, contentVersion: pkg.contentVersion,
+  return complaintInputSchema.parse({ ...fields, moduleId: module.id, packageId: pkg.id, contentVersion: session?.contentVersion ?? pkg.contentVersion,
     questionId: question.id, questionNumber: (session ? session.order.indexOf(question.id) : pkg.questions.findIndex(q => q.id === question.id)) + 1,
     optionOrder: session?.optionOrder[question.id] ?? question.options.map(o => o.id), chosenOptionId: session?.answers[question.id] ?? null, website: '', context: session ? 'review' : 'bank',
   })

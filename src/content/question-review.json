@@ -1,0 +1,4311 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "gsm-569a327df59b",
+      "title": "GSM",
+      "questions": [
+        {
+          "id": "review-gsm-g004",
+          "code": "G004 / G090",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pasien datang ke RSGM tapi lupa terakhir datang kapan. rekam medis di cek ternyata datang 15 bulan yang lalu. apa langkah pertama yang dilakukan operator ?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g004-a",
+              "text": "Bikin odontogram baru"
+            },
+            {
+              "id": "review-gsm-g004-b",
+              "text": "Update odontogram"
+            },
+            {
+              "id": "review-gsm-g004-c",
+              "text": "Mengisi ID dan medik rekam medik"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM_20GSM6517_202022_20-_20par_201.pdf.pdf",
+            "location": "A, halaman PDF 3, 4",
+            "originalNumber": "16"
+          },
+          "version": "da8debc7ca47c65705d96102c4d89e4baf93ca02ae3ddd96ffb8efcd71cf42f1"
+        },
+        {
+          "id": "review-gsm-g007",
+          "code": "G007 / R11",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Berdasarkan survei. Rata rata klinik di suatu kota menggunakan alginate dan gypsum 3 kali sehari dan gypsum yang dihasilkan 3,5 kg/hari. Apakah pengolahan limbah yang dapat dilakukan oleh klinik tersebut…"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g007-a",
+              "text": "digabung dengan limbah infeksius lainnya"
+            },
+            {
+              "id": "review-gsm-g007-b",
+              "text": "digabung dengan limbah non-infeksius"
+            },
+            {
+              "id": "review-gsm-g007-c",
+              "text": "digabung dengan limbah domestik"
+            },
+            {
+              "id": "review-gsm-g007-d",
+              "text": "digabung dengan limbah cair"
+            },
+            {
+              "id": "review-gsm-g007-e",
+              "text": "digabung dengan limbah farmasi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM 6517 AKT 22 par 1.pdf",
+            "location": "Bagian awal (tanpa judul eksplisit), halaman PDF 4",
+            "originalNumber": "24"
+          },
+          "version": "9709a2a80aa7197914ea9960a6651c622f97b1587fc86fbac35fe0d72f1d7eb4"
+        },
+        {
+          "id": "review-gsm-g013",
+          "code": "G013",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang dokter gigi akan melakukan pemeriksaan gigi 26 bagian palatal untuk mengetahui apakah terdapat karies. posisi duduk yang sesuai dengan ergonomi adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g013-a",
+              "text": "Posisi jam 8"
+            },
+            {
+              "id": "review-gsm-g013-b",
+              "text": "Posisi jam 9"
+            },
+            {
+              "id": "review-gsm-g013-c",
+              "text": "Posisi jam 10"
+            },
+            {
+              "id": "review-gsm-g013-d",
+              "text": "Posisi jam 11"
+            },
+            {
+              "id": "review-gsm-g013-e",
+              "text": "Posisi jam 12"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/23 UAM 6517 GITAR 🎸.pdf",
+            "location": "A, halaman PDF 8, 9",
+            "originalNumber": "40"
+          },
+          "version": "75279fb25d0c72487f1080821e008fb9c5ffab2261d305121a687f151f651489"
+        },
+        {
+          "id": "review-gsm-g014",
+          "code": "G014",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Puskesmas kecamatan mendapatkan 28 pasien dari karyawan pabrik yang menderita keracunan makanan setelah makan nasi bungkus. Penderita mengeluh mual dan diare, muntah – muntah, dan sakit perut Untuk memastikan penyebab keracunan tersebut, rujukan apa yang harus dilakukan oleh puskesmas"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g014-a",
+              "text": "Rujukan medik"
+            },
+            {
+              "id": "review-gsm-g014-b",
+              "text": "Rujukan kesehatan"
+            },
+            {
+              "id": "review-gsm-g014-c",
+              "text": "Rujukan vertical"
+            },
+            {
+              "id": "review-gsm-g014-d",
+              "text": "Rujukan horizontal"
+            },
+            {
+              "id": "review-gsm-g014-e",
+              "text": "Rujukan kesehatan masyarakat"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 1",
+            "originalNumber": "1"
+          },
+          "version": "9477722fae85530eb0a2f64bfc2830cdf9721455cc0735c8e69f2be06608689a"
+        },
+        {
+          "id": "review-gsm-g018",
+          "code": "G018",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dokter gigi N yang sudah selesai menjalani tugas sebagai dokter gigi PTT di pulau Natuna kembali ke daerah asal Balikpapan dan diterima bekerja sebagai dokter gigi di sebuah RSUD type D yang akan dibuka sebulan lagi. Oleh atasannya dokter gigi N selain berpraktik sebagai dokter gigi diminta untuk juga menjadi coordinator pelayanan medik. Kepala RS menginginkanagar RS tersebut berfungsi sebagai fasilitas kesehatan yang dapat bekerjasama dengan BPJS Kesehatan Rumah sakit di atas merupakan fasilitas pelayanan kesehatan tingkat berapa dalam system pelayanan kesehatan"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g018-a",
+              "text": "Fasilitas pelayanan tingkat pertama"
+            },
+            {
+              "id": "review-gsm-g018-b",
+              "text": "Fasilitas pelayanan tingkat kedua"
+            },
+            {
+              "id": "review-gsm-g018-c",
+              "text": "Fasilitas pelayanan tingkat ketiga"
+            },
+            {
+              "id": "review-gsm-g018-d",
+              "text": "Fasilitias pelayanan tingkat kedua dan ketiga"
+            },
+            {
+              "id": "review-gsm-g018-e",
+              "text": "Fasilitas pelayanan tingkat pertama, kedua, dan ketiga"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 3, 4",
+            "originalNumber": "10"
+          },
+          "version": "20f18cf46f676fda9868be7b927f39ef9b03a4287cce0d73d404ba36e81f22b2"
+        },
+        {
+          "id": "review-gsm-g022",
+          "code": "G022",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Suatu perusahaan wajib memiliki jaminan kesehatan bagi karyawannya yang bermanfaat pada kesehatan dan keselamatan pekerja. Apakah yang menjadi tujuan dari Hiperkes dan Keselamatan kerja dalam suatu perusahaan?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g022-a",
+              "text": "Dapat mengurangi produktivitas kerja"
+            },
+            {
+              "id": "review-gsm-g022-b",
+              "text": "Kesehatan tenaga kerja seminimal mungkin"
+            },
+            {
+              "id": "review-gsm-g022-c",
+              "text": "Mengurangi dampak pencemaran lingkungan"
+            },
+            {
+              "id": "review-gsm-g022-d",
+              "text": "Hasil produksi dapat langsung dimanfaatkan"
+            },
+            {
+              "id": "review-gsm-g022-e",
+              "text": "Menciptakan lingkungan kerja yang higienis [tujuan: hindari / atasi kecelakaan, health promotion, tingkatkan produktivitas kerja, terlindung dari bahaya dampak pencemaran lingk]"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 8",
+            "originalNumber": "27"
+          },
+          "version": "917368ade233d06dac35e2c87c656f4ee170ecbfc3c59248f4fecda0c37d4bd1"
+        },
+        {
+          "id": "review-gsm-g023",
+          "code": "G023 / G047",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dokter perusahaan adalah dokter yang ditunjuk atau bekerja di perusahaan serta memimpin dan menjalankan pelayanan kesehatan bagi tenaga kerja di perusahaan yang bersangkutan Berikut ini bukan merupakan fungsi dokter perusahaan adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g023-a",
+              "text": "Hygiene kerja"
+            },
+            {
+              "id": "review-gsm-g023-b",
+              "text": "Hiperkes & KK (keselamatan kerja)"
+            },
+            {
+              "id": "review-gsm-g023-c",
+              "text": "Penyuluhan kesehatan"
+            },
+            {
+              "id": "review-gsm-g023-d",
+              "text": "Pelayanan kesehatan"
+            },
+            {
+              "id": "review-gsm-g023-e",
+              "text": "Pertolongan pada kecelakaan kerja"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 8",
+            "originalNumber": "29"
+          },
+          "version": "6a4bdffd62d67bfced4b3163d5d146c8ddf932ca2fe1da84359c80474bbe1bdb"
+        },
+        {
+          "id": "review-gsm-g029",
+          "code": "G029",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pasien BPJS ingin merawatkan giginya yang protusif dengan perawatan orthodontic untuk kecantikan karena ia seorang public figure. Ia datang menemui dokternya Apa jenis pembayaran untuk layanan spesialistik tersebut"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g029-a",
+              "text": "Jenis anggaran BPJS kesehatan"
+            },
+            {
+              "id": "review-gsm-g029-b",
+              "text": "Jenis kapitasi BPJS kesehatan"
+            },
+            {
+              "id": "review-gsm-g029-c",
+              "text": "Free of service and out of pocket"
+            },
+            {
+              "id": "review-gsm-g029-d",
+              "text": "INA CBG’s"
+            },
+            {
+              "id": "review-gsm-g029-e",
+              "text": "Jenis poket BPJS kesehatan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 14",
+            "originalNumber": "51"
+          },
+          "version": "b8360064359d9c58a619d44b2d9258320ea135d23ab15c7a9b8fe8bf6c49dee6"
+        },
+        {
+          "id": "review-gsm-g030",
+          "code": "G030",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "STR disahkan oleh"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g030-a",
+              "text": "Kolegium Dokter Gigi"
+            },
+            {
+              "id": "review-gsm-g030-b",
+              "text": "Persatuan Dokter Gigi Indonesia (PDGI)"
+            },
+            {
+              "id": "review-gsm-g030-c",
+              "text": "Kementrian Kesehatan"
+            },
+            {
+              "id": "review-gsm-g030-d",
+              "text": "Konsil Kedokteran Indonesia (KKI)"
+            },
+            {
+              "id": "review-gsm-g030-e",
+              "text": "AFDOKGI"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 15",
+            "originalNumber": "5"
+          },
+          "version": "3402e6798bb224473a53df7596462947d61f0fb393368364e2b180a02c23b38f"
+        },
+        {
+          "id": "review-gsm-g032",
+          "code": "G032",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang perawat tertusuk jarum ketika hendak menutup jarum suntik dengan menggunakan dua tangan. Hal ini termasuk kejadian ..."
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g032-a",
+              "text": "Kejadian tidak diharapkan"
+            },
+            {
+              "id": "review-gsm-g032-b",
+              "text": "Kejadian nyaris cedera"
+            },
+            {
+              "id": "review-gsm-g032-c",
+              "text": "Kejadian tidak cedera"
+            },
+            {
+              "id": "review-gsm-g032-d",
+              "text": "Kejadian potensial cedera"
+            },
+            {
+              "id": "review-gsm-g032-e",
+              "text": "Kejadian sentinel"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 16",
+            "originalNumber": "22"
+          },
+          "version": "7faa2863dab22faca38d944c93ea33aaf6dd8a4f00e195442fc18c87f04c321b"
+        },
+        {
+          "id": "review-gsm-g035",
+          "code": "G035",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Hal yang diperoleh dokter gigi setelah pasien tanda tangan informed consent :"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g035-a",
+              "text": "Kompetensi"
+            },
+            {
+              "id": "review-gsm-g035-b",
+              "text": "Legalisasi"
+            },
+            {
+              "id": "review-gsm-g035-c",
+              "text": "Otorisasi"
+            },
+            {
+              "id": "review-gsm-g035-d",
+              "text": "Otonomi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 16",
+            "originalNumber": "25"
+          },
+          "version": "9ac14a1e5c346b1e36629eea9a79cd1ba1ff146e6ef3af27057ed8eab329d98a"
+        },
+        {
+          "id": "review-gsm-g036",
+          "code": "G036",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "standar perlindungan dokter gigi setelah bersentuhan dengan cairan tubuh pasien"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g036-a",
+              "text": "infeksi silang"
+            },
+            {
+              "id": "review-gsm-g036-b",
+              "text": "sterilisasi"
+            },
+            {
+              "id": "review-gsm-g036-c",
+              "text": "desentisisasi"
+            },
+            {
+              "id": "review-gsm-g036-d",
+              "text": "standard precaution"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 17",
+            "originalNumber": "31"
+          },
+          "version": "78291acbf7451651462765a16b284a80a709948ceb525ac1941ed7bb118b8df1"
+        },
+        {
+          "id": "review-gsm-g037",
+          "code": "G037",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Penanganan kanker termasuk fasilitas kesehatan tingkat:"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g037-a",
+              "text": "Primer"
+            },
+            {
+              "id": "review-gsm-g037-b",
+              "text": "Sekunder"
+            },
+            {
+              "id": "review-gsm-g037-c",
+              "text": "Tersier"
+            },
+            {
+              "id": "review-gsm-g037-d",
+              "text": "Utama"
+            },
+            {
+              "id": "review-gsm-g037-e",
+              "text": "Pratama"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 19",
+            "originalNumber": "5"
+          },
+          "version": "ef0ae6d083223a4285df62dc76dab9be85d8bbaaa697f02bdc4c3e3c1006bff2"
+        },
+        {
+          "id": "review-gsm-g040",
+          "code": "G040",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang Wanita 75 tahun ke puskes ada penyakit DM sering lupa minum obat, banyak karang gigi dan gusi membesar pada gigi 11 12 13 21 22 23, pasien tidak bisa makan dan meminta dicabut giginya, pasien seorang guru SDN dan punya kartu Jaminan Kesehatan, tindakan dokter gigi yang tepat:"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g040-a",
+              "text": "Rujuk ke dokter spesialis"
+            },
+            {
+              "id": "review-gsm-g040-b",
+              "text": "Lakukan pemeriksaan penunjang untuk menegakkan diagnosis"
+            },
+            {
+              "id": "review-gsm-g040-c",
+              "text": "Diberikan obat lalu dirujuk"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 20",
+            "originalNumber": "1"
+          },
+          "version": "a19d4adddeb98942c28ac2ea393ad27999dd78256c51b12f4729d785bd1c55f1"
+        },
+        {
+          "id": "review-gsm-g041",
+          "code": "G041 / G042",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang Wanita 75 tahun ke puskes ada penyakit DM sering lupa minum obat, banyak karang gigi dan gusi membesar pada gigi 11 12 13 21 22 23, pasien tidak bisa makan dan meminta dicabut giginya, pasien seorang guru SDN dan punya kartu Jaminan Kesehatan"
+            },
+            {
+              "type": "paragraph",
+              "text": "Skenario no 1, rujuk ke internis mengenai DM dengan izin pencabutan gigi termasuk rujukan"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g041-a",
+              "text": "Rujuk vertikal"
+            },
+            {
+              "id": "review-gsm-g041-b",
+              "text": "Rujuk horizontal"
+            },
+            {
+              "id": "review-gsm-g041-c",
+              "text": "Rujuk kesehatan"
+            },
+            {
+              "id": "review-gsm-g041-d",
+              "text": "Rujuk medik"
+            },
+            {
+              "id": "review-gsm-g041-e",
+              "text": "Rujuk konsultasi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 20",
+            "originalNumber": "3"
+          },
+          "version": "6e2eed154a44b1ca50a80d56c872849f13c0d16fadd7eaf6e2eff0f6ead935f6"
+        },
+        {
+          "id": "review-gsm-g045",
+          "code": "G045",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Hepatitis A, hepatitis B, hepatitis C adalah infeksi virus Hepatitis yang umum ditemukan. Jenis hepatitis manakah yang bahayanya dapat menyebabkan kematian ?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g045-a",
+              "text": "Hepatitis A"
+            },
+            {
+              "id": "review-gsm-g045-b",
+              "text": "Hepatitis B"
+            },
+            {
+              "id": "review-gsm-g045-c",
+              "text": "Hepatitis C"
+            },
+            {
+              "id": "review-gsm-g045-d",
+              "text": "Hepatitis D"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 21",
+            "originalNumber": "5"
+          },
+          "version": "5c8a2dd8229860b5659b6b75d63ed5b90b9239ef5de253c6a96e8defd769b856"
+        },
+        {
+          "id": "review-gsm-g050",
+          "code": "G050",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "dokter gigi Andi Susanti selesai PTT dari daerah Papua selama 2 tahun dan berniat kembali ke daerah asalnya di Sulawesi Selatan untuk berwirausaha membuat klinik gigi. Setelah tiga tahun berpraktik ternyata pasien cukup ramai dan termasuk berhasil dalam usahanya, sehingga dokter gigi Andi Susanti memutuskan untuk menambah aset dental unit menjadi 2 buah, merencanakan ruang tunggu + toilet pasien serta memperluas tempat parkir. dokter gigi Andi Susanti kemudian berpartner bersama 2 orang dokter gigi lainnya yaitu dokter gigi Iwan, SpBM sebagai dokter Sp. Bedah Mulut dan dokter gigi Shinta sebagai dokter gigi umum. Sebagai kepala klinik yang memiliki kesibukan lain … pejabat struktural di RSUD Sulsel dokter gigi Andi Susanti memantau klinik secara rutin … karena tidak bisa tiap hari kesana Dari narasi diatas terlihat bahwa dokter gigi Andi Susanti"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g050-a",
+              "text": "Menambah aset terlalu cepat"
+            },
+            {
+              "id": "review-gsm-g050-b",
+              "text": "Melakukan keputusan dengan tanpa perencanaan"
+            },
+            {
+              "id": "review-gsm-g050-c",
+              "text": "Menerapkan proses POAC dalam meningkatkan kliniknya"
+            },
+            {
+              "id": "review-gsm-g050-d",
+              "text": "Menerapkan proses Monitoring-Evaluasi dan setelah dirasa positif untuk meningkatkan aset klinik dan melakukan pengembangan wirausaha"
+            },
+            {
+              "id": "review-gsm-g050-e",
+              "text": "Menerapkan proses Monitoring dan Evaluasi tetapi menunda pelaksanaan klinik"
+            }
+          ],
+          "issue": "wording-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 24",
+            "originalNumber": "27"
+          },
+          "version": "085d7c52b8cb837df855482cabf10bf63f5be0553b41760e3138de5c42fd788e"
+        },
+        {
+          "id": "review-gsm-g051",
+          "code": "G051",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "RSUD tempat dokter gigi Andi Susanti bekerja terletak di ibu kota prop. Sulsel dan … pelayanan rujukan dari rumah sakit kabupaten. Rumah Sakit tersebut melaksanakan pelayanan medik spesialistik dan subspesialistik terbatas dengan kapasitas 500-1000 tempat tidur. Sehingga kepemilikan dan kelas nya maka RS tempat dokter gigi Andi Susanti bekerja adalah termasuk"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g051-a",
+              "text": "RS Publik dan kelas A"
+            },
+            {
+              "id": "review-gsm-g051-b",
+              "text": "RS Publik dan kelas B"
+            },
+            {
+              "id": "review-gsm-g051-c",
+              "text": "RS Privat dan kelas A"
+            },
+            {
+              "id": "review-gsm-g051-d",
+              "text": "RS Privat dan kelas B"
+            }
+          ],
+          "issue": "wording-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 24",
+            "originalNumber": "28"
+          },
+          "version": "1cb6d236e89842f1e9fb1decde0fd67c67ca406dcb6adc2b11d5b1e20f55b351"
+        },
+        {
+          "id": "review-gsm-g052",
+          "code": "G052",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "dokter gigi Andi Susanti selesai PTT dari daerah Papua selama 2 tahun dan berniat kembali ke daerah asalnya di Sulawesi Selatan untuk berwirausaha membuat klinik gigi. Setelah tiga tahun berpraktik ternyata pasien cukup ramai dan termasuk berhasil dalam usahanya, sehingga dokter gigi Andi Susanti memutuskan untuk menambah aset dental unit menjadi 2 buah, merencanakan ruang tunggu + toilet pasien serta memperluas tempat parkir. dokter gigi Andi Susanti kemudian berpartner bersama 2 orang dokter gigi lainnya yaitu dokter gigi Iwan, SpBM sebagai dokter Sp. Bedah Mulut dan dokter gigi Shinta sebagai dokter gigi umum. Sebagai kepala klinik yang memiliki kesibukan lain … pejabat struktural di RSUD Sulsel dokter gigi Andi Susanti memantau klinik secara rutin … karena tidak bisa tiap hari kesana"
+            },
+            {
+              "type": "paragraph",
+              "text": "Pengawasan klinik yang dilakukan dokter gigi Andi Susanti adalah tipe pengawasan"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g052-a",
+              "text": "Langsung"
+            },
+            {
+              "id": "review-gsm-g052-b",
+              "text": "Waskat"
+            },
+            {
+              "id": "review-gsm-g052-c",
+              "text": "Tak langsung"
+            },
+            {
+              "id": "review-gsm-g052-d",
+              "text": "Kombinasi"
+            },
+            {
+              "id": "review-gsm-g052-e",
+              "text": "Evaluasi"
+            }
+          ],
+          "issue": "wording-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 24",
+            "originalNumber": "29"
+          },
+          "version": "e7b06bd1555a2fbb9f3ba1a508b3c5d1eaab9a32f2cef1577a7ada6617c46a7a"
+        },
+        {
+          "id": "review-gsm-g053",
+          "code": "G053",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Perbedaan dokter gigi di era masa lalu dan masa kini salah satunya adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g053-a",
+              "text": "Aspek klinis dan diagnosa lebih penting di masa kini"
+            },
+            {
+              "id": "review-gsm-g053-b",
+              "text": "Aspek modal lebih penting di masa kini"
+            },
+            {
+              "id": "review-gsm-g053-c",
+              "text": "Aspek legalitas/ hukum di masa lalu diatur dalam SOP medis"
+            },
+            {
+              "id": "review-gsm-g053-d",
+              "text": "Aspek kepuasan dan keselamatan pasien ditekankan saat in"
+            },
+            {
+              "id": "review-gsm-g053-e",
+              "text": "Aspek teknologi dan sistem informasi tidak banyak membantu"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 25",
+            "originalNumber": "36"
+          },
+          "version": "aeab520b90ec26d8c50d74f0e0e2b3b2ec74f2acce62a8837764bf25c92eb117"
+        },
+        {
+          "id": "review-gsm-g058",
+          "code": "G058",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Penetapkan Standar Pelayanan Medis bertujuan untuk, kecuali"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g058-a",
+              "text": "Sebagai pedoman dalam pengawasan, pembinaan, dan peningkatan mutu pelayanan"
+            },
+            {
+              "id": "review-gsm-g058-b",
+              "text": "Untuk melindungi profesi dan tuntutan masyarakat"
+            },
+            {
+              "id": "review-gsm-g058-c",
+              "text": "Sebagai pedoman dalam melaksanakan tahapan penentuan tindakan medis"
+            },
+            {
+              "id": "review-gsm-g058-d",
+              "text": "Untuk melindungi pasien dan praktik yang tidak sesuai dengan standar profesi"
+            },
+            {
+              "id": "review-gsm-g058-e",
+              "text": "Sebagai landasan pola pikir pelaksanaan standar profesi medis"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 27",
+            "originalNumber": "47"
+          },
+          "version": "22a4e2c3979cea6a8423db88fc51a57628292ef05e816bb7021b15f93e6a2e03"
+        },
+        {
+          "id": "review-gsm-g060",
+          "code": "G060",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Sebutkan yang termasuk dalam Upaya Kesehatan Masyarakat Essensial (UKM) adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g060-a",
+              "text": "Pelayanan Gizi"
+            },
+            {
+              "id": "review-gsm-g060-b",
+              "text": "Pelayanan Kesehatan"
+            },
+            {
+              "id": "review-gsm-g060-c",
+              "text": "Pelayanan Kesehatan Jiwa"
+            },
+            {
+              "id": "review-gsm-g060-d",
+              "text": "Pelayanan Kesehatan Lansia"
+            },
+            {
+              "id": "review-gsm-g060-e",
+              "text": "Pelayanan Kesehatan Kerja"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 29",
+            "originalNumber": "Tanpa nomor tercetak"
+          },
+          "version": "e508fe3020edf217bca91570004048969e83dd743d176f94624396fd674452bc"
+        },
+        {
+          "id": "review-gsm-g061",
+          "code": "G061 / G195",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dalam UUD 45 pasal 34 disebutkan Negara bertanggungjawab atas penyediaan fasilitas pelayanan kesehatan dan fasilitas pelayanan umum. Sebutkan Sistem Jaminan Sosial Nasional (SJSN) yang diberikan oleh pemerintah kepada masyarakat saat ini"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g061-a",
+              "text": "Kartu Indonesia Sehat (KIS)"
+            },
+            {
+              "id": "review-gsm-g061-b",
+              "text": "Jaminan Kesehatan Nasional (JKN)"
+            },
+            {
+              "id": "review-gsm-g061-c",
+              "text": "Jaminan kesehatan Daerah (Jamkesda)"
+            },
+            {
+              "id": "review-gsm-g061-d",
+              "text": "Jaminan kesehatan nasional (Jamkesmas)"
+            },
+            {
+              "id": "review-gsm-g061-e",
+              "text": "BPJS (Badan Penyelenggara Jaminan Sosial)"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 29",
+            "originalNumber": "Tanpa nomor tercetak"
+          },
+          "version": "d8448445eb83d0f0f238521768e24847ef8289677b9f51f48ff185a5832bbbd5"
+        },
+        {
+          "id": "review-gsm-g064",
+          "code": "G064",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang dokter gigi yang bekerja di Klinik Pratama tidak dapat menangani kasus impaksi pada pasien BPJS. Sebutkan kemana pasien harus dirujuk apabila tidak bisa dilayani di klinik tersebut"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g064-a",
+              "text": "Fasilitas Kesehatan Tingkat Pertama"
+            },
+            {
+              "id": "review-gsm-g064-b",
+              "text": "Fasilitas Kesehatan Tingkat Lanjut"
+            },
+            {
+              "id": "review-gsm-g064-c",
+              "text": "Fasilitas Kesehatan Rujukan Tingkat Lanjut"
+            },
+            {
+              "id": "review-gsm-g064-d",
+              "text": "Fasilitas Kesehatan Rujukan Tingkat Utama"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 30",
+            "originalNumber": "Tanpa nomor tercetak"
+          },
+          "version": "adee287f1ee505f643cb29e780c9a5f9eb0c1ba32400dbb363be146818916feb"
+        },
+        {
+          "id": "review-gsm-g065",
+          "code": "G065",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang wanita usia 60 tahun, datang ke Puskesmas kelurahan dengan keluhan gigi depan bawah goyang dan terasa nyeri pada saat mengigit. Keluhan pasien lainnya gusi berdarah saat menyikat gigi. Pasien diketahui menderita Diabetes Melitus dan tidak teratur minum obat. Pada temuan intra oral gigi goyang 3°, gusi membesar, merah dan mudah berdarah pada regio anterior bawah Pasien meminta dokter gigi untuk mencabut giginya. Apakah tindakan yang harus anda lakukan sebagai dokter gigi untuk memberikan pelayanan kesehatan gigi dan mulut yang tepat dan adekuat kepada pasien diatas ?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g065-a",
+              "text": "Melakukan tindakan pencabutan gigi sesuai permintaan pasien"
+            },
+            {
+              "id": "review-gsm-g065-b",
+              "text": "Menolak melakukan tindakan dan langsung merujuk ke dokter lain"
+            },
+            {
+              "id": "review-gsm-g065-c",
+              "text": "Menyarankan langsung ke rumah sakit agar ditangani oleh dokter spesialis yang lebih ahli"
+            },
+            {
+              "id": "review-gsm-g065-d",
+              "text": "Membuatkan rujukan untuk pemeriksaan laboratorium guna menegakkan diagnosa DMnya"
+            },
+            {
+              "id": "review-gsm-g065-e",
+              "text": "Memberikan obat untuk meredakan keluhan nyerinya dan merujuk pasien untuk kondisi sistemiknya"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 30",
+            "originalNumber": "Tanpa nomor tercetak"
+          },
+          "version": "c5a370b09e66c9d7fb1be5febffe45dd4ba72f4d8d97205d6a61375f9e7fa30f"
+        },
+        {
+          "id": "review-gsm-g066",
+          "code": "G066",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang wanita usia 60 tahun, datang ke Puskesmas kelurahan dengan keluhan gigi depan bawah goyang dan terasa nyeri pada saat mengigit. Keluhan pasien lainnya gusi berdarah saat menyikat gigi. Pasien diketahui menderita Diabetes Melitus dan tidak teratur minum obat. Pada temuan intra oral gigi goyang 3°, gusi membesar, merah dan mudah berdarah pada regio anterior bawah Pasien meminta dokter gigi untuk mencabut giginya."
+            },
+            {
+              "type": "paragraph",
+              "text": "Untuk memberikan perawatan yang tepat dan adekuat bagi pasien di atas, maka dokter gigi perlu berkolaborasi dengan dokter SpPD untuk kondisi Diabetes Melitus pasien. Dokter spesialis ini berpraktik di RSUD tipe C di wilayah tersebut. Rujukan yang dilakukan oleh dokter gigi ke dr SpPD di RSUD tipe C dalam penyelenggaran sistem kesehatan nasional termasuk :"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g066-a",
+              "text": "Rujukan vertikal"
+            },
+            {
+              "id": "review-gsm-g066-b",
+              "text": "Rujukan berjenjang"
+            },
+            {
+              "id": "review-gsm-g066-c",
+              "text": "Rujukan horisontal"
+            },
+            {
+              "id": "review-gsm-g066-d",
+              "text": "Rujukan kesehatan"
+            },
+            {
+              "id": "review-gsm-g066-e",
+              "text": "Rujukan tingkat pertama"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 31",
+            "originalNumber": "Tanpa nomor tercetak"
+          },
+          "version": "ce080ab92d4512b1f5fcb014dd8589a3df8887fb3a57ac2891f191530fdcbd7e"
+        },
+        {
+          "id": "review-gsm-g067",
+          "code": "G067 / G079",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang dokter gigi akan melakukan pemeriksaan gigi 16 untuk mengetahui apakah terdapat karies. Posisi duduk yang tepat sesuai dengan ergonomi adalah :"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g067-a",
+              "text": "Posisi jam 8"
+            },
+            {
+              "id": "review-gsm-g067-b",
+              "text": "Posisi jam 9"
+            },
+            {
+              "id": "review-gsm-g067-c",
+              "text": "Posisi jam 10"
+            },
+            {
+              "id": "review-gsm-g067-d",
+              "text": "Posisi jam 11"
+            },
+            {
+              "id": "review-gsm-g067-e",
+              "text": "Posisi jam 12"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 32",
+            "originalNumber": "Tanpa nomor tercetak"
+          },
+          "version": "630cefef79aa8903e03e5d7cfb5bf7d869e46fb14474e56c58aa1d15e95d0971"
+        },
+        {
+          "id": "review-gsm-g068",
+          "code": "G068",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dokter kesehatan kerja bertanggung jawab terhadap peningkatan derajat kesehatan tenaga kerja sesuai perkembangan iptek kedokteran mutakhir, mengenal dan memahami pekerjaan dan lingkungan kerjanya serta masalah-masalah yang mungkin timbul untuk menciptakan “Budaya Keselamatan dan Kesehatan Kerja di tempat Kerja” Termasuk dalam upaya apakah yang dilakukan dokter tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g068-a",
+              "text": "Pencegahan penyakit"
+            },
+            {
+              "id": "review-gsm-g068-b",
+              "text": "Peningkatan kesehatan"
+            },
+            {
+              "id": "review-gsm-g068-c",
+              "text": "Penanganan penyakit"
+            },
+            {
+              "id": "review-gsm-g068-d",
+              "text": "Pemulihan kesehatan"
+            },
+            {
+              "id": "review-gsm-g068-e",
+              "text": "Pendidikan kesehatan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 32",
+            "originalNumber": "Tanpa nomor tercetak"
+          },
+          "version": "d17180331983f7a9d8eb3867238225782aec236366e8d3b326b66d3d877e9eed"
+        },
+        {
+          "id": "review-gsm-g072",
+          "code": "G072",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang dokter gigi bertindak sebagai manager klinik tingkat pratama yang melayani pasien BPJS, pelayanan diberikan klinik pratama saat ini berupa poli umum dan poli gigi. Dokter gigi tersebut berupaya untuk memasarkan jasa layanan kliniknya. Apakah konsep yang harus dilakukan oleh dokter gigi tersebut dalam menjalankan upaya diatas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g072-a",
+              "text": "Strategi pemasaran berjenjang"
+            },
+            {
+              "id": "review-gsm-g072-b",
+              "text": "Strategi oportuniti cost"
+            },
+            {
+              "id": "review-gsm-g072-c",
+              "text": "Strategi pemasaran SWOT"
+            },
+            {
+              "id": "review-gsm-g072-d",
+              "text": "Strategi pemasaran beretika"
+            },
+            {
+              "id": "review-gsm-g072-e",
+              "text": "Strategi pemasaran persuasif"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 37",
+            "originalNumber": "2"
+          },
+          "version": "f4ef660c0b9d69fe357d2f523080c1dc10b367211b2fbc44124464fd0b258067"
+        },
+        {
+          "id": "review-gsm-g073",
+          "code": "G073",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang dokter gigi baru saja membuka praktik perorangan. Dokter gigi tersebut ingin mengembangkan tempat prakteknya. Saat ini ia dibantu oleh 1 dokter gigi; 2 perawat gigi; 1 petugas radiologis; 2 petugas administrasi dan keuangan; 1 cleaning service; dan 1 petugas keamanan. Guna memudahkan dokter gigi mengelola pergerakan/actuating di tempat praktiknya, sebaiknya ia membuat striktur organisasi yang terdiri atas fungsi-fungsi dengan urutan sebagai berikut:"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g073-a",
+              "text": "Manajer klinik, ketatausahaan, unit pelauanan, unit penunjang"
+            },
+            {
+              "id": "review-gsm-g073-b",
+              "text": "Kepala klinik, unit pelayanan medis, unit pelayanan penunjang, unit ketatausahaan, unit keamanan"
+            },
+            {
+              "id": "review-gsm-g073-c",
+              "text": "Pemilik/Manajer tempat praktik, unit pelayanan medis, unit pelayanan penunjang, unit ketatausahaan"
+            },
+            {
+              "id": "review-gsm-g073-d",
+              "text": "Manajer klinik, ketatausaaan, unit pelayanan penunjang, unit pelayanan medis, unit kefarmasian"
+            },
+            {
+              "id": "review-gsm-g073-e",
+              "text": "Pemilik tempat praktik, manajer klinik, unit pelayanan medis, unit ketatausahaan, unit cleaning servis, unit keamanan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "A, halaman PDF 38",
+            "originalNumber": "34"
+          },
+          "version": "62b23f62c35c7d90119ae143de0c9b72aae37c4f423bf5573041008db192b69b"
+        },
+        {
+          "id": "review-gsm-g076",
+          "code": "G076",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dokter gigi harus mengganti limbah medis apabila sudah terisi ½ penuh dan mengikat kantong tersebut dengan swan neck tie , proses pengelolaan limbah apakah yang dilakukan dokter gigi?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g076-a",
+              "text": "Segregating"
+            },
+            {
+              "id": "review-gsm-g076-b",
+              "text": "Packaging"
+            },
+            {
+              "id": "review-gsm-g076-c",
+              "text": "Storing"
+            },
+            {
+              "id": "review-gsm-g076-d",
+              "text": "Transporting"
+            },
+            {
+              "id": "review-gsm-g076-e",
+              "text": "Disposing"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "A, halaman PDF 2, 3",
+            "originalNumber": "4"
+          },
+          "version": "afdf72cbe40f495487ef78ad716b2dfbb1131fb3c80559c439858e00822e8766"
+        },
+        {
+          "id": "review-gsm-g078",
+          "code": "G078",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Sebuah klinik pratama menyediakan makanan siang bagi para dokter dengan kebijakan pegawainya wajib membawa peralatan makan dari rumah . Apakah konsep ramah lingkungan yang telah dijalankan oleh klinik tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g078-a",
+              "text": "Reuse"
+            },
+            {
+              "id": "review-gsm-g078-b",
+              "text": "Reduce"
+            },
+            {
+              "id": "review-gsm-g078-c",
+              "text": "Rethink"
+            },
+            {
+              "id": "review-gsm-g078-d",
+              "text": "Recycle"
+            },
+            {
+              "id": "review-gsm-g078-e",
+              "text": "Replace"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "A, halaman PDF 7",
+            "originalNumber": "9"
+          },
+          "version": "0a01c65986530c7b137a5e477813b12899ce2f8c3ec37e442eaa5c188d4584ba"
+        },
+        {
+          "id": "review-gsm-g080",
+          "code": "G080 / G123",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pada suatu hari datang pasien wanita usia 26 tahun ke praktek dengan keluhan rasa sakit dan ada pembengkakan di sekita gigi geraham kiri. Apakah tindakan yang dilakukan oleh dokter gigi terhadap pasien tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g080-a",
+              "text": "Membuat odontogram"
+            },
+            {
+              "id": "review-gsm-g080-b",
+              "text": "Megisi rekam medic"
+            },
+            {
+              "id": "review-gsm-g080-c",
+              "text": "Membuat informed consent"
+            },
+            {
+              "id": "review-gsm-g080-d",
+              "text": "Meredakan sakitnya pasien"
+            },
+            {
+              "id": "review-gsm-g080-e",
+              "text": "Menuliskan resep obat"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "B, halaman PDF 10",
+            "originalNumber": "35"
+          },
+          "version": "0a4adb9481359f929bbb1055bb409009138eb06437a5bef8c48d8f237b31af86"
+        },
+        {
+          "id": "review-gsm-g082",
+          "code": "G082",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang analis menemukan hasil laju endap darah pasien diatas normal dan melaporkan hasil pemeriksaan tersebut ke dokter gigi bedah mulut yang akan melakukan tindakan perawatan. Apakah teknik komunikasi yang digunakan untuk pelaporan nilai kritis dari hasil lab tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g082-a",
+              "text": "ISOBAR (Identification, Situation, Observation, Background, Assessment, Recommendation)"
+            },
+            {
+              "id": "review-gsm-g082-b",
+              "text": "CHECKBACK"
+            },
+            {
+              "id": "review-gsm-g082-c",
+              "text": "TbaK"
+            },
+            {
+              "id": "review-gsm-g082-d",
+              "text": "VERBAL"
+            },
+            {
+              "id": "review-gsm-g082-e",
+              "text": "NONVERBAL"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "A, halaman PDF 14",
+            "originalNumber": "23"
+          },
+          "version": "e35b791ea2f44b3e468c3b1d50999f77461cca9119aa0f845513dd1896e32332"
+        },
+        {
+          "id": "review-gsm-g084",
+          "code": "G084",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dalam membangun klinik dokter gigi, sebagai tujuan utama ialah kepuasan dan loyalitas pasien. Apakah yang dimaksud dengan ketidak puasan pasien?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g084-a",
+              "text": "Perasaan pasien yang membandingkan kinerja dengan harapannya"
+            },
+            {
+              "id": "review-gsm-g084-b",
+              "text": "Perasaan pasien yang mengukur kualitas dalam perawatan"
+            },
+            {
+              "id": "review-gsm-g084-c",
+              "text": "Perasaan pasien yang mendapat perawatan menjadi loyal"
+            },
+            {
+              "id": "review-gsm-g084-d",
+              "text": "Perasaan pasien yang dirasakan tidak sesuai dengan harapan"
+            },
+            {
+              "id": "review-gsm-g084-e",
+              "text": "Perasaan pasien yang melihat hasil tidak baik dan bandingkan."
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "A, halaman PDF 17",
+            "originalNumber": "30"
+          },
+          "version": "e8c6bb2c8981ec7abe8773b20765014abba8aa611c2af5103d00aa82902aefd0"
+        },
+        {
+          "id": "review-gsm-g087",
+          "code": "G087",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang dokter gigi sedang mendirikan sebuah klinik yang memelihara kesehatan lingkungan agar mewujudkan rasa aman pada pasien . Apa saja ruang lingkup yang harus diperhatikan dokter gigi?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g087-a",
+              "text": "Letak klinik, ventilasi, warna ruangan, wastafel, parkiran"
+            },
+            {
+              "id": "review-gsm-g087-b",
+              "text": "Bentuk klinik, lampu, dental unit, maubel, ruang sterilisasi"
+            },
+            {
+              "id": "review-gsm-g087-c",
+              "text": "Bentuk klinik, ventilasi, sterilisator, warna dental unit"
+            },
+            {
+              "id": "review-gsm-g087-d",
+              "text": "Letak klinik, penerangan, dinding ruangan, lantai, ruang tunggu"
+            },
+            {
+              "id": "review-gsm-g087-e",
+              "text": "Letak klinik, jendela, dinding ruangan, sterilisator, meja, ruang tunggu"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "A, halaman PDF 26",
+            "originalNumber": "47"
+          },
+          "version": "a6a9d6944110527ff20ce997c355e979c46b6214d0b6f911604137181876865d"
+        },
+        {
+          "id": "review-gsm-g088",
+          "code": "G088",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang terapis gigi dan mulut sedang melakukan pembersihan praktek dokter gigi secara berkala. Terapis tersebut berencana untuk membersihkan bagian yang sering tersentuh , apa saja?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g088-a",
+              "text": "Handle pintu, dental unit, meja, lantai"
+            },
+            {
+              "id": "review-gsm-g088-b",
+              "text": "Handle pintu, kursi, handphone, meja"
+            },
+            {
+              "id": "review-gsm-g088-c",
+              "text": "Handle pintu, meja, handle lampu, lantai"
+            },
+            {
+              "id": "review-gsm-g088-d",
+              "text": "Handle pintu, kursi, jendela, meja, handle lampu"
+            },
+            {
+              "id": "review-gsm-g088-e",
+              "text": "Handle pintu, dental unit, handphone, handle lampu"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "A, halaman PDF 26",
+            "originalNumber": "48"
+          },
+          "version": "ba2c11d15300d3919af92d03759c361cdf3aa7560e05b06e89934666ab026c50"
+        },
+        {
+          "id": "review-gsm-g096",
+          "code": "G096",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "instalasi pencahayaan dengan sensor"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g096-a",
+              "text": "reduce"
+            },
+            {
+              "id": "review-gsm-g096-b",
+              "text": "reuse"
+            },
+            {
+              "id": "review-gsm-g096-c",
+              "text": "rethink"
+            },
+            {
+              "id": "review-gsm-g096-d",
+              "text": "recycle"
+            },
+            {
+              "id": "review-gsm-g096-e",
+              "text": "replace"
+            }
+          ],
+          "issue": "wording-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "A, halaman PDF 36",
+            "originalNumber": "25"
+          },
+          "version": "52ed2011dea1d6261e48500abaf6adf013b8933941b564ae122833b92f26c5e2"
+        },
+        {
+          "id": "review-gsm-g100",
+          "code": "G100 / G116 / G212",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Apa yang harus ada dalam proposal bisnis?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g100-a",
+              "text": "Gambaran bisnis, keuangan, pendanaan, produk, rencana operasional, manajemen, struktur finansial dan kapitalisasi, penutup"
+            },
+            {
+              "id": "review-gsm-g100-b",
+              "text": "Daftar isi, bab I, bab II, bab III, rencana pemasaran, rencana operasional, penutup"
+            },
+            {
+              "id": "review-gsm-g100-c",
+              "text": "Gambaran bisnis, keuangan, jasa, rencana, manajemen"
+            },
+            {
+              "id": "review-gsm-g100-d",
+              "text": "Daftar isi, ringkasan, gambaran umum perusahaan, jasa, rencana pemasaran, rencana operasional, manajemen & organisasi, struktur finansial dan kapitasi, penutup"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "A, halaman PDF 39",
+            "originalNumber": "28"
+          },
+          "version": "5d6659aba08054c84440fe0ffc01e2e3fb57d0fcf74378042bd939693ec07b9c"
+        },
+        {
+          "id": "review-gsm-g114",
+          "code": "G114 / G102 / G188 / G199",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Waktu untuk izin mendirikan rumah sakit adalah:"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g114-a",
+              "text": "6 bulan diperpanjang 6 bulan"
+            },
+            {
+              "id": "review-gsm-g114-b",
+              "text": "12 bulan diperpanjang 6 bulan"
+            },
+            {
+              "id": "review-gsm-g114-c",
+              "text": "2 bulan diperpanjang 12 bulan"
+            },
+            {
+              "id": "review-gsm-g114-d",
+              "text": "24 bulan diperpanjang 12 bulan"
+            },
+            {
+              "id": "review-gsm-g114-e",
+              "text": "24 bulan diperpanjang 24 bulan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/23 UAM 6517 GITAR 🎸.pdf",
+            "location": "B, halaman PDF 2",
+            "originalNumber": "2"
+          },
+          "version": "ceb1c3c1621a1817b48505a6f60f83443062ee1fbe7d35899510be951a449351"
+        },
+        {
+          "id": "review-gsm-g118",
+          "code": "G118",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Era globalisasi yang harus dihadapi oleh bangsa Indonesia saat ini mendorong diterapkannya fungsi manajemen di Kementrian Kesehatan RI di bidang layanan kesehatan masyarakat . Hal tersebut sesuai dengan kebijakan system kesehatan nasional khususnya tata kelola di puskesmas yaitu yang ada dalam subsitemnya Pilihlah subsitemnya berikut yang tepat untuk soal tersebut"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g118-a",
+              "text": "Subsistem pelayanan kesehatan"
+            },
+            {
+              "id": "review-gsm-g118-b",
+              "text": "Subsistem manajemen puskesmas"
+            },
+            {
+              "id": "review-gsm-g118-c",
+              "text": "Subsistem administrasi pencatatan dan pelaporan"
+            },
+            {
+              "id": "review-gsm-g118-d",
+              "text": "Subsistem pengembangan peran serta masyarakat"
+            },
+            {
+              "id": "review-gsm-g118-e",
+              "text": "Subsistem logistic dan keuangan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "B, halaman PDF 2",
+            "originalNumber": "4"
+          },
+          "version": "fc191cc2a5547789f20e761aad1501b4af61094f7b596a25949fe3b59e46d23b"
+        },
+        {
+          "id": "review-gsm-g122",
+          "code": "G122",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pedoman atau acuan yang diperlukan tenaga medis yang bekrja di RS agar kualitas pelayanan yang di berikan kepada masyarakat dapat tetap terjaga dan kualitas pelayananya meningkat adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g122-a",
+              "text": "Standar profesi dokter/dokter gigi"
+            },
+            {
+              "id": "review-gsm-g122-b",
+              "text": "Standar Prosedur Operasional dan standar profesi medic"
+            },
+            {
+              "id": "review-gsm-g122-c",
+              "text": "Standar pelayanan medik dan standar"
+            },
+            {
+              "id": "review-gsm-g122-d",
+              "text": "Standar Prosedur Operasional dan standar pelayanan medic"
+            },
+            {
+              "id": "review-gsm-g122-e",
+              "text": "Standar Prosedur Operasional dan standar pelayanan minimal"
+            }
+          ],
+          "issue": "wording-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "B, halaman PDF 6",
+            "originalNumber": "21"
+          },
+          "version": "4ec8d13c2f1b6fa8e808accded88049bfc752c0648d678b2354c632bf55d5ea3"
+        },
+        {
+          "id": "review-gsm-g174",
+          "code": "G174",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Standar Prosedur Operasional untuk pelayanan profesi dalam aspek mencakup antara lain, kecuali :"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g174-a",
+              "text": "Pelayanan gawat darurat"
+            },
+            {
+              "id": "review-gsm-g174-b",
+              "text": "Pelayanan medis"
+            },
+            {
+              "id": "review-gsm-g174-c",
+              "text": "Pelayanan farmasi"
+            },
+            {
+              "id": "review-gsm-g174-d",
+              "text": "Pelayanan operasional"
+            },
+            {
+              "id": "review-gsm-g174-e",
+              "text": "Pelayanan keperawatan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "B, halaman PDF 26",
+            "originalNumber": "43"
+          },
+          "version": "d83fc9c13792a515ac0cc7f98af91b530a77681ee7ced3adc8d3b7b052b4b6fa"
+        },
+        {
+          "id": "review-gsm-g176",
+          "code": "G176",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dokter gigi dengan Model praktik yang manakah yang tersebut di bawah yang ditugasi sebagai ujung tombak layanan Jaminan Kesehatan Nasional Kebijakan kesehatan yang tertuang dalam KepPres tahun 2005 tentang Jaminan Sosial Nasional"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g176-a",
+              "text": "Dokter Gigi Keluarga"
+            },
+            {
+              "id": "review-gsm-g176-b",
+              "text": "Dokter Gigi Pelayanan Sekunder dan Tersier"
+            },
+            {
+              "id": "review-gsm-g176-c",
+              "text": "Dokter Gigi Spesialistik dan Pelayanan Primer,"
+            },
+            {
+              "id": "review-gsm-g176-d",
+              "text": "Dokter Gigi Keluarga dan Spesialistik"
+            },
+            {
+              "id": "review-gsm-g176-e",
+              "text": "Dokter Gigi Pelayanan Primer dan Dokter Gigi Keluarga"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "B, halaman PDF 28",
+            "originalNumber": "54"
+          },
+          "version": "c7620607ca7db4d4c075e570e483c81dbb1995d0666dcdfcf919f0eb6d42eda1"
+        },
+        {
+          "id": "review-gsm-g177",
+          "code": "G177",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Apabila dokter gigi memutuskan untuk menunda pencabutan, memberikan obat pereda nyeri dan mengirimkan pasien ke dr spPD untuk meminta persetujuan tindakan pencabutan. Maka rujukan diatas termasuk rujukan ?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g177-a",
+              "text": "Rujukan medik"
+            },
+            {
+              "id": "review-gsm-g177-b",
+              "text": "Rujukan berjenjang."
+            },
+            {
+              "id": "review-gsm-g177-c",
+              "text": "Rujukan kesehatan masyarakat."
+            },
+            {
+              "id": "review-gsm-g177-d",
+              "text": "Rujukan untuk clearance medik"
+            },
+            {
+              "id": "review-gsm-g177-e",
+              "text": "Rujukan pengetahuan (konsultasi medis) atau bahan pemeriksaan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "B, halaman PDF 31",
+            "originalNumber": "Tanpa nomor tercetak"
+          },
+          "version": "2a87e0b39841a4dc4d5c3a6edc1ca0869deac555af7973213f0ac806c8a3ac92"
+        },
+        {
+          "id": "review-gsm-g179",
+          "code": "G179",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "seorang dokter gigi berupaya untuk membuat perencaan program untuk memecahkan masalah rendahnya kesadaran terhadap kesehatan gigi dan mulut di sebuah SDN. Dokter gigi tersebut telah mengumpulkan data-data, menganalisa dan menetapkan prioritas pemecahan masalah. Dokter gigi tersebut kemudian menyusun perencanaan program promosi kesehatan gigi dan mulut di SDN tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g179-a",
+              "text": "Meningkatnya kesadaran kesgilut guru SDN"
+            },
+            {
+              "id": "review-gsm-g179-b",
+              "text": "Meningkatnya kesadaran kesgilut murid SDN"
+            },
+            {
+              "id": "review-gsm-g179-c",
+              "text": "Meningkatnya kesadaran kesgilut karyawan puskesmas"
+            },
+            {
+              "id": "review-gsm-g179-d",
+              "text": "Meningkatnya kesadaran dan kesehatan gigi mulut masyarakat"
+            },
+            {
+              "id": "review-gsm-g179-e",
+              "text": "Meningkatnya kesehatan gigi dan mulut murid SDN"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM IKGMP  banyak.pdf",
+            "location": "B, halaman PDF 38",
+            "originalNumber": "38"
+          },
+          "version": "bee9f4039086dacdbaa63c7e99a29a073cf12fb38776fbde5614ec68cac504f4"
+        },
+        {
+          "id": "review-gsm-g186",
+          "code": "G186",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Apakah salah satu misi dari Pusat Inkubator Bisnis Universitas Trisakti?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g186-a",
+              "text": "Membangun kemandirian masyarakat dalam berwirausaha"
+            },
+            {
+              "id": "review-gsm-g186-b",
+              "text": "Komersialkan dan intermediasi hasil kreativitas dan inovasi masyarakat binaan"
+            },
+            {
+              "id": "review-gsm-g186-c",
+              "text": "Mendukung program pemerintah ... usaha mikro dan menengah"
+            },
+            {
+              "id": "review-gsm-g186-d",
+              "text": "Membangun komunikasi dan kerjasama dengan pemerintah pusat-daerah untuk mengambangkan kewirausahawan"
+            },
+            {
+              "id": "review-gsm-g186-e",
+              "text": "Membangun kerjasama secara profesional dengan berbagai lembaga baik swasta maupun pemerintah berbasis kewirausahaan"
+            }
+          ],
+          "issue": "wording-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "B, halaman PDF 26, 27",
+            "originalNumber": "49"
+          },
+          "version": "283a75296f91eaa4a1eaa2f0c95a9de1cd0c6bc477d1e1f96d304bf700761163"
+        },
+        {
+          "id": "review-gsm-g187",
+          "code": "G187",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang dokter gigi sukses berbicara di depan umum, dia berbagi kiat-kiat suksesnya berwirausaha yaitu : berkemauan kuat & tahan uji. Apakah faktor yang mendukung kesuksesannya?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g187-a",
+              "text": "Modal awal"
+            },
+            {
+              "id": "review-gsm-g187-b",
+              "text": "Lingkungan"
+            },
+            {
+              "id": "review-gsm-g187-c",
+              "text": "Kepemimpinan"
+            },
+            {
+              "id": "review-gsm-g187-d",
+              "text": "Kepemilihan aset"
+            },
+            {
+              "id": "review-gsm-g187-e",
+              "text": "Ketrampilan klinis"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "B, halaman PDF 27",
+            "originalNumber": "50"
+          },
+          "version": "3cb4d4e7f1af79abde671803bea7c2be08e76120a650d4197da12514096097f8"
+        },
+        {
+          "id": "review-gsm-g203",
+          "code": "G203",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Suatu RS akan mengadakan pelatihan komunikasi efektif bagi tenaga medis untuk menjaga komunikasi dan…., apa istilah dari kegiatan tersebut"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g203-a",
+              "text": "Planning"
+            },
+            {
+              "id": "review-gsm-g203-b",
+              "text": "Controlling"
+            },
+            {
+              "id": "review-gsm-g203-c",
+              "text": "Actuating"
+            },
+            {
+              "id": "review-gsm-g203-d",
+              "text": "Organizing"
+            },
+            {
+              "id": "review-gsm-g203-e",
+              "text": "Evaluasi"
+            }
+          ],
+          "issue": "wording-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "B, halaman PDF 37",
+            "originalNumber": "46"
+          },
+          "version": "547fd8b1d69d65171dda06febc36342bbd75e2ca127a2e9e195c2b5d3a80a674"
+        },
+        {
+          "id": "review-gsm-g208",
+          "code": "G208",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "RSUD Dr soetomo, RSGM fkg usakti, RS MATA aini merupakan faskes tingkat apa"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-g208-a",
+              "text": "faskes primer"
+            },
+            {
+              "id": "review-gsm-g208-b",
+              "text": "faskes sekunder"
+            },
+            {
+              "id": "review-gsm-g208-c",
+              "text": "faskes tersier"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6517 PASLUL.pdf",
+            "location": "B, halaman PDF 39",
+            "originalNumber": "25"
+          },
+          "version": "40ace74be4efff60b51694d15e6c6baddabc078abc4244376c1fd37fef4ff35c"
+        },
+        {
+          "id": "review-gsm-r06",
+          "code": "R06",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang dokter gigi melakukan perawatan gigi pada pasien anak agar merasa aman dan tidak takut selama perawatan, peralatan diletakkan pada tempat yang terjangkau. Disebut apakah tempat meletakkan alat tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-r06-a",
+              "text": "Zona transfer"
+            },
+            {
+              "id": "review-gsm-r06-b",
+              "text": "Zona asisten"
+            },
+            {
+              "id": "review-gsm-r06-c",
+              "text": "Zona Operator"
+            },
+            {
+              "id": "review-gsm-r06-d",
+              "text": "Zona Statis"
+            },
+            {
+              "id": "review-gsm-r06-e",
+              "text": "Zona aman"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM 6517 AKT 22 par 1.pdf",
+            "location": "Bagian awal (tanpa judul eksplisit), halaman PDF 2, 3",
+            "originalNumber": "10"
+          },
+          "version": "1a8e8c8c1eefc8fff47941e15a32cb5a4d1cd36cae2513e9d31e269a91589638"
+        },
+        {
+          "id": "review-gsm-r07",
+          "code": "R07",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Mau bangun klinik pratama, urus kerjasama sama beberapa bank agar pasien memiliki beberapa cara pembayaran. Unsur manajemen yang mana?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-r07-a",
+              "text": "man"
+            },
+            {
+              "id": "review-gsm-r07-b",
+              "text": "money"
+            },
+            {
+              "id": "review-gsm-r07-c",
+              "text": "method"
+            },
+            {
+              "id": "review-gsm-r07-d",
+              "text": "market"
+            },
+            {
+              "id": "review-gsm-r07-e",
+              "text": "material"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM 6517 AKT 22 par 1.pdf",
+            "location": "Bagian awal (tanpa judul eksplisit), halaman PDF 3",
+            "originalNumber": "11"
+          },
+          "version": "fb8bb8c978a458d5b3b4c5978c0f1b4decfecbd855ec03650e2e02366426f5dd"
+        },
+        {
+          "id": "review-gsm-r17",
+          "code": "R17",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang pasien datang ke praktik dokter gigi dengan keluhan gigi bawah belakang kanan terasa ngilu saat makan. Hasil pemeriksaan klinis yaitu karies yang dalam di gigi molar pertama bawah kanan, karies pit dan fisura pada ketiga gigi molar pertama lainnya serta kualitas dan kuantitas saliva normal. Berdasarkan triad epidemiology, apakah faktor yang menyebabkan karies pada skenario di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-r17-a",
+              "text": "Time"
+            },
+            {
+              "id": "review-gsm-r17-b",
+              "text": "Host : manusia/makhluk hidup yang menjadi tempat terjadinya perkembangan penyakit"
+            },
+            {
+              "id": "review-gsm-r17-c",
+              "text": "Agent : organisme/kuman yang menjadi penyebab penyakit"
+            },
+            {
+              "id": "review-gsm-r17-d",
+              "text": "Causation"
+            },
+            {
+              "id": "review-gsm-r17-e",
+              "text": "Environment"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAMm 6517 AKT 22 par 1.pdf",
+            "location": "UTM 6517 (angk 2019), halaman PDF 5",
+            "originalNumber": "2"
+          },
+          "version": "964ed72b235f5b07971daf919fedc73274dba445a2b8d888b5adb76d8ee445f1"
+        },
+        {
+          "id": "review-gsm-r24",
+          "code": "R24",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Suatu penelitian diadakan di satu sekolah dasar (SD) untuk melihat gambaran konsumsi jajanan dan kebiasaan menyikat gigi pada siswa SD yang mengalami karies gigi. Berdasarkan tiga karakteristik yang esensial, manakah yang tepat dikaji pada penelitian di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-r24-a",
+              "text": "Status pernikahan"
+            },
+            {
+              "id": "review-gsm-r24-b",
+              "text": "Jenis pekerjaan"
+            },
+            {
+              "id": "review-gsm-r24-c",
+              "text": "Tingkat pendidikan"
+            },
+            {
+              "id": "review-gsm-r24-d",
+              "text": "Jenis kelamin"
+            },
+            {
+              "id": "review-gsm-r24-e",
+              "text": "Lokasi pekerjaan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAMm 6517 AKT 22 par 1.pdf",
+            "location": "UTM 6517 (angk 2019), halaman PDF 11",
+            "originalNumber": "19"
+          },
+          "version": "94af1cb4794fcadeb1fc9100a5c200e59887216fd5033f9a936663ae498f263d"
+        },
+        {
+          "id": "review-gsm-r28",
+          "code": "R28",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang Direktur RSGM menugaskan 2 orang dokter gigi RSGM melakukan survei kebersihan gigi dan mulut di sebuah sekolah dasar. Indeks yang digunakan adalah OHI-S. Direktur RSGM tersebut ingin memastikan intra examinor error pada dua dokter gigi tersebut. Bagaimanakah cara melakukan kalibrasi intra examinor error tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-r28-a",
+              "text": "Kedua dokter gigi masing-masing diminta mengulang pemeriksaan pada seorang subyek"
+            },
+            {
+              "id": "review-gsm-r28-b",
+              "text": "Kedua dokter gigi masing-masing diminta memeriksaan beberapa orang subyek"
+            },
+            {
+              "id": "review-gsm-r28-c",
+              "text": "Kedua dokter gigi masing-masing diminta mengulang pemeriksaan beberapa subyek"
+            },
+            {
+              "id": "review-gsm-r28-d",
+              "text": "Kedua dokter gigi masing-masing diminta mengulang pemeriksaan pada seorang subyek dengan jeda 1 hari"
+            },
+            {
+              "id": "review-gsm-r28-e",
+              "text": "Tidak dapat dilakukan kalibrasi intra examinor error."
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAMm 6517 AKT 22 par 1.pdf",
+            "location": "UTM 6517 (angk 2019), halaman PDF 12, 13",
+            "originalNumber": "25"
+          },
+          "version": "069192e4ac64eee065968abe0746039db99737eb1b439a78c0e6038939333975"
+        },
+        {
+          "id": "review-gsm-r32",
+          "code": "R32",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang dokter gigi ingin mengetahui kepuasan pasien terhadap pelayanan kesehatan gigi dan mulut di sebuah klinik. Variabel yang diukur meliputi ketersediaan sarana, prasarana, jumlah tenaga kesehatan dan waktu tunggu pelayanan yang dilakukan menggunakan item-item pertanyaan. Pertanyaan : Pengukuran apakah yang paling tepat digunakan untuk memperoleh data tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-r32-a",
+              "text": "Skala Likert"
+            },
+            {
+              "id": "review-gsm-r32-b",
+              "text": "Skala Rating"
+            },
+            {
+              "id": "review-gsm-r32-c",
+              "text": "Skala Guttman"
+            },
+            {
+              "id": "review-gsm-r32-d",
+              "text": "Skala Kepuasan"
+            },
+            {
+              "id": "review-gsm-r32-e",
+              "text": "Semantic Differential"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAMm 6517 AKT 22 par 1.pdf",
+            "location": "UTM 6517 (angk 2019), halaman PDF 14",
+            "originalNumber": "31"
+          },
+          "version": "d23247c8f76d66cd9f5a3777ad70df37e7ad23e56c7ded216dda3a483ab1db0a"
+        },
+        {
+          "id": "review-gsm-r33",
+          "code": "R33",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang direktur rumah sakit akan menilai kinerja perawat yang bertugas jaga malam. Data yang diperoleh ditransformasikan dalam data kualitatif. Pertanyaan : Jenis pengukuran apakah yang dapat dilakukan?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-r33-a",
+              "text": "Skala Likert"
+            },
+            {
+              "id": "review-gsm-r33-b",
+              "text": "Skala Rating"
+            },
+            {
+              "id": "review-gsm-r33-c",
+              "text": "Skala Guttman"
+            },
+            {
+              "id": "review-gsm-r33-d",
+              "text": "Skala Kepuasan"
+            },
+            {
+              "id": "review-gsm-r33-e",
+              "text": "Semantic Differential"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAMm 6517 AKT 22 par 1.pdf",
+            "location": "UTM 6517 (angk 2019), halaman PDF 14, 15",
+            "originalNumber": "32"
+          },
+          "version": "1628803d6c045ae53eb1e182519fcec7be070fd01b0fd99b31418342339cdb10"
+        },
+        {
+          "id": "review-gsm-r34",
+          "code": "R34",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang ahli gizi akan melakukan suatu riset terhadap kualitas makanan pada pasien rawat inap. Peneliti ingin agar data yang diperoleh menggambarkan keinginan pasien berupa data interval. Pertanyaan : Jenis pengukuran apakah yang paling tepat digunakan?"
+            }
+          ],
+          "options": [
+            {
+              "id": "review-gsm-r34-a",
+              "text": "Skala Likert"
+            },
+            {
+              "id": "review-gsm-r34-b",
+              "text": "Skala Rating"
+            },
+            {
+              "id": "review-gsm-r34-c",
+              "text": "Skala Guttman"
+            },
+            {
+              "id": "review-gsm-r34-d",
+              "text": "Skala Kepuasan"
+            },
+            {
+              "id": "review-gsm-r34-e",
+              "text": "Semantic Differential"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAMm 6517 AKT 22 par 1.pdf",
+            "location": "UTM 6517 (angk 2019), halaman PDF 15",
+            "originalNumber": "33"
+          },
+          "version": "d99115f3c71ea9f1d8ddea8646baaee48a29cfb7be4f77ccad368e265baad960"
+        }
+      ]
+    },
+    {
+      "id": "pedo-utm-d8611fe08e07",
+      "title": "Pedo utm",
+      "questions": [
+        {
+          "id": "pedo-utm-q0001",
+          "code": "P001",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Parameter apakah yang diperiksa untuk memperoleh data antropometri anak?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0001-a",
+              "text": "Berat badan, tinggi badan, lingkar kepala, lingkar dada, dan lingkar lengan atas"
+            },
+            {
+              "id": "pedo-utm-q0001-b",
+              "text": "Suhu tubuh, denyut jantung, tekanan darah, dan laju napas"
+            },
+            {
+              "id": "pedo-utm-q0001-c",
+              "text": "Berat badan, tinggi badan, lingkar kepala, lingkar perut, dan lingkar lengan atas"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 2",
+            "originalNumber": "1"
+          },
+          "version": "dd9c03a568a9e353f1ce33648981b1ac5e47e6df2657c308ee44bf65b8549685"
+        },
+        {
+          "id": "pedo-utm-q0003",
+          "code": "P003",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Tanda apakah yang menunjukkan penyakit periodontal pada anak?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0003-a",
+              "text": "Peradangan gingiva"
+            },
+            {
+              "id": "pedo-utm-q0003-b",
+              "text": "Sulkus gingiva dalam"
+            },
+            {
+              "id": "pedo-utm-q0003-c",
+              "text": "Gingiva kemerahan dan mudah berdarah"
+            },
+            {
+              "id": "pedo-utm-q0003-d",
+              "text": "Jarak puncak tulang alveolar ke CEJ 2–3 mm"
+            },
+            {
+              "id": "pedo-utm-q0003-e",
+              "text": "Jarak puncak tulang alveolar ke CEJ > 3 mm"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 2",
+            "originalNumber": "3"
+          },
+          "version": "356d5ebc9a9a796e960c6e636f46df679f2e0b6477014a3e23be72f6f50d95a3"
+        },
+        {
+          "id": "pedo-utm-q0004",
+          "code": "P004",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dokter gigi menilai risiko karies seorang anak pada kunjungan pertama. Jika anak tergolong berisiko rendah, temuan klinis atau laboratoris manakah yang sesuai?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0004-a",
+              "text": "Kadar S. mutans < 10^6 CFU/mL"
+            },
+            {
+              "id": "pedo-utm-q0004-b",
+              "text": "Kadar S. mutans < 10^5 CFU/mL"
+            },
+            {
+              "id": "pedo-utm-q0004-c",
+              "text": "Lesi white spot pada 1 gigi"
+            },
+            {
+              "id": "pedo-utm-q0004-d",
+              "text": "pH saliva 4,4–5,8"
+            },
+            {
+              "id": "pedo-utm-q0004-e",
+              "text": "Indeks plak 1"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 2",
+            "originalNumber": "4"
+          },
+          "version": "47f8e9299d3019ad432979e2f789e9aa015f5d859ebbf18e509673d019ed4ec9"
+        },
+        {
+          "id": "pedo-utm-q0008",
+          "code": "P008",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 6 tahun datang untuk kontrol berkala bersama orang tuanya. Anak pernah mengalami pencabutan gigi secara paksa. Pemeriksaan belum dapat dilakukan karena anak ketakutan, mengamuk, menangis keras, menolak pencabutan, dan meminta dokter giginya. Ibu berulang kali bertanya apakah gigi anak akan dicabut serta meminta dokter berhati-hati. Faktor apakah yang memengaruhi perilaku anak?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0008-a",
+              "text": "Riwayat medis sebelumnya"
+            },
+            {
+              "id": "pedo-utm-q0008-b",
+              "text": "Kekhawatiran atau kecemasan orang tua"
+            },
+            {
+              "id": "pedo-utm-q0008-c",
+              "text": "Usia pasien"
+            },
+            {
+              "id": "pedo-utm-q0008-d",
+              "text": "Jenis kelamin pasien"
+            },
+            {
+              "id": "pedo-utm-q0008-e",
+              "text": "Hubungan antarsaudara kandung"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 3",
+            "originalNumber": "8"
+          },
+          "version": "dfcb1debf715a86f1bc8d8b85f78cd7b12888c5e037214657c024d1b58c34238"
+        },
+        {
+          "id": "pedo-utm-q0013",
+          "code": "P013",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 3 tahun datang bersama ayahnya dengan bercak putih pada gigi depan kanan dan kiri atas. Apakah diagnosis keluhan tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0013-a",
+              "text": "White spot"
+            },
+            {
+              "id": "pedo-utm-q0013-b",
+              "text": "Karies email"
+            },
+            {
+              "id": "pedo-utm-q0013-c",
+              "text": "Karies dentin"
+            },
+            {
+              "id": "pedo-utm-q0013-d",
+              "text": "Karies terhenti"
+            },
+            {
+              "id": "pedo-utm-q0013-e",
+              "text": "Karies mencapai pulpa"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 4",
+            "originalNumber": "13"
+          },
+          "version": "0ccc536cbc488fb0922a2e0feb69a95a572ce6a0a55c0d09e2fc5be6e387b70a"
+        },
+        {
+          "id": "pedo-utm-q0015",
+          "code": "P015",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak berusia 2 tahun datang diantar ibunya ke klinik gigi dengan keluhan gusi berdarah dan tidak mau menyikat gigi. Ini adalah kunjungan pertama ke dokter gigi. Pemeriksaan belum dapat dilakukan karena pasien mengamuk, menangis keras dan tidak mau disentuh oleh dokter gigi karena takut. Menurut klasifikasi perilaku anak pada Wright pasien termasuk kategori berpotensi untuk bersikap kooperatif. Apakah alasan anak dikategorikan seperti kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0015-a",
+              "text": "Memiliki keluhan gusi berdarah"
+            },
+            {
+              "id": "pedo-utm-q0015-b",
+              "text": "Jenis kelamin pasien perempuan"
+            },
+            {
+              "id": "pedo-utm-q0015-c",
+              "text": "Pasien dalam tahap pra kooperatif"
+            },
+            {
+              "id": "pedo-utm-q0015-d",
+              "text": "Kunjungan pertama pasien ke dokter gigi"
+            },
+            {
+              "id": "pedo-utm-q0015-e",
+              "text": "Pasien menunjukkan perilaku tidak terkontrol"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 16, 17",
+            "originalNumber": "25"
+          },
+          "version": "c54a19e59541f6bd73da4565aa928198dc822432be4ede56131082aa6ba8f7c4"
+        },
+        {
+          "id": "pedo-utm-q0016",
+          "code": "P016",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak datang bersama ayahnya. Gigi 36 mengalami karies media, dengan sondasi(++), tes kloretil(+), serta perkusi dan palpasi(−). Apakah diagnosisnya?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0016-a",
+              "text": "Pulpa normal"
+            },
+            {
+              "id": "pedo-utm-q0016-b",
+              "text": "Karies dentin"
+            },
+            {
+              "id": "pedo-utm-q0016-c",
+              "text": "Nekrosis pulpa"
+            },
+            {
+              "id": "pedo-utm-q0016-d",
+              "text": "Pulpitis reversibel"
+            },
+            {
+              "id": "pedo-utm-q0016-e",
+              "text": "Pulpitis ireversibel"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 5",
+            "originalNumber": "16"
+          },
+          "version": "cff00430151063ccc32d884b95cf11ad129375410980d9420cdb8939f0624c47"
+        },
+        {
+          "id": "pedo-utm-q0017",
+          "code": "P017",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 4 tahun datang bersama orang tuanya untuk kontrol berkala. Anak memiliki hambatan perkembangan intelektual. Ibu mengandung anak tersebut saat berusia 45 tahun. Wajah anak tampak seperti pada gambar. Pemeriksaan belum dapat dilakukan karena anak ketakutan, mengamuk, menangis keras, dan menolak disentuh. Menurut klasifikasi Wright, perilaku anak termasuk kategori …."
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p017.png",
+              "alt": "Foto wajah anak yang menyertai skenario.",
+              "width": 175,
+              "height": 229
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0017-a",
+              "text": "Positif"
+            },
+            {
+              "id": "pedo-utm-q0017-b",
+              "text": "Negatif"
+            },
+            {
+              "id": "pedo-utm-q0017-c",
+              "text": "Kooperatif"
+            },
+            {
+              "id": "pedo-utm-q0017-d",
+              "text": "Kurang mampu bersikap kooperatif"
+            },
+            {
+              "id": "pedo-utm-q0017-e",
+              "text": "Berpotensi bersikap kooperatif"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 5",
+            "originalNumber": "17"
+          },
+          "version": "586b914951d73d6a96404946d3dc9e12595f9fae967c0a9d0c4df0ac705dfad8"
+        },
+        {
+          "id": "pedo-utm-q0018",
+          "code": "P018",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Urutan manajemen karies anak secara komprehensif adalah …."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0018-a",
+              "text": "Anamnesis–pemeriksaan klinis–pemeriksaan penunjang–rencana perawatan"
+            },
+            {
+              "id": "pedo-utm-q0018-b",
+              "text": "Anamnesis–pemeriksaan klinis–diagnosis–rencana perawatan"
+            },
+            {
+              "id": "pedo-utm-q0018-c",
+              "text": "Diagnosis–intervensi dini–penilaian risiko–restorasi"
+            },
+            {
+              "id": "pedo-utm-q0018-d",
+              "text": "Penilaian risiko–diagnosis–intervensi dini–restorasi"
+            },
+            {
+              "id": "pedo-utm-q0018-e",
+              "text": "Promotif–preventif–kuratif–rehabilitatif"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 5, 6",
+            "originalNumber": "18"
+          },
+          "version": "c4308d3aef0c0c15bac3a992cc6771a1d7af5259960fa698286b8edff0bbdd06"
+        },
+        {
+          "id": "pedo-utm-q0019",
+          "code": "P019",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 9 tahun datang bersama neneknya dengan garis kehitaman pada gigi belakang kanan bawah tanpa nyeri. Pemeriksaan menunjukkan karies profunda pada pit dan fisura gigi 46. Apakah diagnosis gigi 46?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0019-a",
+              "text": "Pulpa normal"
+            },
+            {
+              "id": "pedo-utm-q0019-b",
+              "text": "Karies dentin"
+            },
+            {
+              "id": "pedo-utm-q0019-c",
+              "text": "Nekrosis pulpa"
+            },
+            {
+              "id": "pedo-utm-q0019-d",
+              "text": "Pulpitis reversibel"
+            },
+            {
+              "id": "pedo-utm-q0019-e",
+              "text": "Pulpitis ireversibel"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 6",
+            "originalNumber": "19"
+          },
+          "version": "8215715afcd867ad5bfe0d39574819191f6847dfc7c4e1992f9adad29d4a376f"
+        },
+        {
+          "id": "pedo-utm-q0020",
+          "code": "P020",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pemeriksaan klinis meliputi …."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0020-a",
+              "text": "Anamnesis, pemeriksaan intraoral, dan ekstraoral"
+            },
+            {
+              "id": "pedo-utm-q0020-b",
+              "text": "Pemeriksaan umum, intraoral, dan ekstraoral"
+            },
+            {
+              "id": "pedo-utm-q0020-c",
+              "text": "Pemeriksaan intraoral, ekstraoral, dan tambahan"
+            },
+            {
+              "id": "pedo-utm-q0020-d",
+              "text": "Pemeriksaan radiografis, intraoral, dan ekstraoral"
+            },
+            {
+              "id": "pedo-utm-q0020-e",
+              "text": "Pemeriksaan intraoral, ekstraoral, dan laboratorium"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 6",
+            "originalNumber": "20"
+          },
+          "version": "2c50dd8e1ecfebe73d4895edf00ffc6d6b909478ac2e145361289b8285c8f8b6"
+        },
+        {
+          "id": "pedo-utm-q0021",
+          "code": "P021",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Faktor klinis ibu yang berkaitan dengan risiko karies anak adalah …."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0021-a",
+              "text": "Pengalaman karies ibu"
+            },
+            {
+              "id": "pedo-utm-q0021-b",
+              "text": "Pengetahuan ibu"
+            },
+            {
+              "id": "pedo-utm-q0021-c",
+              "text": "Lesi white spot"
+            },
+            {
+              "id": "pedo-utm-q0021-d",
+              "text": "Pendidikan ibu"
+            },
+            {
+              "id": "pedo-utm-q0021-e",
+              "text": "Usia ibu"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 6",
+            "originalNumber": "21"
+          },
+          "version": "c6a6451534c868ec810d7f3403c2e8d2812c82f417cffcdb351fd89db04e56d7"
+        },
+        {
+          "id": "pedo-utm-q0023",
+          "code": "P023",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak datang untuk kontrol berkala bersama orang tuanya. Pemeriksaan belum dapat dilakukan karena anak malu-malu dan bersembunyi di belakang orang tuanya. Teknik pengelolaan perilaku apakah yang paling tepat?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0023-a",
+              "text": "Pengendalian fisik"
+            },
+            {
+              "id": "pedo-utm-q0023-b",
+              "text": "HOME"
+            },
+            {
+              "id": "pedo-utm-q0023-c",
+              "text": "Desensitisasi sistematis"
+            },
+            {
+              "id": "pedo-utm-q0023-d",
+              "text": "Retraining"
+            },
+            {
+              "id": "pedo-utm-q0023-e",
+              "text": "Tell-show-do"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 6, 7",
+            "originalNumber": "23"
+          },
+          "version": "1014248932e1dbd2e18f1eedb9be212911bc365b899cb27122e5dfa3fcbf6e6f"
+        },
+        {
+          "id": "pedo-utm-q0027",
+          "code": "P027",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Etiologi sistemik gingivitis adalah …."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0027-a",
+              "text": "Akumulasi plak atau karies, defisiensi vitamin, dan hormon"
+            },
+            {
+              "id": "pedo-utm-q0027-b",
+              "text": "Obat-obatan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM 6519 angk 21 PASLUL.pdf",
+            "location": "UTM 6519 Angkatan 21 Par 1, halaman PDF 16, 17",
+            "originalNumber": "43"
+          },
+          "version": "35f6f7720dc9d819ddadbb285d209d444f94aaf2887fd1915aec8e06d24f1bdb"
+        },
+        {
+          "id": "pedo-utm-q0028",
+          "code": "P028",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 8 tahun mengalami pembengkakan gusi depan. Bibir bawah hipotonus dan mandibula berada di posisi retrusif. Gingiva anterior meradang, kemerahan, membengkak, dan mudah berdarah. Mukosa serta gingiva kering, dengan kebersihan mulut buruk. Kelainan gingiva tersebut termasuk kelompok …."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0028-a",
+              "text": "Simple gingivitis"
+            },
+            {
+              "id": "pedo-utm-q0028-b",
+              "text": "Specific gingivitis"
+            },
+            {
+              "id": "pedo-utm-q0028-c",
+              "text": "Complex gingivitis"
+            },
+            {
+              "id": "pedo-utm-q0028-d",
+              "text": "Systemic gingivitis"
+            },
+            {
+              "id": "pedo-utm-q0028-e",
+              "text": "Compound gingivitis"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 8",
+            "originalNumber": "28"
+          },
+          "version": "a329f266b9b429726580aa124f965ed14633207eb033a62827821537dec421c0"
+        },
+        {
+          "id": "pedo-utm-q0029",
+          "code": "P029",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Manakah yang bukan faktor risiko karies pada anak?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0029-a",
+              "text": "Pendapatan keluarga dan karies ibu"
+            },
+            {
+              "id": "pedo-utm-q0029-b",
+              "text": "Pendidikan orang tua dan pola makan"
+            },
+            {
+              "id": "pedo-utm-q0029-c",
+              "text": "Riwayat kelahiran dan berat badan lahir"
+            },
+            {
+              "id": "pedo-utm-q0029-d",
+              "text": "Usia ibu dan pengetahuan keluarga"
+            },
+            {
+              "id": "pedo-utm-q0029-e",
+              "text": "Kondisi sosial ekonomi keluarga, usia ibu, dan karies ibu"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 8",
+            "originalNumber": "29"
+          },
+          "version": "00adb19dfed7637621782175ae926f8504e0a647001696f9d809ff896af33001"
+        },
+        {
+          "id": "pedo-utm-q0031",
+          "code": "P031",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 5 tahun datang dengan gigi bawah berlubang dan sering memasukkan tangan ke mulut untuk mengorek sisa makanan. Gigi 75, 74, 84, dan 85 mengalami karies dentin. Menurut skala prioritas total patient care, tindakan apakah yang sesuai?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0031-a",
+              "text": "Membuang seluruh jaringan karies lalu menumpat dengan ZOE"
+            },
+            {
+              "id": "pedo-utm-q0031-b",
+              "text": "Perawatan PRR pada gigi 75, 74, 85, dan 84"
+            },
+            {
+              "id": "pedo-utm-q0031-c",
+              "text": "Penumpatan dengan SSC"
+            },
+            {
+              "id": "pedo-utm-q0031-d",
+              "text": "Pulpektomi gigi 75"
+            },
+            {
+              "id": "pedo-utm-q0031-e",
+              "text": "Pulpotomi gigi 75"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 8, 9",
+            "originalNumber": "31"
+          },
+          "version": "faa8c293c424aef285c94e54cc605d6b34b8624a5bcd397a67236861e3517cdc"
+        },
+        {
+          "id": "pedo-utm-q0032",
+          "code": "P032",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 6 tahun datang untuk kontrol berkala bersama orang tuanya. Pemeriksaan belum dapat dilakukan karena anak ketakutan, mengamuk, menangis keras, dan menolak pencabutan. Ibu berulang kali bertanya apakah gigi anak akan dicabut serta meminta dokter berhati-hati. Menurut klasifikasi Wright, perilaku anak termasuk kategori …."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0032-a",
+              "text": "Positif"
+            },
+            {
+              "id": "pedo-utm-q0032-b",
+              "text": "Negatif"
+            },
+            {
+              "id": "pedo-utm-q0032-c",
+              "text": "Kooperatif"
+            },
+            {
+              "id": "pedo-utm-q0032-d",
+              "text": "Kurang mampu bersikap kooperatif"
+            },
+            {
+              "id": "pedo-utm-q0032-e",
+              "text": "Berpotensi bersikap kooperatif"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 9",
+            "originalNumber": "32"
+          },
+          "version": "367f1fc331edc3752b8f824121137bc649c6c9f42fdbf111110da4482f3b42b6"
+        },
+        {
+          "id": "pedo-utm-q0035",
+          "code": "P035",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 5 tahun yang merupakan artis cilik ingin giginya rapi dan menarik. Perawatan apakah yang tepat untuk gigi 51?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0035-a",
+              "text": "Mahkota porselen"
+            },
+            {
+              "id": "pedo-utm-q0035-b",
+              "text": "Stainless steel crown"
+            },
+            {
+              "id": "pedo-utm-q0035-c",
+              "text": "Amalgam"
+            },
+            {
+              "id": "pedo-utm-q0035-d",
+              "text": "GIC"
+            },
+            {
+              "id": "pedo-utm-q0035-e",
+              "text": "Celluloid strip crown"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 10",
+            "originalNumber": "36"
+          },
+          "version": "7909df282daab28b1a608a44876b004b71e122d8c9e9fe30f31bee79abc54651"
+        },
+        {
+          "id": "pedo-utm-q0036",
+          "code": "P036",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 6 tahun datang untuk kontrol berkala bersama orang tuanya. Pemeriksaan belum dapat dilakukan karena anak ketakutan, mengamuk, menangis keras, menolak pencabutan, dan meminta dokter giginya. Ibu berulang kali bertanya apakah gigi anak akan dicabut serta meminta dokter berhati-hati. Teknik pengelolaan perilaku apakah yang paling tepat?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0036-a",
+              "text": "Pengendalian fisik (physical restraint)"
+            },
+            {
+              "id": "pedo-utm-q0036-b",
+              "text": "HOME (Hand Over Mouth Exercise)"
+            },
+            {
+              "id": "pedo-utm-q0036-c",
+              "text": "Desensitisasi sistematis"
+            },
+            {
+              "id": "pedo-utm-q0036-d",
+              "text": "Retraining"
+            },
+            {
+              "id": "pedo-utm-q0036-e",
+              "text": "Modeling"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 10",
+            "originalNumber": "37"
+          },
+          "version": "688105775b9ac2fa49588517ca6c33f9d621eaaf52eeb52bb99a21e8411be824"
+        },
+        {
+          "id": "pedo-utm-q0038",
+          "code": "P038",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dalam klasifikasi GIC berdasarkan kegunaannya, GIC untuk fissure sealant termasuk tipe …."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0038-a",
+              "text": "Tipe I"
+            },
+            {
+              "id": "pedo-utm-q0038-b",
+              "text": "Tipe II"
+            },
+            {
+              "id": "pedo-utm-q0038-c",
+              "text": "Tipe III"
+            },
+            {
+              "id": "pedo-utm-q0038-d",
+              "text": "Tipe IV"
+            },
+            {
+              "id": "pedo-utm-q0038-e",
+              "text": "Tipe V"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 10",
+            "originalNumber": "39"
+          },
+          "version": "6a72e8e3e83eeed40b86fd96c707cd2e1260f2ff9972177883b9716623f51c2f"
+        },
+        {
+          "id": "pedo-utm-q0043",
+          "code": "P043",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Apakah diagnosis kelainan gigi dan gingiva pada gambar?"
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p043-front.png",
+              "alt": "Foto klinis gigi dan gingiva dari arah depan.",
+              "width": 324,
+              "height": 183
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p043-side-a.png",
+              "alt": "Foto klinis gigi dan gingiva dari salah satu sisi.",
+              "width": 244,
+              "height": 161
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p043-side-b.png",
+              "alt": "Foto klinis gigi dan gingiva dari sisi lainnya.",
+              "width": 244,
+              "height": 166
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0043-a",
+              "text": "Gingivitis skorbutik"
+            },
+            {
+              "id": "pedo-utm-q0043-b",
+              "text": "Gingivitis pubertas"
+            },
+            {
+              "id": "pedo-utm-q0043-c",
+              "text": "Pigmentasi fisiologis"
+            },
+            {
+              "id": "pedo-utm-q0043-d",
+              "text": "Amalgam tattoo"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/633880893399761057_23 UTM 6519 GITAR 🎸.pdf",
+            "location": "UTM 2023 par 1 (6519), halaman PDF 11",
+            "originalNumber": "45"
+          },
+          "version": "38b1e45e18560e361c4942a9a2892b2aa91f4d94f0ecc154a6e827b4299f50a7"
+        },
+        {
+          "id": "pedo-utm-q0047",
+          "code": "P047",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun diantar ibunya ke RSGM untuk memeriksa gigi depan atas yang terasa goyang dan akarnya melukai bibirnya. Apakah diagnosis dari gigi 61?"
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p047.png",
+              "alt": "Foto klinis gigi depan atas dan jaringan bibir pada kasus.",
+              "width": 366,
+              "height": 262
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0047-a",
+              "text": "Mucositis"
+            },
+            {
+              "id": "pedo-utm-q0047-b",
+              "text": "Persistensi radix"
+            },
+            {
+              "id": "pedo-utm-q0047-c",
+              "text": "Ulkus traumatik"
+            },
+            {
+              "id": "pedo-utm-q0047-d",
+              "text": "Stomatitis aphthosa"
+            },
+            {
+              "id": "pedo-utm-q0047-e",
+              "text": "Ulkus dekubitus"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 1",
+            "originalNumber": "1"
+          },
+          "version": "849dbe3046a68d8e7cb47dfdc051abf4ec2799e4d6cc99fba6ef4ce122035761"
+        },
+        {
+          "id": "pedo-utm-q0049",
+          "code": "P049",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Apakah nama kelainan mata yang tampak pada gambar?"
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p049.png",
+              "alt": "Foto mata dengan bagian permukaan putih yang tampak tidak rata.",
+              "width": 270,
+              "height": 201
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0049-a",
+              "text": "Hemeralopta"
+            },
+            {
+              "id": "pedo-utm-q0049-b",
+              "text": "Eksoptalmus"
+            },
+            {
+              "id": "pedo-utm-q0049-c",
+              "text": "Atresia biller"
+            },
+            {
+              "id": "pedo-utm-q0049-d",
+              "text": "Bercak bitot"
+            },
+            {
+              "id": "pedo-utm-q0049-e",
+              "text": "Strabismus"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 1, 2",
+            "originalNumber": "3"
+          },
+          "version": "ab01c8337e96f4c7a444cd79b7fa3e8663ba9fd000c802b6511c9ed72908dbe6"
+        },
+        {
+          "id": "pedo-utm-q0050",
+          "code": "P050",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Jenis pemeriksaan apakah yang diperagakan pada gambar?"
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p050.png",
+              "alt": "Foto peragaan pemeriksaan tubuh anak.",
+              "width": 331,
+              "height": 214
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0050-a",
+              "text": "Raba"
+            },
+            {
+              "id": "pedo-utm-q0050-b",
+              "text": "Palpasi"
+            },
+            {
+              "id": "pedo-utm-q0050-c",
+              "text": "Perkusi"
+            },
+            {
+              "id": "pedo-utm-q0050-d",
+              "text": "Inspeksi"
+            },
+            {
+              "id": "pedo-utm-q0050-e",
+              "text": "Auskultasi"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 2, 3",
+            "originalNumber": "4"
+          },
+          "version": "24d25b7ad5d7b16d21bb02d86585a9d230a52bfc8a22e3370afc7c63a24bb08e"
+        },
+        {
+          "id": "pedo-utm-q0053",
+          "code": "P053",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun datang bersama ibunya dengan keluhan pada gigi belakang kiri atas yang berulang. Pasien mengeluh nyeri pada malam hari. Gigi 65 mengalami karies mencapai pulpa pada permukaan mesial. Hasil tes sondasi(+), kloretil(++), serta perkusi dan palpasi(−). Tidak ada kelainan pada gingiva di sekitar gigi. Radiograf menunjukkan resorpsi akar mencapai sepertiga apikal. Apakah rencana perawatan pada kasus tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0053-a",
+              "text": "Ekstraksi"
+            },
+            {
+              "id": "pedo-utm-q0053-b",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-utm-q0053-c",
+              "text": "Pulp capping Ca(OH)2"
+            },
+            {
+              "id": "pedo-utm-q0053-d",
+              "text": "Pulpotomi formokresol"
+            },
+            {
+              "id": "pedo-utm-q0053-e",
+              "text": "PSA"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 5, 6",
+            "originalNumber": "8"
+          },
+          "version": "ff7d92ceb5147edd2c9e9869a3f33655283c56528c7cb5e595e2d45703db4647"
+        },
+        {
+          "id": "pedo-utm-q0055",
+          "code": "P055",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Diagram pada gambar merupakan …."
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p055.png",
+              "alt": "Diagram hubungan tiga pihak dan lingkungan sosial.",
+              "width": 221,
+              "height": 200
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0055-a",
+              "text": "The pediatric treatment triangle"
+            },
+            {
+              "id": "pedo-utm-q0055-b",
+              "text": "Segitiga perawatan"
+            },
+            {
+              "id": "pedo-utm-q0055-c",
+              "text": "Conveys attitude"
+            },
+            {
+              "id": "pedo-utm-q0055-d",
+              "text": "Pernyataan “The pediatric treatment triangle” dan “Segitiga perawatan” benar."
+            },
+            {
+              "id": "pedo-utm-q0055-e",
+              "text": "Pernyataan “The pediatric treatment triangle” dan “Segitiga perawatan” salah."
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 7",
+            "originalNumber": "10"
+          },
+          "version": "fd0e3e46fe18413c530c6c8511a2fc8e671c71c10ca09f7db4c1818ce0141774"
+        },
+        {
+          "id": "pedo-utm-q0060",
+          "code": "P060",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun datang diantar ibunya untuk kunjungan rutin ke RSGM dari hasil pemeriksaan dijumpai gigi 36 tampak pada gambar di bawah ini. Tindakan/ perawatan yang dilakukan pada kasus di atas menurut skala prioritas adalah …."
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p060.png",
+              "alt": "Foto permukaan kunyah gigi molar pada kasus.",
+              "width": 369,
+              "height": 325
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0060-a",
+              "text": "Observasi gigi 36"
+            },
+            {
+              "id": "pedo-utm-q0060-b",
+              "text": "Pit dan fissure sealant"
+            },
+            {
+              "id": "pedo-utm-q0060-c",
+              "text": "Temporary restoration"
+            },
+            {
+              "id": "pedo-utm-q0060-d",
+              "text": "Restorasi tumpatan kelas 1"
+            },
+            {
+              "id": "pedo-utm-q0060-e",
+              "text": "PRR"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 10, 11",
+            "originalNumber": "16"
+          },
+          "version": "cf280e8366ded5d3c5033a89cd7fea72f990cc8b8af7d1f3253fc25e6b06ca7a"
+        },
+        {
+          "id": "pedo-utm-q0063",
+          "code": "P063",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan usia 6 tahun diantar ayahnya ke klinik gigi dengan keluhan gigi belakang bawah kiri sakit sehabis makan. Pemeriksaan gigi 75 karies mengenai pulpa, gingiva bagian bukal terlihat bengkak dan berwarna kemerahan. Tes Sondasi (-), kloretil (-), perkusi, palpasi (-). Pemeriksaan radiografi tidak ada kelainan di sekitar akar gigi, resorpsi akar mencapai ⅓ apikal. Apakah rencana perawatan yang sesuai kasus di atas"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0063-a",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-utm-q0063-b",
+              "text": "PSA"
+            },
+            {
+              "id": "pedo-utm-q0063-c",
+              "text": "Pulpotomi formokresol"
+            },
+            {
+              "id": "pedo-utm-q0063-d",
+              "text": "Pulpotomi kalsium hidroksida"
+            },
+            {
+              "id": "pedo-utm-q0063-e",
+              "text": "Pulp capping kalsium hidroksida"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 14",
+            "originalNumber": "22"
+          },
+          "version": "0aa5e3f49f6c196aa5fbf991c93eedd7ba8251ddeeacc507c2c8ae06a2fd8a28"
+        },
+        {
+          "id": "pedo-utm-q0069",
+          "code": "P069",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Kelainan pada gambar merupakan akibat dari …."
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p049.png",
+              "alt": "Foto mata dengan bagian permukaan putih yang tampak tidak rata.",
+              "width": 270,
+              "height": 201
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0069-a",
+              "text": "Malnutrisi akut"
+            },
+            {
+              "id": "pedo-utm-q0069-b",
+              "text": "Malnutrisi kronis"
+            },
+            {
+              "id": "pedo-utm-q0069-c",
+              "text": "Def. vit A"
+            },
+            {
+              "id": "pedo-utm-q0069-d",
+              "text": "Def. vit D"
+            },
+            {
+              "id": "pedo-utm-q0069-e",
+              "text": "Def. vit B, asal folat dan zat besi"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 18, 19",
+            "originalNumber": "30"
+          },
+          "version": "3394737ca092ba3e730d63269952a30742529f0c680ff345574a6dfb0b667014"
+        },
+        {
+          "id": "pedo-utm-q0070",
+          "code": "P070",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan usia 6 tahun diantar ibunya ke klinik gigi dengan keluhan gigi belakang bawah kiri sakit pada malam hari. Pemeriksaan gigi 85 karies mengenai pulpa. Tes Sondasi (++), kloretil (++), perkusi, palpasi (-). Pemeriksaan radiografi tidak ada kelainan di sekitar akar gigi. Apakah kode diagnosis kasus di atas menurut ICD 10?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0070-a",
+              "text": "K02.61 (karies pada permukaan halus di email)"
+            },
+            {
+              "id": "pedo-utm-q0070-b",
+              "text": "K02.62 (karies pada permukaan halus di dentin)"
+            },
+            {
+              "id": "pedo-utm-q0070-c",
+              "text": "K02.8 (KMP Vital gigi sulung)"
+            },
+            {
+              "id": "pedo-utm-q0070-d",
+              "text": "K04.01 (Pulpitis gigi tetap muda)"
+            },
+            {
+              "id": "pedo-utm-q0070-e",
+              "text": "K04.06 (Abses periapikal dengan sinus 4.6)"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 19",
+            "originalNumber": "31"
+          },
+          "version": "682b0c1e76d2d7f4c79d2ceae48e3cf4be0f58b206e8fac8efff642d8d236af6"
+        },
+        {
+          "id": "pedo-utm-q0071",
+          "code": "P071",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Toksisitas fluor dalam jumlah tinggi di tubuh kita dapat menyebabkan"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0071-a",
+              "text": "Diare"
+            },
+            {
+              "id": "pedo-utm-q0071-b",
+              "text": "Nausea"
+            },
+            {
+              "id": "pedo-utm-q0071-c",
+              "text": "Muntah"
+            },
+            {
+              "id": "pedo-utm-q0071-d",
+              "text": "Stomach ache"
+            },
+            {
+              "id": "pedo-utm-q0071-e",
+              "text": "Aritmia jantung"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 20",
+            "originalNumber": "33"
+          },
+          "version": "44baac91fd58760f812e69cf73b55a41dce8579c5a91672e1203ba6d4ee0bcc0"
+        },
+        {
+          "id": "pedo-utm-q0072",
+          "code": "P072",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bentuk wajah pada gambar termasuk …."
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p072.png",
+              "alt": "Ilustrasi bentuk wajah tampak depan, panel C.",
+              "width": 241,
+              "height": 288
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0072-a",
+              "text": "Mesoprosopic (average)"
+            },
+            {
+              "id": "pedo-utm-q0072-b",
+              "text": "Leptoprosopic (bentuk wajah tirus dan panjang)"
+            },
+            {
+              "id": "pedo-utm-q0072-c",
+              "text": "Brachycephalic (lebar/penyet)"
+            },
+            {
+              "id": "pedo-utm-q0072-d",
+              "text": "Euryprosopic (Bentuk wajah lebar dan pendek)"
+            },
+            {
+              "id": "pedo-utm-q0072-e",
+              "text": "Mesocephalic (bulat)"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 20, 21",
+            "originalNumber": "34"
+          },
+          "version": "3c01a5c6a18e78ca70e6de6509bad18386210ecd5420ce0ca3862699cfa6aeed"
+        },
+        {
+          "id": "pedo-utm-q0076",
+          "code": "P076",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun diantar ayahnya ke klinik gigi dengan keluhan gigi belakang bawah kanan sakit sehabis makan. Pemeriksaan gigi 85 karies mengenai pulpa, gingiva bagian bukal terlihat bengkak dan berwarna kemerahan, sondasi (-), kloretil (-), perkusi, palpasi (-). Pemeriksaan radiografis tidak ada kelainan di sekitar akar gigi, resorpsi akar mencapai ⅓ apikal. Kemungkinan apakah penyebab rasa sakit pada gigi pada kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0076-a",
+              "text": "Gigi masih vital sehingga sakit"
+            },
+            {
+              "id": "pedo-utm-q0076-b",
+              "text": "Rangsangan makanan mengenai saraf di dalam pulpa"
+            },
+            {
+              "id": "pedo-utm-q0076-c",
+              "text": "Rangsangan makanan mengenai ujung-ujung saraf dentin"
+            },
+            {
+              "id": "pedo-utm-q0076-d",
+              "text": "Gigi sudah nonvital, gas pembusuk menekan saraf di daerah pulpa"
+            },
+            {
+              "id": "pedo-utm-q0076-e",
+              "text": "Gigi sudah nonvital; gas pembusukan yang tertutup makanan menekan saraf periapikal"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 23",
+            "originalNumber": "39"
+          },
+          "version": "dadc76426c91070920b07a3fa135315c2b190f86f4bc18c91b4af57f7a173d89"
+        },
+        {
+          "id": "pedo-utm-q0077",
+          "code": "P077",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 9 tahun diantar ayahnya ke klinik gigi dengan keluhan gigi belakang bawah kiri berlubang besar. Pemeriksaan gigi 36 karies mengenai pulpa. Sondasi (-), kloretil (-), perkusi, palpasi (-). Pemeriksaan radiografis tidak ada kelainan di sekitar akar gigi. Apakah kode diagnosis pada kasus di atas menurut ICD 10?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0077-a",
+              "text": "K02.51"
+            },
+            {
+              "id": "pedo-utm-q0077-b",
+              "text": "K02.52"
+            },
+            {
+              "id": "pedo-utm-q0077-c",
+              "text": "K02.61"
+            },
+            {
+              "id": "pedo-utm-q0077-d",
+              "text": "K04.01 (pulpitis)"
+            },
+            {
+              "id": "pedo-utm-q0077-e",
+              "text": "K04.06"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 23, 24",
+            "originalNumber": "40"
+          },
+          "version": "15206c46b0232df3ac0ad810aade59f79c7991e0d0dec5a16e9bba2ba1cd7867"
+        },
+        {
+          "id": "pedo-utm-q0079",
+          "code": "P079",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 10 tahun datang diantar ayahnya ke klinik gigi dengan keluhan utama gigi belakang bawah kiri sering sakit berdenyut. Ini adalah kunjungan pasien pertama kali ke dokter gigi. Dari wawancara diketahui hubungan pasien dengan ayah kurang harmonis. Ayah pasien sangat disiplin dan pasien sering dihukum dengan keras serta diancam akan dipukul dan dicabut giginya. Pada waktu datang ke klinik gigi pasien ketakutan, meronta-ronta dan menolak dilakukan pemeriksaan. Setelah dibujuk dan diajak ke dokter gigi melihat teman-teman sebaya lainnya yang bersikap kooperatif saat dirawat, akhirnya pasien mau dirawat giginya. Termasuk kelompok manakah perilaku pasien ini?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0079-a",
+              "text": "Anak dengan perilaku kooperatif tegang (tense-cooperative behavior)"
+            },
+            {
+              "id": "pedo-utm-q0079-b",
+              "text": "Anak dengan perilaku tidak terkontrol (uncontrolled behavior)"
+            },
+            {
+              "id": "pedo-utm-q0079-c",
+              "text": "Anak dengan perilaku menentang (defiant behavior)"
+            },
+            {
+              "id": "pedo-utm-q0079-d",
+              "text": "Anak dengan perilaku malu-malu (timid behavior)"
+            },
+            {
+              "id": "pedo-utm-q0079-e",
+              "text": "Anak perilaku merengek (whining behavior)"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 25",
+            "originalNumber": "44"
+          },
+          "version": "369b5a07265f540b1ea1b84cf692e8b8ea922895c922e14678e97ae391085f98"
+        },
+        {
+          "id": "pedo-utm-q0081",
+          "code": "P081",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 4 tahun datang bersama orang tuanya untuk kontrol berkala. Anak memiliki hambatan perkembangan intelektual. Ibu mengandung anak tersebut saat berusia 45 tahun. Wajah anak tampak seperti pada gambar. Pemeriksaan belum dapat dilakukan karena anak ketakutan, mengamuk, menangis keras, dan menolak disentuh. Teknik pengelolaan perilaku manakah yang merupakan kontraindikasi pada anak tersebut?"
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p017.png",
+              "alt": "Foto wajah anak yang menyertai skenario.",
+              "width": 175,
+              "height": 229
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0081-a",
+              "text": "Pembentukan perilaku (behavior shaping)"
+            },
+            {
+              "id": "pedo-utm-q0081-b",
+              "text": "HOME (hand over mouth exercise)"
+            },
+            {
+              "id": "pedo-utm-q0081-c",
+              "text": "Menggunakan “second language”"
+            },
+            {
+              "id": "pedo-utm-q0081-d",
+              "text": "TSD (tell, show, do)"
+            },
+            {
+              "id": "pedo-utm-q0081-e",
+              "text": "Modelling"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 26",
+            "originalNumber": "46"
+          },
+          "version": "3d3b166ff4fcfd7f8b0fbb7d57104a40265f82d932dd157794d3d2f30aa82f46"
+        },
+        {
+          "id": "pedo-utm-q0083",
+          "code": "P083",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 7 tahun datang diantar ibunya ke klinik gigi dengan keluhan gigi belakang bawah kanan berlubang besar, ada benjolan merah di dalamnya dan sakit bila makan. Pemeriksaan intraoral gigi 84 karies mengenai pulpa. Sondasi (-), kloretil (-), perkusi (-), palpasi (-) terdapat polip di dalam kavitas. Pemeriksaan dengan eskavator lantai pulpa lunak. Pemeriksaan radiologis terlihat radiolusensi di daerah bifurkasi. Apakah rencana perawatan untuk gigi di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0083-a",
+              "text": "Pulp capping kalsium hidroksida"
+            },
+            {
+              "id": "pedo-utm-q0083-b",
+              "text": "Pulpotomi kalsium hidroksida"
+            },
+            {
+              "id": "pedo-utm-q0083-c",
+              "text": "Pulpotomi formokresol"
+            },
+            {
+              "id": "pedo-utm-q0083-d",
+              "text": "Perawatan saluran akar"
+            },
+            {
+              "id": "pedo-utm-q0083-e",
+              "text": "Ekstraksi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 27, 28",
+            "originalNumber": "48"
+          },
+          "version": "9641c7f7e3681589c3d4208bdf6d61a1ee40be5a917ec1a5584b77766d59efa6"
+        },
+        {
+          "id": "pedo-utm-q0085",
+          "code": "P085",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Suatu keadaan yang dijumpai saat pemeriksaan jantung adalah …."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0085-a",
+              "text": "Fremitus"
+            },
+            {
+              "id": "pedo-utm-q0085-b",
+              "text": "Bercak bitot"
+            },
+            {
+              "id": "pedo-utm-q0085-c",
+              "text": "Ginekomastia"
+            },
+            {
+              "id": "pedo-utm-q0085-d",
+              "text": "Bising"
+            },
+            {
+              "id": "pedo-utm-q0085-e",
+              "text": "Perforasi membran timpani"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 29",
+            "originalNumber": "53"
+          },
+          "version": "f5dd039a4ea3be273bdb749ebb7e6be5c0dc86357a66e2169606faa59fc98c1a"
+        },
+        {
+          "id": "pedo-utm-q0089",
+          "code": "P089",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 5 tahun datang diantar ibunya ke Klinik gigi dengan keluhan gigi belakang bawah kanan sakit bila minum dingin. Tidak ada keluhan sakit tiba-tiba. Pemeriksaan intraoral gigi 84 karies diameter 2 mm di distal mengenai pulpa. Sondase(+), kloretil (++), perkusi dan palpasi(-), apakah rencana perawatan gigi tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0089-a",
+              "text": "Tumpatan kelas I GIC"
+            },
+            {
+              "id": "pedo-utm-q0089-b",
+              "text": "Tumpatan kelas II Kompomer"
+            },
+            {
+              "id": "pedo-utm-q0089-c",
+              "text": "Pulp Capping Calcium Hidroksida"
+            },
+            {
+              "id": "pedo-utm-q0089-d",
+              "text": "Pulpotomi kalsium hidroksida"
+            },
+            {
+              "id": "pedo-utm-q0089-e",
+              "text": "Pulpotomi formokresol"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 31, 32",
+            "originalNumber": "58"
+          },
+          "version": "f7e2024a94a5e8b932cc45ad830f12890830e1f103e88644f2596dff5504e48b"
+        },
+        {
+          "id": "pedo-utm-q0091",
+          "code": "P091",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Gambaran klinis pada gambar merupakan …."
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p091.png",
+              "alt": "Foto klinis beberapa gigi depan atas pada kasus.",
+              "width": 745,
+              "height": 503
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0091-a",
+              "text": "Rampant caries"
+            },
+            {
+              "id": "pedo-utm-q0091-b",
+              "text": "Arrested caries"
+            },
+            {
+              "id": "pedo-utm-q0091-c",
+              "text": "Milk bottle syndrome"
+            },
+            {
+              "id": "pedo-utm-q0091-d",
+              "text": "Nursing bottle caries"
+            },
+            {
+              "id": "pedo-utm-q0091-e",
+              "text": "Early childhood caries"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 33",
+            "originalNumber": "60"
+          },
+          "version": "5a4baa96720fab806f9b886b6f5b492c44afc6dcd55c562b1deb96c99d825d86"
+        },
+        {
+          "id": "pedo-utm-q0092",
+          "code": "P092",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pernyataan berikut benar tentang kelainan pada jaringan lunak mulut anak:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0092-a",
+              "text": "Gingivitis erupsi mempunyai patogenesis yang sama dengan kista erupsi"
+            },
+            {
+              "id": "pedo-utm-q0092-b",
+              "text": "Gingivitis erupsi dapat umumnya bersifat kronis berupa radang tepi gingiva dan papila interdental"
+            },
+            {
+              "id": "pedo-utm-q0092-c",
+              "text": "Pembengkakan gingiva di atas alveolar ridge, lunak, translusen, berisi darah dan berwarna biru kehitaman atau keunguan disebut gingivitis pellagra"
+            },
+            {
+              "id": "pedo-utm-q0092-d",
+              "text": "Yang termasuk penyebab lokal gingivitis adalah defisiensi vitamin, akumulasi plak dan karies yang parah"
+            },
+            {
+              "id": "pedo-utm-q0092-e",
+              "text": "Dentruksi tulang alveolaris skala luas contoh adalah acatalasemia"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 34",
+            "originalNumber": "62"
+          },
+          "version": "ff8497fd240d4964aa715dd0065734beeb536c750dabc472ca05fc9cce33475f"
+        },
+        {
+          "id": "pedo-utm-q0094",
+          "code": "P094",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dalam merawat pasien anak, seorang dokter gigi harus memperhatikan segitiga perawatan gigi anak (pedodontic treatment triangle), yaitu:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0094-a",
+              "text": "Hubungan dinamis pada unsur utama segitiga tersebut, yaitu dokter gigi"
+            },
+            {
+              "id": "pedo-utm-q0094-b",
+              "text": "Hubungan dinamis pada unsur utama segitiga tersebut, yaitu pasien anak"
+            },
+            {
+              "id": "pedo-utm-q0094-c",
+              "text": "Ciri khas komunikasi timbal balik antara dokter gigi, pasien anak dan orang tua"
+            },
+            {
+              "id": "pedo-utm-q0094-d",
+              "text": "Melibatkan hubungan timbal balik satu-satu (one on one) antara dokter gigi dan pasien"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 35",
+            "originalNumber": "64"
+          },
+          "version": "8a5840d9f756cd23de0f9105a21cac274b00ed8a540c02593462f634fa5f9bf4"
+        },
+        {
+          "id": "pedo-utm-q0095",
+          "code": "P095",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 7 tahun datang diantar ibunya ke klinik Gigi dengan keluhan gigi belakang bawah kiri berlubang besar, ada benjolan merah di dalamnya dan sakit bila makan. Pada pemeriksaan intraoral, gigi 75 mengalami karies dan terdapat polip di dalam kavitas. Pemeriksaan dengan eksavator lantai pulpa lunak. Pemeriksaan radiologis terlihat radiolusen di daerah bifurkasi. Apakah diagnosis gigi pada kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0095-a",
+              "text": "Karies mencapai pulpa vital dengan polip pulpa"
+            },
+            {
+              "id": "pedo-utm-q0095-b",
+              "text": "Karies mencapai pulpa nonvital dengan polip pulpa"
+            },
+            {
+              "id": "pedo-utm-q0095-c",
+              "text": "Karies mencapai pulpa nonvital dengan polip gingiva"
+            },
+            {
+              "id": "pedo-utm-q0095-d",
+              "text": "Abses dentoalveolar akut disebabkan 85 karies mencapai pulpa vital"
+            },
+            {
+              "id": "pedo-utm-q0095-e",
+              "text": "Abses dentoalveolar kronis disebabkan 85 karies mencapai pulpa nonvital"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 35, 36",
+            "originalNumber": "65"
+          },
+          "version": "16277c2bca553f4d1fd00b810b62a2fbc1a8601746ef6e5d6bc18a13eaa97e31"
+        },
+        {
+          "id": "pedo-utm-q0096",
+          "code": "P096",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Teknik menyikat gigi yang dapat menjangkau semua bagian mulut adalah:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0096-a",
+              "text": "Teknik roll"
+            },
+            {
+              "id": "pedo-utm-q0096-b",
+              "text": "Teknik bass"
+            },
+            {
+              "id": "pedo-utm-q0096-c",
+              "text": "Teknik stillman"
+            },
+            {
+              "id": "pedo-utm-q0096-d",
+              "text": "Teknik horizontal"
+            },
+            {
+              "id": "pedo-utm-q0096-e",
+              "text": "Teknik kombinasi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 36",
+            "originalNumber": "67"
+          },
+          "version": "7e1a1b142d2bbddcf08eaf6bfe612183d05dde3909a918217c1d55ead38c1308"
+        },
+        {
+          "id": "pedo-utm-q0099",
+          "code": "P099",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun datang diantar ibunya untuk kunjungan rutin ke RSGM dari hasil pemeriksaan dijumpai gigi 36 tampak pada gambar di bawah ini. Menurut skala prioritas tindakan yang dilakukan pada kasus di atas adalah …."
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p060.png",
+              "alt": "Foto permukaan kunyah gigi molar pada kasus.",
+              "width": 369,
+              "height": 325
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0099-a",
+              "text": "Control of disease"
+            },
+            {
+              "id": "pedo-utm-q0099-b",
+              "text": "Education dan motivation"
+            },
+            {
+              "id": "pedo-utm-q0099-c",
+              "text": "Restoration of function"
+            },
+            {
+              "id": "pedo-utm-q0099-d",
+              "text": "Maintenance of oral health"
+            },
+            {
+              "id": "pedo-utm-q0099-e",
+              "text": "Development of host resistance"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/UTM GSM 6519 PASLUL(UTM PEDO SAMA KYK KATING).pdf",
+            "location": "UTM6519 utama, halaman PDF 38, 39",
+            "originalNumber": "72"
+          },
+          "version": "183bbf9f9c7edb795e75776ba6d9cf87b81fa237cae8ddee340cff1e3c72b159"
+        },
+        {
+          "id": "pedo-utm-q0104",
+          "code": "P104",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan datang bersama ibunya untuk kunjungan rutin. Pemeriksaan intraoral menunjukkan pit dan fisur dalam serta garis hitam pada permukaan oklusal gigi 16, 26, 36, dan 46. Direncanakan perawatan PAR menggunakan GIC. Tipe GIC manakah yang sesuai untuk perawatan tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0104-a",
+              "text": "Tipe I"
+            },
+            {
+              "id": "pedo-utm-q0104-b",
+              "text": "Tipe II"
+            },
+            {
+              "id": "pedo-utm-q0104-c",
+              "text": "Tipe III"
+            },
+            {
+              "id": "pedo-utm-q0104-d",
+              "text": "Tipe IV"
+            },
+            {
+              "id": "pedo-utm-q0104-e",
+              "text": "Tipe V"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM 6519 angk 21 PASLUL.pdf",
+            "location": "UTM 6519 Angkatan 21 Par 1, halaman PDF 11",
+            "originalNumber": "23"
+          },
+          "version": "6d2e54a446d71d23e5f166eb706021cd270dd2b13997c78d4f9ac75295db59f0"
+        },
+        {
+          "id": "pedo-utm-q0105",
+          "code": "P105",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Dalam skala prioritas total patient care, perawatan saluran akar pada gigi 75 termasuk tahap …."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0105-a",
+              "text": "Control of disease"
+            },
+            {
+              "id": "pedo-utm-q0105-b",
+              "text": "Education & motivation"
+            },
+            {
+              "id": "pedo-utm-q0105-c",
+              "text": "Restoration of function"
+            },
+            {
+              "id": "pedo-utm-q0105-d",
+              "text": "Maintenance of oral health"
+            },
+            {
+              "id": "pedo-utm-q0105-e",
+              "text": "Development of host resistance"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM 6519 angk 21 PASLUL.pdf",
+            "location": "UTM 6519 Angkatan 21 Par 1, halaman PDF 11, 12",
+            "originalNumber": "25"
+          },
+          "version": "0ce53391c67443f94bda2797c3c5d123cafa3bfa2938d4ad1e3086ce4c46edb9"
+        },
+        {
+          "id": "pedo-utm-q0106",
+          "code": "P106",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Gigi 74 atau 75 (nomor gigi dalam catatan belum pasti) mengalami karies email atau dentin dan akan direstorasi menggunakan GIC. Tipe GIC yang digunakan adalah …."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0106-a",
+              "text": "Tipe I"
+            },
+            {
+              "id": "pedo-utm-q0106-b",
+              "text": "Tipe II"
+            },
+            {
+              "id": "pedo-utm-q0106-c",
+              "text": "Tipe III"
+            },
+            {
+              "id": "pedo-utm-q0106-d",
+              "text": "Tipe IV"
+            },
+            {
+              "id": "pedo-utm-q0106-e",
+              "text": "Tipe V"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM 6519 angk 21 PASLUL.pdf",
+            "location": "UTM 6519 Angkatan 21 Par 2, halaman PDF 27",
+            "originalNumber": "51"
+          },
+          "version": "6ae3e9767d4d116ac176b924afcf7d824b2380228b6a6566d278588676ee97bf"
+        },
+        {
+          "id": "pedo-utm-q0108",
+          "code": "P108",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pemeriksaan apakah yang diperagakan pada gambar?"
+            },
+            {
+              "type": "image",
+              "src": "/assets/content/pedo-utm-d8611fe08e07/review-p108.png",
+              "alt": "Dua foto peragaan pemeriksaan di sekitar rahang dan telinga, panel A dan B.",
+              "width": 401,
+              "height": 147
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0108-a",
+              "text": "Pemeriksaan TMJ"
+            },
+            {
+              "id": "pedo-utm-q0108-b",
+              "text": "Pemeriksaan kelenjar"
+            }
+          ],
+          "issue": "image-review",
+          "source": {
+            "file": "soal/UTM 6519 angk 21 PASLUL.pdf",
+            "location": "UTM 6519 Angkatan 21 Par 2, halaman PDF 23",
+            "originalNumber": "20"
+          },
+          "version": "c4f4e29e598f73b628cd43356f29972bb9391c75fa11fdfc9287fd8d3bcbb62d"
+        },
+        {
+          "id": "pedo-utm-q0111",
+          "code": "P111",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang pasien perempuan usia 9 tahun datang ke rs dengan keluhan garis kehitaman dan tidak sakit di gigi belakang. Pemeriksaan intraoral menunjukkan pada gigi 46 terdapat karies media di daerah pit dan fissure. Perawatan yang tepat adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-utm-q0111-a",
+              "text": "PRR tipe A"
+            },
+            {
+              "id": "pedo-utm-q0111-b",
+              "text": "PRR tipe B"
+            },
+            {
+              "id": "pedo-utm-q0111-c",
+              "text": "Kompomer"
+            },
+            {
+              "id": "pedo-utm-q0111-d",
+              "text": "GIC"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UTM 6519 angk 21 PASLUL.pdf",
+            "location": "UTM 6519 Angkatan 21 Par 2, halaman PDF 22",
+            "originalNumber": "19"
+          },
+          "version": "b6989f40f31c22b30d490093a9c2802cd7db5456fe85b2afadb1c3c5644ff52f"
+        },
+        {
+          "id": "pedo-utm-q0117",
+          "code": "P117",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pada bayi berusia 1 bulan terdapat gigi natal dan ulkus pada lidah. Apakah diagnosis kelainan dan penyebabnya?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/UTM 6519 angk 21 PASLUL.pdf",
+            "location": "UTM 6519 Angkatan 21 Par 2, halaman PDF 26",
+            "originalNumber": "46"
+          },
+          "version": "4cd503c49aba0494727252de6f687c4f64ab9afffb8b6f716100446ff76fa05e"
+        }
+      ]
+    }
+  ]
+}

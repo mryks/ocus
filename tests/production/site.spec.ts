@@ -4,14 +4,22 @@ import { readFile, mkdir } from 'node:fs/promises'
 import rawCatalog from '../../src/content/catalog.json' with { type: 'json' }
 import { catalogSchema } from '../../src/domain/content'
 import type { Session } from '../../src/domain/session'
+import { reviewDetailSchema, reviewIndexSchema } from '../../src/domain/question-review'
 
-const catalog = catalogSchema.parse(rawCatalog)
-const module = catalog.modules[0], pkg = module.packages[0]
+let catalog = catalogSchema.parse(rawCatalog)
+let module = catalog.modules[0], pkg = module.packages[0]
 const pages = process.env.OCUS_TEST_PAGES === '1'
 const appPath = (path: string) => pages ? '/ocus/#' + path : path
 const apiPath = (path: string) => (process.env.OCUS_TEST_REPORTS_ORIGIN ?? '') + path
 const base = appPath(`/module/${module.id}`)
 const key = `cbt:v1:${module.id}:${pkg.id}`
+test.beforeAll(async ({ request }) => {
+  const response = await request.get(apiPath('/api/catalog'))
+  expect(response.status()).toBe(200)
+  catalog = catalogSchema.parse(await response.json())
+  module = catalog.modules.find(m => m.id === module.id)!
+  pkg = module.packages[0]
+})
 async function number(page: Page, n: number) {
   await expect(page.locator('.question-surface')).toBeVisible()
   const toolbar = page.locator('.mobile-exam-toolbar')
@@ -179,4 +187,32 @@ test('Pedo utm: sesi terpisah dari GSM, subset dinilai benar dan laporan diterim
     reason, moduleId: pedo.id, packageId: bank.id, contentVersion: bank.contentVersion,
   })
   expect(errors).toEqual([])
+})
+
+test('public review separates modules, loads source images and protects publishing decisions', async ({ page, request }) => {
+  await page.goto(appPath('/'))
+  await expect(page.locator('.module-item h2').first()).toHaveText('Pedo utm')
+  await page.getByRole('link', { name: 'Question review', exact: true }).click()
+  await expect(page.getByRole('heading', { name: 'GSM', exact: true })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Pedo utm', exact: true })).toBeVisible()
+  const index = reviewIndexSchema.parse(await (await request.get(apiPath('/api/review'))).json())
+  expect(index.modules.map(m => m.title)).toEqual(['GSM', 'Pedo utm'])
+  expect(index.modules.find(m => m.title === 'GSM')!.questions.length).toBeGreaterThan(0)
+  const pedo = index.modules.find(m => m.title === 'Pedo utm')!
+  const pictureQuestion = pedo.questions.find(q => q.code === 'P049')!
+  await page.goto(appPath(`/question-review/${pedo.id}/${pictureQuestion.id}`))
+  await expect(page.getByRole('heading', { name: 'P049', exact: true })).toBeVisible()
+  const picture = page.locator('.review-question img')
+  await expect.poll(() => picture.evaluate((image: HTMLImageElement) => image.complete && image.naturalWidth > 0)).toBe(true)
+  const detail = reviewDetailSchema.parse(await (await request.get(apiPath(`/api/review/questions/${pictureQuestion.id}`))).json())
+  expect(detail.question).not.toHaveProperty('correctOptionId')
+  expect((await request.get(apiPath('/api/admin/review'))).status()).toBe(401)
+  const env = await readFile('.env.production.local', 'utf8')
+  const token = /^ADMIN_REPORT_TOKEN=(.+)$/m.exec(env)?.[1].trim()
+  if (!token) throw Error('Kunci pengelola produksi belum tersedia.')
+  expect((await request.get(apiPath('/api/admin/review'), { headers: { Authorization: `Bearer ${token}` } })).status()).toBe(200)
+  // Validate mutation authorization without publishing a medical key or a public test suggestion.
+  const rejected = await request.post(apiPath(`/api/admin/review/questions/${pictureQuestion.id}/activate`), { headers: { Authorization: `Bearer ${token}` }, data: {} })
+  expect(rejected.status()).toBe(400)
+  expect((await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze()).violations).toEqual([])
 })

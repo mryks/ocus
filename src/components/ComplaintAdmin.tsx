@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { complaintListSchema, type StoredComplaint } from '../domain/complaints'
 import { apiUrl } from '../config'
 import { Blocks } from './Blocks'
+import { Link } from 'react-router-dom'
 
 export function ComplaintAdmin() {
   const [token, setToken] = useState('')
@@ -36,6 +37,7 @@ export function ComplaintAdmin() {
     return option ? `${option.label}. ${option.text}` : 'None'
   }
   return <main className="container admin-page"><div className="page-heading"><p className="eyebrow">Administrator</p><h1 ref={heading} id="content" tabIndex={-1}>Question reports</h1></div>
+    <nav className="admin-sections" aria-label="Administrator"><Link to="/admin/reports" aria-current="page">Answer reports</Link><Link to="/admin/review">Question review</Link></nav>
     {!authorized ? <form className="admin-login settings-panel" action={apiUrl('/api/admin/complaints')} method="post" noValidate onSubmit={event => { event.preventDefault(); void load() }}><h2>Administrator access</h2><p>Enter your access key to view student reports.</p><div className="form-field"><label htmlFor="admin-token">Administrator access key</label><input id="admin-token" type="password" name="admin-token" autoComplete="current-password" required value={token} onChange={event => { setToken(event.target.value); setError('') }}/></div>{error && <p role="alert" className="field-error">{error}</p>}<button type="submit" className="button primary" disabled={pending}>{pending ? 'Checking access…' : 'Open reports'}</button></form> : <>
       <div className="admin-toolbar"><p>{reports.length} reports shown</p><div><button className="button secondary" type="button" disabled={pending} onClick={() => void load()}>Refresh</button><button className="text-link" type="button" onClick={logout}>Sign out</button></div></div>
       {error && <p role="alert" className="field-error">{error}</p>}

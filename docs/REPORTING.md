@@ -1,5 +1,17 @@
 # Protes kunci jawaban
 
+## Question review: masukan publik dan keputusan pengelola
+
+Halaman `/#/question-review` memisahkan daftar GSM dan Pedo utm. Soal di sini merupakan soal yang di-skip atau masih ditahan, bukan soal latihan dengan kunci yang sudah ditetapkan. Nama/inisial opsional, jawaban usulan, dan penjelasan di halaman ini terlihat publik. Usulan tidak otomatis mengubah bank. Protes lewat **Report an answer** tetap privat seperti alur di bawah.
+
+Pengelola membuka `/#/admin/review` dengan kunci akses produksi yang sama. Pilih modul dan soal, periksa masukan, lengkapi redaksi dan opsi bila perlu, pilih satu jawaban benar, dan isi pembahasan. **Use this suggestion** hanya mengisi formulir; keputusan baru diterbitkan setelah **Activate for practice** atau **Publish updated answer** berhasil. Soal dengan opsi belum lengkap atau opsi yang mengacu huruf pilihan harus dilengkapi sebelum pengacakan latihan. Pengelola dapat menyembunyikan usulan yang tidak sesuai tanpa menghapus jejaknya.
+
+Keputusan langsung tersedia untuk sesi baru melalui bank online, tanpa publikasi ulang GitHub Pages. Sesi yang sedang berjalan dan hasil lama tetap memakai versi soalnya sendiri, termasuk setelah koreksi kunci. Setiap keputusan menyimpan snapshot dan ID varian baru. Status ilmiah tetap **ambiguous** dengan persetujuan pengelola per-ID; keputusan bukan klaim verifikasi ilmiah independen.
+
+API publik: `GET /api/catalog`, `GET /api/review`, `GET /api/review/questions/:id`, dan `POST /api/review/questions/:id/suggestions`. API pengelola memakai prefix `/api/admin/review` untuk membaca, menerbitkan keputusan, dan moderasi. Token hanya pada header Authorization, tidak disimpan dalam URL atau localStorage. Retry identik mengembalikan receipt yang sama; keputusan bersamaan memakai pemeriksaan revisi atomik. Semua teks usulan dirender sebagai teks, bukan HTML.
+
+Migrasi tambahan `drizzle/0002_question_review.sql` membuat tabel `question_suggestions` dan `question_activations`; laporan lama tidak dipindahkan atau direset. Halaman Guide serta Storage & privacy menjelaskan perbedaan masukan publik dan protes privat. Pengujian mutasi penuh memakai fixture nonmedis dan database in-memory di development; tidak menetapkan kunci medis di produksi.
+
 Mahasiswa membuka **Report an answer** pada persiapan sebelum latihan atau pada pembahasan. Dari persiapan, cari dan pilih soal terlebih dahulu. Alasan wajib; jawaban usulan serta nama/inisial opsional. Tidak ada field sumber pendukung. Formulir tetap berada di website. Tidak ada akun mahasiswa, pengiriman email, tautan formulir eksternal, atau fitur balasan. Laporan tidak mengubah kunci maupun nilai.
 
 ## Memeriksa secara lokal

@@ -2,12 +2,15 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { BrowserRouter, HashRouter, Link, NavLink, Navigate, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, BookOpen, Check, CheckCircle2, ChevronLeft, ChevronRight, Circle, Clock3, Flag, Grid2X2, Info, RotateCcw, ShieldCheck, X } from 'lucide-react'
 import type { Catalog, ExamPackage, LearningModule } from './domain/content'
+import { questionForSession } from './domain/content'
 import { formatTime, score, type Session, type Settings } from './domain/session'
 import { useSession } from './hooks/useSession'
 import { Blocks } from './components/Blocks'
 import { Modal } from './components/Modal'
 import { ComplaintButton } from './components/ComplaintButton'
 import { ComplaintAdmin } from './components/ComplaintAdmin'
+import { QuestionReview } from './components/QuestionReview'
+import { QuestionReviewAdmin } from './components/QuestionReviewAdmin'
 import { publicAsset } from './config'
 
 const packagePath = (moduleId: string, ..._ignored: string[]) => { void _ignored; return '/module/' + moduleId }
@@ -16,7 +19,7 @@ function PageTitle({ title }: { title: string }) {
   useEffect(() => { document.title = `${title} | OCUS.` }, [title])
   return null
 }
-function Shell({ children, isDev, preview }: { children: ReactNode; isDev: boolean; preview?: PreviewOptions }) {
+function Shell({ children, isDev, preview, onCatalogRefresh }: { children: ReactNode; isDev: boolean; preview?: PreviewOptions; onCatalogRefresh?: () => void }) {
   const { pathname } = useLocation()
   const previousPath = useRef(pathname)
   useEffect(() => {
@@ -25,6 +28,7 @@ function Shell({ children, isDev, preview }: { children: ReactNode; isDev: boole
     window.scrollTo(0, 0)
     document.getElementById('content')?.focus({ preventScroll: true })
   }, [pathname])
+  useEffect(() => { if (pathname === '/' || /^\/module\/[^/]+$/.test(pathname)) onCatalogRefresh?.() }, [pathname, onCatalogRefresh])
   return <div className="app-shell">
     <a className="skip-link" href="#content" onClick={event => { event.preventDefault(); const content = document.getElementById("content"); content?.focus(); content?.scrollIntoView({ block: "start" }) }}>Skip to content</a>
     {(isDev || preview) && <div className="dev-banner">{preview?.label ?? 'Local test mode · non-medical questions · excluded from production'}</div>}
@@ -33,7 +37,7 @@ function Shell({ children, isDev, preview }: { children: ReactNode; isDev: boole
       <nav aria-label="Main"><NavLink to="/" end>Modules</NavLink><NavLink to="/guide">Guide</NavLink></nav>
     </div></header>
     {children}
-    <footer className="site-footer container"><Link to="/privacy">Storage & privacy</Link></footer>
+    <footer className="site-footer container"><Link to="/question-review">Question review</Link><Link to="/privacy">Storage & privacy</Link></footer>
   </div>
 }
 
@@ -41,11 +45,11 @@ function Home({ catalog }: { catalog: Catalog }) {
   return <main className="container home-main"><PageTitle title="Modules"/>
     <div className="catalog-heading"><h1 id="content" tabIndex={-1}>Modules</h1><span className="catalog-count">{catalog.modules.length} {catalog.modules.length === 1 ? 'module' : 'modules'}</span></div>
     {catalog.modules.length === 0 ? <div className="empty-state"><span className="empty-state-symbol"><BookOpen size={26} aria-hidden="true"/></span><h2>No practice banks yet</h2></div> :
-      <div className="module-list">{catalog.modules.map(module => {
+      <div className="module-list">{[...catalog.modules].reverse().map(module => {
         const pkg = module.packages[0]
         return <section className="module-item" key={module.id}>
           <div className="module-title"><div className="module-name"><BookOpen size={22} aria-hidden="true"/><h2>{module.title}</h2></div><span className="module-count">{pkg.questions.length} questions</span></div>
-          <div className="package-row"><div><span className="module-kicker">Question bank</span><p>Choose your question count and timer before you start.</p></div><Link className="button primary" to={packagePath(module.id, pkg.id)}>Practice <ArrowRight size={17} aria-hidden="true"/></Link></div>
+          <div className="package-row"><div><span className="module-kicker">Question bank</span><p>Choose your question count and timer before you start.</p></div><div className="module-actions"><Link className="button primary" to={packagePath(module.id, pkg.id)}>Practice <ArrowRight size={17} aria-hidden="true"/></Link><Link className="text-link" to={`/question-review/${module.id}`}>Review questions</Link></div></div>
         </section>
       })}</div>}
   </main>
@@ -57,6 +61,7 @@ function InfoPage({ privacy = false }: { privacy?: boolean }) {
     {privacy ? <>
       <section><h2>Progres tersimpan di perangkat Anda</h2><p>Jawaban, urutan soal, tanda untuk ditinjau, pengaturan timer, dan hasil latihan terakhir disimpan di browser yang Anda gunakan. Progres dan nilai latihan tidak dikirim ke server.</p><p>Progres terikat pada alamat website dan browser yang digunakan. Data dari alamat OCUS yang lama tidak otomatis berpindah ke alamat baru atau ke perangkat lain. Data juga dapat hilang saat Anda menghapus data situs atau menggunakan mode privat. Jika browser tidak dapat menyimpan progres, pemberitahuan akan muncul selama latihan.</p></section>
       <section><h2>Data dalam laporan soal</h2><p>Saat Anda mengirim laporan, server menyimpan alasan laporan, soal dan pilihan jawabannya, jawaban yang Anda usulkan, serta waktu pengiriman. Jika laporan dibuat dari pembahasan, pilihan jawaban Anda pada soal tersebut juga disertakan.</p><p>Nama atau inisial boleh diisi jika Anda menginginkannya. Anda tidak perlu mencantumkan nomor mahasiswa, alamat email, atau informasi pribadi lainnya. Laporan hanya dapat dibaca pengelola dengan kunci akses. Laporan tidak langsung mengubah kunci jawaban atau nilai latihan.</p></section>
+      <section><h2>Usulan jawaban yang terlihat publik</h2><p>Masukan melalui halaman Question review berbeda dari laporan pribadi tadi. Jawaban usulan, penjelasan, dan nama atau inisial yang Anda isi dapat dilihat semua pengunjung. Anda boleh membiarkan kolom nama kosong. Jangan mencantumkan informasi pribadi orang lain.</p><p>Pengelola dapat menyembunyikan masukan yang tidak sesuai. Soal baru aktif untuk latihan setelah pengelola menetapkan jawaban dan pembahasannya. Jika jawaban diperbarui, sesi dan hasil latihan yang sudah tersimpan tetap memakai versi sebelumnya.</p></section>
       <section><h2>Koneksi dan penyimpanan laporan</h2><p>Website disajikan melalui GitHub Pages. Laporan soal dikirim ke layanan penyimpanan online yang terpisah agar tetap bisa diterima langsung dari halaman ini. Penyedia hosting dapat mencatat informasi koneksi untuk operasional dan keamanan layanannya.</p><p>Database laporan tidak menyimpan alamat IP mentah. Penanda satu arah digunakan untuk membatasi pengiriman berulang. Aplikasi tidak memasang pelacak analitik.</p></section>
       <section><h2>Mengganti atau menghapus progres</h2><p>Pilih Start again pada modul untuk mengganti latihan beserta hasil sebelumnya. Untuk menghapus progres yang tersimpan, gunakan pengaturan browser dan hapus data situs OCUS. Menghapus data browser tidak menghapus laporan yang sudah dikirim ke pengelola.</p></section>
     </> : <>
@@ -64,6 +69,7 @@ function InfoPage({ privacy = false }: { privacy?: boolean }) {
       <section><h2>Kerjakan dan simpan progres</h2><p>Pilih satu jawaban yang paling tepat. Gunakan Previous, Next, atau tombol Questions untuk berpindah soal. Flag for review dapat dipakai untuk menandai soal yang ingin Anda periksa kembali.</p><p>Progres tersimpan otomatis pada browser yang sama. Pilih Resume practice untuk melanjutkan. Jika memakai timer, waktu tetap berjalan saat tab ditutup; ketika batas waktu habis, jawaban terakhir otomatis dikumpulkan.</p></section>
       <section><h2>Lihat hasil dan pembahasan</h2><p>Anda boleh mengumpulkan latihan walaupun masih ada soal kosong. Nilai dihitung dari jumlah jawaban benar dibagi jumlah soal dalam sesi, lalu dikalikan 100%. Tidak ada pengurangan nilai untuk jawaban salah.</p><p>Setelah selesai, pilih Review answers untuk melihat jawaban Anda, jawaban yang dinilai benar, dan penjelasan singkat setiap soal. Start again akan mengganti sesi beserta hasil latihan sebelumnya.</p></section>
       <section><h2>Laporkan soal yang perlu diperiksa</h2><p>Gunakan Report an answer pada halaman persiapan atau pembahasan. Dari halaman persiapan, cari dan pilih soalnya terlebih dahulu; Anda tidak perlu mengerjakan ulang latihan untuk mengirim laporan.</p><p>Tuliskan bagian yang menurut Anda perlu diperiksa dan, bila sudah ada, usulkan jawabannya. Nama atau inisial bersifat opsional. Mengirim laporan tidak langsung mengubah kunci maupun nilai.</p></section>
+      <section><h2>Bantu meninjau soal yang belum masuk latihan</h2><p>Buka Question review untuk melihat soal yang masih ditahan atau pernah di-skip. Daftar GSM dan Pedo dipisahkan agar mudah ditelusuri. Anda bisa memilih jawaban yang tersedia atau menuliskan usulan sendiri, lalu menambahkan penjelasan bila ingin.</p><p>Usulan di halaman ini terlihat oleh semua pengunjung dan belum dianggap sebagai kunci latihan. Pengelola yang menetapkan jawabannya. Soal yang disetujui langsung tersedia untuk sesi latihan baru; sesi yang sedang berjalan tetap memakai versi soalnya sendiri.</p></section>
     </>}
   </main>
 }
@@ -127,7 +133,7 @@ function Preparation({ module, pkg, engine, reportEndpoint }: { module: Learning
 function NumberPanel({ session, pkg, review, onNavigate }: { session: Session; pkg: ExamPackage; review: boolean; onNavigate: (index: number) => void }) {
   const answered = Object.keys(session.answers).length
   return <div className="number-panel-content"><div className="panel-title"><h2>Questions</h2><span className="muted small">{session.order.length} questions</span></div><div className="number-grid">{session.order.map((id, index) => {
-    const question = pkg.questions.find((q) => q.id === id)!
+    const question = questionForSession(pkg, id)!
     const selected = session.answers[id]
     const flagged = session.flagged.includes(id)
     const status = review ? !selected ? 'Unanswered' : selected === question.correctOptionId ? 'Correct' : 'Incorrect' : selected ? 'Answered' : 'Unanswered'
@@ -147,7 +153,7 @@ function Exam({ module, pkg, engine, review = false, reportEndpoint }: { module:
   if (session.status === 'finished' && !review) return <Navigate to={`${base}/results`} replace/>
   if (session.status === 'active' && review) return <Navigate to={`${base}/exam`} replace/>
   if (session.status === 'active' && !engine.entered) return <Navigate to={base} replace/>
-  const question = pkg.questions.find((q) => q.id === session.order[index])!
+  const question = questionForSession(pkg, session.order[index])!
   const selected = session.answers[question.id]
   const flagged = session.flagged.includes(question.id)
   const answered = Object.keys(session.answers).length
@@ -212,7 +218,7 @@ function PackageRoute({ catalog, preview }: { catalog: Catalog; preview?: Previe
   if (!module || !pkg) return <NotFound message="This module is unavailable or has been updated. Return to Modules to choose a practice bank."/>
   return <PackageSession key={`${module.id}/${pkg.id}/${preview?.storageNamespace ?? ''}`} module={module} pkg={pkg} view={view} preview={preview}/>
 }
-export function App({ catalog, isDev = false, contentError = false, preview }: { catalog: Catalog; isDev?: boolean; contentError?: boolean; preview?: PreviewOptions }) {
+export function App({ catalog, isDev = false, contentError = false, preview, contentLoading = false, catalogNotice = '', onCatalogRefresh }: { catalog: Catalog; isDev?: boolean; contentError?: boolean; preview?: PreviewOptions; contentLoading?: boolean; catalogNotice?: string; onCatalogRefresh?: () => void }) {
   const Router = import.meta.env.MODE === 'pages' && !preview ? HashRouter : BrowserRouter
-  return <Router basename={preview?.basePath ?? (isDev ? '/dev' : undefined)}><Shell isDev={isDev} preview={preview}>{contentError ? <NotFound message="Practice data could not load. Please try again later."/> : <Routes><Route path="/" element={<Home catalog={catalog}/>}/><Route path="/guide" element={<InfoPage/>}/><Route path="/privacy" element={<InfoPage privacy/>}/><Route path="/admin/reports" element={<><PageTitle title="Question reports"/><ComplaintAdmin/></>}/><Route path="/panduan" element={<InfoPage/>}/><Route path="/privasi" element={<InfoPage privacy/>}/><Route path="/modul/:moduleId/paket/:packageId/:view?" element={<PackageRoute catalog={catalog} preview={preview}/>}/><Route path="/module/:moduleId/:view?" element={<PackageRoute catalog={catalog} preview={preview}/>}/><Route path="/pengelola/laporan" element={<><PageTitle title="Question reports"/><ComplaintAdmin/></>}/><Route path="*" element={<NotFound/>}/></Routes>}</Shell></Router>
+  return <Router basename={preview?.basePath ?? (isDev ? '/dev' : undefined)}><Shell isDev={isDev} preview={preview} onCatalogRefresh={onCatalogRefresh}>{catalogNotice && <p className="container catalog-notice" role="status">{catalogNotice}</p>}{contentLoading ? <main className="container home-main"><h1 id="content" tabIndex={-1}>Modules</h1><p className="muted">Loading question banks…</p></main> : contentError ? <NotFound message="Practice data could not load. Please try again later."/> : <Routes><Route path="/" element={<Home catalog={catalog}/>}/><Route path="/guide" element={<InfoPage/>}/><Route path="/privacy" element={<InfoPage privacy/>}/><Route path="/admin/reports" element={<><PageTitle title="Question reports"/><ComplaintAdmin/></>}/><Route path="/admin/review" element={<><PageTitle title="Question review"/><QuestionReviewAdmin isDev={isDev}/></>}/>{['/question-review', '/question-review/:moduleId', '/question-review/:moduleId/:questionId'].map(path => <Route key={path} path={path} element={<QuestionReview isDev={isDev}/>}/>)}<Route path="/panduan" element={<InfoPage/>}/><Route path="/privasi" element={<InfoPage privacy/>}/><Route path="/modul/:moduleId/paket/:packageId/:view?" element={<PackageRoute catalog={catalog} preview={preview}/>}/><Route path="/module/:moduleId/:view?" element={<PackageRoute catalog={catalog} preview={preview}/>}/><Route path="/pengelola/laporan" element={<><PageTitle title="Question reports"/><ComplaintAdmin/></>}/><Route path="*" element={<NotFound/>}/></Routes>}</Shell></Router>
 }

@@ -21,7 +21,9 @@ for (const envFile of ['.env.local', '.env.production.local']) try {
   if (token) secrets.add(token)
 } catch (error) { if (error.code !== 'ENOENT') throw error }
 const catalog = JSON.parse(await readFile('src/content/catalog.json', 'utf8'))
+const reviewCatalog = JSON.parse(await readFile('src/content/question-review.json', 'utf8'))
 const allowedAssets = new Set()
+for (const module of reviewCatalog.modules) for (const question of module.questions) for (const block of question.blocks) if (block.type === 'image') allowedAssets.add(path.normalize(`${directory}${block.src}`))
 for (const module of catalog.modules) for (const pkg of module.packages) for (const question of pkg.questions) {
   for (const block of [...question.blocks, ...question.explanation]) if (block.type === 'image') allowedAssets.add(path.normalize(`${directory}${block.src}`))
   for (const reference of question.references) if (reference.material?.href?.startsWith('/assets/content/')) allowedAssets.add(path.normalize(`${directory}${reference.material.href}`))
@@ -33,7 +35,7 @@ for (const file of files) {
   if (/\.(js|html|json)$/.test(file)) {
     const text = await readFile(file, 'utf8')
     if ([...secrets].some(secret => text.includes(secret))) throw Error(`Secret server ditemukan dalam build: ${file}`)
-    if (['fixture-nonmedis', 'uji-1-o1', 'Paket pengujian aplikasi', '/api/dev-preview/', 'draft-preview'].some((marker) => text.includes(marker))) throw Error(`Konten development/preview ditemukan dalam build: ${file}`)
+    if (['fixture-nonmedis', 'uji-1-o1', 'Paket pengujian aplikasi', '/api/dev-preview/', 'draft-preview', '/api/dev-review', '/api/dev-admin-review', '/api/dev-catalog', 'fixture-review-color', 'review-uji-lokal'].some((marker) => text.includes(marker))) throw Error(`Konten development/preview ditemukan dalam build: ${file}`)
   }
 }
 console.log(`Audit build: ${files.length} file; tidak ada fixture atau bahan sumber internal.`)

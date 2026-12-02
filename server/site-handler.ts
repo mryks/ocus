@@ -1,9 +1,46 @@
 import { handleComplaints, type ReportingEnv } from './complaints.ts'
 import type { Catalog } from '../src/domain/content.ts'
+import type { ReviewCatalog } from '../src/domain/question-review.ts'
+import { createRuntimeCatalogLoader } from './runtime-catalog.ts'
+import { handleQuestionReview, reviewMethod } from './question-review.ts'
 
 export type SiteAsset = { body: string; type: string; cache: string }
-export function createSiteWorker(catalog: Catalog, assets: Record<string, SiteAsset>, csp: string) {
-  const routes = new Set(['/', '/guide', '/privacy', '/admin/reports', '/panduan', '/privasi', '/pengelola/laporan'])
+export function createApiHandler(catalog: Catalog, reviewCatalog: ReviewCatalog = { schemaVersion: 1, modules: [] }) {
+  const load = createRuntimeCatalogLoader(catalog)
+  return async (request: Request, env: ReportingEnv, address = 'unknown') => {
+    const url = new URL(request.url)
+    const site = request.headers.get('Sec-Fetch-Site')
+    const origin = request.headers.get('Origin')
+    const explicitlyAllowed = !!origin && (origin === url.origin || origin === env.REPORTING_ALLOWED_ORIGIN)
+    let response: Response
+    if ((origin && !explicitlyAllowed) || (site && !['same-origin', 'none'].includes(site) && !explicitlyAllowed)) response = Response.json({ error: 'Request origin is not allowed.' }, { status: 403 })
+    else if (request.method === 'OPTIONS') {
+      const expected = reviewMethod(url.pathname) ?? (url.pathname === '/api/complaints' ? 'POST' : url.pathname === '/api/admin/complaints' ? 'GET' : null)
+      const method = request.headers.get('Access-Control-Request-Method')
+      const requestedHeaders = (request.headers.get('Access-Control-Request-Headers') ?? '').toLowerCase().split(',').map(h => h.trim()).filter(Boolean)
+      response = expected && explicitlyAllowed && method === expected && requestedHeaders.every(h => ['content-type', 'authorization'].includes(h))
+        ? new Response(null, { status: 204, headers: { 'Access-Control-Allow-Methods': expected, 'Access-Control-Allow-Headers': 'Content-Type, Authorization', 'Access-Control-Max-Age': '600' } })
+        : Response.json({ error: 'Preflight request is not allowed.' }, { status: 403 })
+    } else {
+      try {
+        response = reviewMethod(url.pathname) ? await handleQuestionReview(request, env, reviewCatalog, load, address)
+          : await handleComplaints(request, env, reviewCatalog.modules.length ? (await load(env.REPORTS_DB)).catalog : catalog, address)
+      } catch { response = Response.json({ error: 'This service is temporarily unavailable. Please try again.' }, { status: 503 }) }
+    }
+    if (explicitlyAllowed && origin) response.headers.set('Access-Control-Allow-Origin', origin)
+    response.headers.set('Cache-Control', 'no-store')
+    response.headers.set('X-Content-Type-Options', 'nosniff')
+    return response
+  }
+}
+
+export function createSiteWorker(catalog: Catalog, assets: Record<string, SiteAsset>, csp: string, reviewCatalog: ReviewCatalog = { schemaVersion: 1, modules: [] }) {
+  const handleApi = createApiHandler(catalog, reviewCatalog)
+  const routes = new Set(['/', '/guide', '/privacy', '/admin/reports', '/admin/review', '/question-review', '/panduan', '/privasi', '/pengelola/laporan'])
+  for (const module of reviewCatalog.modules) {
+    routes.add(`/question-review/${module.id}`)
+    for (const question of module.questions) routes.add(`/question-review/${module.id}/${question.id}`)
+  }
   for (const module of catalog.modules) for (const pkg of module.packages) {
     const base = `/modul/${module.id}/paket/${pkg.id}`
     for (const suffix of ['', '/ujian', '/hasil', '/pembahasan']) routes.add(base + suffix)
@@ -19,20 +56,7 @@ export function createSiteWorker(catalog: Catalog, assets: Record<string, SiteAs
     const url = new URL(request.url)
     let response: Response
     if (url.pathname.startsWith('/api/')) {
-      const site = request.headers.get('Sec-Fetch-Site')
-      const origin = request.headers.get('Origin')
-      const explicitlyAllowed = !!origin && (origin === url.origin || origin === env.REPORTING_ALLOWED_ORIGIN)
-      if ((origin && !explicitlyAllowed) || (site && !['same-origin', 'none'].includes(site) && !explicitlyAllowed)) response = Response.json({ error: 'Request origin is not allowed.' }, { status: 403 })
-      else if (request.method === 'OPTIONS') {
-        const expected = url.pathname === '/api/complaints' ? 'POST' : url.pathname === '/api/admin/complaints' ? 'GET' : null
-        const method = request.headers.get('Access-Control-Request-Method')
-        const requestedHeaders = (request.headers.get('Access-Control-Request-Headers') ?? '').toLowerCase().split(',').map(h => h.trim()).filter(Boolean)
-        response = expected && explicitlyAllowed && method === expected && requestedHeaders.every(h => ['content-type', 'authorization'].includes(h))
-          ? new Response(null, { status: 204, headers: { 'Access-Control-Allow-Methods': expected, 'Access-Control-Allow-Headers': 'Content-Type, Authorization', 'Access-Control-Max-Age': '600' } })
-          : Response.json({ error: 'Preflight request is not allowed.' }, { status: 403 })
-      } else response = await handleComplaints(request, env, catalog, request.headers.get('CF-Connecting-IP') ?? 'unknown')
-      if (explicitlyAllowed && origin) response.headers.set('Access-Control-Allow-Origin', origin)
-      response.headers.set('Cache-Control', 'no-store')
+      response = await handleApi(request, env, request.headers.get('CF-Connecting-IP') ?? 'unknown')
     } else if (!['GET', 'HEAD'].includes(request.method)) response = new Response(null, { status: 405, headers: { Allow: 'GET, HEAD', 'Cache-Control': 'no-store' } })
     else {
       const asset = assets[url.pathname]

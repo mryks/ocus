@@ -1,5 +1,5 @@
 import { z } from 'zod'
-import { idSchema, type ExamPackage } from './content'
+import { idSchema, questionsAtVersion, questionForSession, type ExamPackage } from './content'
 
 export const settingsSchema = z.strictObject({ timed: z.boolean(), minutes: z.number().int().min(1).max(1440), shuffleQuestions: z.boolean(), shuffleOptions: z.boolean(), questionCount: z.number().int().positive().optional() })
 export type Settings = z.infer<typeof settingsSchema>
@@ -36,14 +36,16 @@ export function createSession(moduleId: string, pkg: ExamPackage, settingsInput:
 }
 const sameSet = (a: string[], b: string[]) => a.length === b.length && new Set(a).size === a.length && a.every((id) => b.includes(id))
 export function compatible(session: Session, moduleId: string, pkg: ExamPackage): boolean {
-  const ids = pkg.questions.map((q) => q.id)
+  const questions = questionsAtVersion(pkg, session.contentVersion)
+  if (!questions) return false
+  const ids = questions.map((q) => q.id)
   const selected = session.order
   const count = session.settings.questionCount ?? ids.length
-  return session.moduleId === moduleId && session.packageId === pkg.id && session.contentVersion === pkg.contentVersion
+  return session.moduleId === moduleId && session.packageId === pkg.id
     && count > 0 && count <= ids.length && selected.length === count && new Set(selected).size === count && selected.every(id => ids.includes(id))
     && session.current < count && sameSet(Object.keys(session.optionOrder), selected)
-    && selected.every(id => sameSet(session.optionOrder[id] ?? [], pkg.questions.find(q => q.id === id)!.options.map(o => o.id)))
-    && Object.entries(session.answers).every(([id, option]) => selected.includes(id) && pkg.questions.some((q) => q.id === id && q.options.some((o) => o.id === option)))
+    && selected.every(id => sameSet(session.optionOrder[id] ?? [], questions.find(q => q.id === id)!.options.map(o => o.id)))
+    && Object.entries(session.answers).every(([id, option]) => selected.includes(id) && questions.some((q) => q.id === id && q.options.some((o) => o.id === option)))
     && new Set(session.flagged).size === session.flagged.length && session.flagged.every((id) => selected.includes(id))
     && (session.settings.timed ? session.deadline === session.startedAt + session.settings.minutes * 60000 : session.deadline === null)
     && (session.status === 'active' ? session.finishedAt === null && session.finishReason === null : session.finishedAt !== null && session.finishedAt >= session.startedAt && session.finishReason !== null)
@@ -55,7 +57,7 @@ export function transition(session: Session, pkg: ExamPackage, action: Action, n
   if (action.type === 'tick') return session
   const next = { ...session, revision: session.revision + 1 }
   if (action.type === 'navigate') return { ...next, current: Math.max(0, Math.min(session.order.length - 1, action.index)) }
-  const question = session.order.includes(action.questionId) ? pkg.questions.find((q) => q.id === action.questionId) : undefined
+  const question = session.order.includes(action.questionId) ? questionForSession(pkg, action.questionId) : undefined
   if (!question) return session
   if (action.type === 'flag') return { ...next, flagged: session.flagged.includes(question.id) ? session.flagged.filter((id) => id !== question.id) : [...session.flagged, question.id] }
   if (action.optionId !== null && !question.options.some((o) => o.id === action.optionId)) return session
@@ -67,7 +69,7 @@ export function transition(session: Session, pkg: ExamPackage, action: Action, n
 export function score(session: Session, pkg: ExamPackage) {
   let correct = 0; let incorrect = 0; let unanswered = 0
   for (const id of session.order) {
-    const q = pkg.questions.find(q => q.id === id)
+    const q = questionForSession(pkg, id)
     if (!q) throw Error('Session contains an unavailable question.')
     if (!session.answers[q.id]) unanswered++
     else if (session.answers[q.id] === q.correctOptionId) correct++

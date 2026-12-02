@@ -18,12 +18,13 @@
     "content:extract": "node --experimental-strip-types scripts/content.ts extract",
     "content:validate": "node --experimental-strip-types scripts/content.ts validate",
     "content:check": "node --experimental-strip-types scripts/content.ts check",
+    "content:check-review": "node --experimental-strip-types scripts/check-question-review.ts",
     "content:integrate": "node --experimental-strip-types scripts/content.ts integrate",
     "content:merge": "node --experimental-strip-types scripts/merge-sources.ts",
     "content:prepare-review": "node --experimental-strip-types scripts/prepare-review.ts",
     "build:hosting": "npm run build",
-    "build:client": "npm run content:check && tsc -b && vite build && node scripts/audit-build.mjs",
-    "build:pages": "npm run content:check && tsc -b && vite build --mode pages --base /ocus/ --outDir dist-pages && node scripts/build-pages.mjs && node scripts/audit-build.mjs dist-pages"
+    "build:client": "npm run content:check && npm run content:check-review && tsc -b && vite build && node scripts/audit-build.mjs",
+    "build:pages": "npm run content:check && npm run content:check-review && tsc -b && vite build --mode pages --base /ocus/ --outDir dist-pages && node scripts/build-pages.mjs && node scripts/audit-build.mjs dist-pages"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.0",

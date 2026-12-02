@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './styles.css'
-import { App } from './App'
+import { RuntimeApp } from './components/RuntimeApp'
 import { catalogSchema, type Catalog } from './domain/content'
 import publicCatalog from './content/catalog.json'
 
@@ -16,6 +16,6 @@ async function main() {
   try {
     catalog = catalogSchema.parse(isDev ? (await import('./dev/fixture')).fixtureCatalog : publicCatalog)
   } catch { contentError = true }
-  createRoot(document.getElementById('root')!).render(<StrictMode><App catalog={catalog} isDev={isDev} contentError={contentError}/></StrictMode>)
+  createRoot(document.getElementById('root')!).render(<StrictMode><RuntimeApp initialCatalog={catalog} isDev={isDev} contentError={contentError}/></StrictMode>)
 }
 void main()

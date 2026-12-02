@@ -1,5 +1,16 @@
 # OCUS.
 
+## Peninjauan publik dan aktivasi langsung — 2 Desember 2026
+
+- Instruksi terbaru: modul yang baru ditambahkan tampil pertama di kiri atas. Katalog mempertahankan urutan penambahan (modul baru di-append); UI menampilkan urutan terbalik melalui data/DOM, bukan CSS order. Pembaruan kunci modul lama tidak mengubah urutan modul.
+- Pengguna meminta soal skip/ditahan dari GSM dan Pedo pada halaman terpisah per modul, dengan usulan jawaban terlihat publik. Ini izin menampilkan pertanyaan untuk diskusi, bukan menetapkan kunci. `src/content/question-review.json` menjadi pengecualian baru data publik yang diizinkan, terpisah dari katalog latihan. Jangan menyalin ledger/audit/kunci sumber/PDF ke berkas ini. Gambar Pedo yang diperlukan telah diizinkan; aset hasil crop asli berada di `public/assets/content/pedo-utm-d8611fe08e07/review-*.png`.
+- Daftar awal: GSM58 dan Pedo52;13soal bergambar memakai12aset. Fragmen tak bermakna, gambar wajib hilang, duplikat internal dan padanan bank aktif tetap di ledger privat `content/private/question-review/`. Nomor G/R/P tidak diubah. Soal-skip boleh dibahas di halaman ini; tidak otomatis kembali ke latihan.
+- Pengguna memilih keputusan pengelola langsung aktif tanpa deployment ulang. Admin memakai secret lama, melengkapi pertanyaan/opsi/pembahasan, memilih kunci, lalu menerbitkan. Keputusan tersimpan append-only pada D1 `question_activations` dengan snapshot, versi pertanyaan, ID pengiriman, dan waktu. Setiap keputusan merupakan persetujuan eksplisit per-ID; status ilmiah tetap ambiguous, bukan verified. Agen tidak boleh memilih kunci medis atau mengaktifkan soal nyata sebagai percobaan.
+- `GET /api/catalog` menggabungkan rilis263soal dengan keputusan admin. Setiap koreksi mendapat ID varian baru; versi lama dan soalnya diarsipkan dalam runtimeHistory agar resume, skor dan laporan lama tetap benar. Versi runtime memakai hash chain dari versi rilis dan isi varian; ini berbeda dari hash canonical integrasi file statis. Jangan menyalin snapshot runtime ke katalog statis tanpa validasi dan receipt migrasi yang sesuai.
+- Usulan publik tersimpan di `question_suggestions`, tidak memuat IP mentah; nama/inisial opsional. Admin dapat menyembunyikan/menampilkan usulan. Protes biasa `/api/complaints` tetap privat dan kompatibel dengan data lama. Jangan reset D1 atau menghapus keputusan/arsip/aset yang masih dipakai sesi lama.
+- Jalur sumber review: `scripts/prepare-question-review.py` (proyeksi allowlist dari ledger privat), `npm run content:check-review`, kemudian checks/build. Build menolak versi review tidak cocok, aset yatim, fixture, secret, bahan privat dan `.wrangler`.
+- Fixture alur admin hanya development/nonmedis pada `/dev`, memakai database in-memory tersendiri. Endpoint `/api/dev-review/reset` hanya lokal, berautentikasi, dan mengosongkan fixture memory; tidak menyentuh database pengguna. Fixture/endpoint tersebut tidak boleh masuk bundle produksi. Uji produksi tidak boleh memublikasikan jawaban medis atau usulan publik palsu; gunakan uji baca/auth/validasi dan lakukan mutasi alur lengkap pada fixture lokal.
+
 ## Pedo utm — batch awal Desember 2026
 
 - Pengguna meminta modul berikutnya `Pedo utm` diproses dengan workflow GSM; sumber saat ini belum final dan dapat ditambah kemudian. Gunakan judul folder persis, satu bank gabungan, tanpa mengubah bank GSM.

@@ -1,5 +1,5 @@
 import { complaintInputSchema, storedComplaintSchema, type StoredComplaint } from '../src/domain/complaints.ts'
-import type { Catalog } from '../src/domain/content'
+import { questionsAtVersion, type Catalog } from '../src/domain/content.ts'
 
 type Value = string | number | null
 export interface SqlDatabase {
@@ -12,9 +12,9 @@ export interface SqlDatabase {
   }
 }
 export interface ReportingEnv { REPORTS_DB?: SqlDatabase; ADMIN_REPORT_TOKEN?: string; REPORTING_ALLOWED_ORIGIN?: string }
-const json = (body: unknown, status = 200, extra: Record<string, string> = {}) => Response.json(body, { status, headers: { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', ...extra } })
-const digest = async (text: string) => new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)))
-async function authorized(request: Request, secret: string) {
+export const json = (body: unknown, status = 200, extra: Record<string, string> = {}) => Response.json(body, { status, headers: { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', ...extra } })
+export const digest = async (text: string) => new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)))
+export async function authorized(request: Request, secret: string) {
   const token = request.headers.get('Authorization')?.replace(/^Bearer /, '') ?? ''
   if (!token || token.length > 256) return false
   const [a, b] = await Promise.all([digest(token), digest(secret)])
@@ -22,7 +22,7 @@ async function authorized(request: Request, secret: string) {
   for (let i = 0; i < a.length; i++) difference |= a[i] ^ b[i]
   return difference === 0
 }
-async function readBody(request: Request) {
+export async function readBody(request: Request, maximumBytes = 32768) {
   const reader = request.body?.getReader()
   if (!reader) throw Error('body')
   const chunks: Uint8Array[] = []; let length = 0
@@ -30,7 +30,7 @@ async function readBody(request: Request) {
     const { done, value } = await reader.read()
     if (done) break
     length += value.length
-    if (length > 32768) { await reader.cancel(); throw Error('size') }
+    if (length > maximumBytes) { await reader.cancel(); throw Error('size') }
     chunks.push(value)
   }
   const bytes = new Uint8Array(length); let offset = 0
@@ -68,11 +68,12 @@ export async function handleComplaints(request: Request, env: ReportingEnv, cata
     const input = parsed.data
     const module = catalog.modules.find(m => m.id === input.moduleId)
     const pkg = module?.packages.find(p => p.id === input.packageId && (p.approval.status === 'approved' || localDraftPreview && p.approval.status === 'pending'))
-    const question = pkg?.questions.find(q => q.id === input.questionId)
-    if (!module || !pkg || !question || pkg.contentVersion !== input.contentVersion) return json({ error: 'This question version is unavailable. Reload the bank before reporting.' }, 409)
+    const availableQuestions = pkg ? questionsAtVersion(pkg, input.contentVersion) : null
+    const question = availableQuestions?.find(q => q.id === input.questionId)
+    if (!module || !pkg || !question || !availableQuestions) return json({ error: 'This question version is unavailable. Reload the bank before reporting.' }, 409)
     const ids = question.options.map(o => o.id)
-    if (input.questionNumber > pkg.questions.length || input.optionOrder.length !== ids.length || new Set(input.optionOrder).size !== ids.length || input.optionOrder.some(id => !ids.includes(id)) || [input.chosenOptionId, input.proposedOptionId].some(id => id !== null && !ids.includes(id))) return json({ error: 'Invalid question or answer identity.' }, 400)
-    if (input.context === 'bank' && (input.questionNumber !== pkg.questions.indexOf(question) + 1 || input.chosenOptionId !== null)) return json({ error: 'Question identity is invalid.' }, 400)
+    if (input.questionNumber > availableQuestions.length || input.optionOrder.length !== ids.length || new Set(input.optionOrder).size !== ids.length || input.optionOrder.some(id => !ids.includes(id)) || [input.chosenOptionId, input.proposedOptionId].some(id => id !== null && !ids.includes(id))) return json({ error: 'Invalid question or answer identity.' }, 400)
+    if (input.context === 'bank' && (input.questionNumber !== availableQuestions.indexOf(question) + 1 || input.chosenOptionId !== null)) return json({ error: 'Question identity is invalid.' }, 400)
     // Preserve idempotent retries from the previous client contract across this release.
     const legacy = typeof raw === 'object' && raw !== null && !('senderName' in raw) && !('context' in raw)
     const oldInput = Object.fromEntries(Object.entries(input).filter(([key]) => !['senderName', 'context'].includes(key)))
@@ -82,7 +83,7 @@ export async function handleComplaints(request: Request, env: ReportingEnv, cata
     const id = crypto.randomUUID(); const now = Date.now()
     const report: StoredComplaint = {
       id, createdAt: new Date(now).toISOString(), moduleId: module.id, moduleTitle: module.title,
-      packageId: pkg.id, packageTitle: pkg.title, contentVersion: pkg.contentVersion,
+      packageId: pkg.id, packageTitle: pkg.title, contentVersion: input.contentVersion,
       questionId: question.id, questionNumber: input.questionNumber, blocks: question.blocks,
       options: input.optionOrder.map((id, index) => ({ ...question.options.find(o => o.id === id)!, label: String.fromCharCode(65 + index) })),
       correctOptionId: question.correctOptionId, chosenOptionId: input.chosenOptionId, proposedOptionId: input.proposedOptionId,

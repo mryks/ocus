@@ -516,6 +516,11 @@ html { scrollbar-gutter: stable; }
   @keyframes appear { from { transform: translateY(4px); } to { transform: translateY(0); } }
 }
 @media (max-width: 560px) { .site-header nav a { min-inline-size: 70px; padding-inline: 12px; } }
+@media (max-width: 600px) {
+  .header-inner { flex-wrap: wrap; padding-block: 8px; gap: 4px; }
+  .site-header .header-inner nav { inline-size: 100%; gap: 4px; }
+  .site-header .header-inner nav a { inline-size: auto; min-inline-size: 0; min-height: 48px; flex: 1; padding-inline: 8px; text-align: center; }
+}
 
 .question-picker-list { display: grid; gap: 8px; }
 .question-picker-item { text-align: start; min-block-size: 48px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: white; display: grid; gap: 6px; line-height: 1.55; }

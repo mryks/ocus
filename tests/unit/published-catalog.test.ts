@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { fixtureCatalog } from '../../src/dev/fixture'
 import type { Catalog } from '../../src/domain/content'
-import { mergePublishedCatalog, supportsAnswerReports } from '../../src/domain/published-catalog'
+import { mergePublishedCatalog, mergeServiceCatalogs, supportsAnswerReports } from '../../src/domain/published-catalog'
 import { compatible, createSession } from '../../src/domain/session'
 
 function releases() {
@@ -10,6 +10,18 @@ function releases() {
   return { old, added, released: { schemaVersion: 1, modules: [old, added] } as Catalog }
 }
 describe('Independent frontend releases retain online owner decisions', () => {
+  it('keeps decisions from the other storage service in an offline cache during partial outages', () => {
+    const { old, added } = releases()
+    const previous: Catalog = { schemaVersion: 1, modules: [old, added] }
+    const corrected = structuredClone(added)
+    corrected.packages[0].contentVersion = 'd'.repeat(64)
+    const partial: Catalog = { schemaVersion: 1, modules: [corrected] }
+    const next = mergeServiceCatalogs(previous, partial)
+    expect(next.modules).toEqual([old, corrected])
+    expect(JSON.parse(JSON.stringify(next)).modules[0].packages[0]).toEqual(old.packages[0])
+    expect(previous.modules[1]).toBe(added)
+    expect(mergeServiceCatalogs(null, partial)).toEqual(partial)
+  })
   it('keeps the newly released module visible with an older two-system deployment or cache', () => {
     const { old, added, released } = releases()
     const remote: Catalog = { schemaVersion: 1, modules: [structuredClone(old)] }

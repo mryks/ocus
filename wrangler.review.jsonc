@@ -1,0 +1,16 @@
+{
+  "name": "ocus-review-uam",
+  "main": "server/supplemental-worker.ts",
+  "account_id": "1da213cb800df8ab74afd209edd42893",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": { "REPORTING_ALLOWED_ORIGIN": "https://mryks.github.io" },
+  "d1_databases": [{
+    "binding": "REPORTS_DB",
+    "database_name": "ocus-review-uam",
+    "database_id": "ffc01397-63f2-403f-b963-7906dfaecb53",
+    "migrations_dir": "drizzle"
+  }],
+  "observability": { "enabled": false }
+}

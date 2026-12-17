@@ -2,6 +2,7 @@ import { useImperativeHandle, useRef, useState, type FormEvent, type RefObject }
 import { Link } from 'react-router-dom'
 import { reviewDetailSchema, reviewIndexSchema, type ActivationInput, type ReviewDetail, type ReviewIndex, type Suggestion } from '../domain/question-review'
 import { reviewEndpoint, reviewRequest } from './QuestionReview'
+import { loadReviewIndex } from '../services/review-api'
 import { Blocks } from './Blocks'
 
 export function QuestionReviewAdmin({ isDev = false }: { isDev?: boolean }) {
@@ -23,7 +24,7 @@ export function QuestionReviewAdmin({ isDev = false }: { isDev?: boolean }) {
     const current = ++requestId.current
     setPending(true); setError('')
     try {
-      const data = reviewIndexSchema.parse(await reviewRequest(reviewEndpoint('', true, isDev), { headers: headers() }))
+      const data = reviewIndexSchema.parse(await loadReviewIndex(true, isDev, { headers: headers() }))
       if (current !== requestId.current) return
       setIndex(data); setModuleId(previous => previous || data.modules[data.modules.length - 1]?.id || '')
       heading.current?.focus()
@@ -51,7 +52,7 @@ export function QuestionReviewAdmin({ isDev = false }: { isDev?: boolean }) {
   const moderate = async (suggestion: Suggestion) => {
     const current = requestId.current
     try {
-      await reviewRequest(reviewEndpoint(`/suggestions/${suggestion.id}/moderate`, true, isDev), { method: 'POST', headers: { ...headers(), 'Content-Type': 'application/json' }, body: JSON.stringify({ hidden: !suggestion.hidden }) })
+      await reviewRequest(reviewEndpoint(`/suggestions/${suggestion.id}/moderate`, true, isDev, detail?.question.id), { method: 'POST', headers: { ...headers(), 'Content-Type': 'application/json' }, body: JSON.stringify({ hidden: !suggestion.hidden }) })
       if (current === requestId.current && detail) await loadDetail(detail.question.id)
     } catch (e) { setError(e instanceof Error && !(e instanceof TypeError) ? e.message : 'The suggestion could not be moderated.') }
   }

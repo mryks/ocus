@@ -15596,7 +15596,7 @@
         {
           "id": "pedo-uam-bank",
           "title": "Pedo UAM",
-          "contentVersion": "2864f507da5700836fc1b38961ab1e380c97d4aee593f862375786b1e3622822",
+          "contentVersion": "77aa85082b73540c9ec692156fb827be51ce2637ca8d1ba31d3314a8381c9cc4",
           "questions": [
             {
               "id": "pedo-uam-q0001",
@@ -24896,13 +24896,169 @@
                 "originalNumber": "unnumbered-etch",
                 "originalKey": "A"
               }
+            },
+            {
+              "id": "pedo-uam-q0377",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Dalam klasifikasi Ellis dan Davey, apakah yang dimaksud dengan kelas IX?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-uam-q0377-a",
+                  "text": "Fraktur mahkota yang hanya melibatkan email"
+                },
+                {
+                  "id": "pedo-uam-q0377-b",
+                  "text": "Fraktur mahkota yang melibatkan email dan dentin tanpa pulpa terbuka"
+                },
+                {
+                  "id": "pedo-uam-q0377-c",
+                  "text": "Fraktur akar gigi permanen"
+                },
+                {
+                  "id": "pedo-uam-q0377-d",
+                  "text": "Cedera traumatik pada gigi sulung"
+                },
+                {
+                  "id": "pedo-uam-q0377-e",
+                  "text": "Perpindahan gigi permanen tanpa fraktur mahkota atau akar"
+                }
+              ],
+              "correctOptionId": "pedo-uam-q0377-d",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Kelas IX mencakup cedera traumatik pada gigi sulung. Kelompok ini ditentukan oleh jenis giginya, sehingga tidak terbatas pada satu bentuk fraktur."
+                }
+              ],
+              "references": [
+                {
+                  "id": "uam-jopin-377",
+                  "citation": "Baghdad College of Dentistry, Aseel Haidar. Pedodontics fifth stage, lecture11, 2020, PDF halaman6: Ellis and Davey classification.",
+                  "url": "https://codental.uobaghdad.edu.iq/wp-content/uploads/sites/14/2020/03/5th-lec-11.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "pedo par 1 2024 jopin.pdf",
+                "location": "Halaman PDF 1",
+                "originalNumber": "A1",
+                "originalKey": "Catatan jawaban eksplisit; opsi pengecoh dibuat saat konversi hafalan"
+              }
+            },
+            {
+              "id": "pedo-uam-q0380",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Informasi radiografis manakah yang perlu dinilai saat merencanakan pembuatan alat penahan ruang?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-uam-q0380-a",
+                  "text": "Ada tidaknya benih gigi pengganti, perkembangan akarnya, tulang yang menutupi mahkotanya, serta posisi dan perkiraan erupsinya"
+                },
+                {
+                  "id": "pedo-uam-q0380-b",
+                  "text": "Warna gingiva, kedalaman sulkus, dan respons gigi terhadap tes dingin"
+                },
+                {
+                  "id": "pedo-uam-q0380-c",
+                  "text": "Warna mahkota dan tingkat kecemasan pasien saja"
+                },
+                {
+                  "id": "pedo-uam-q0380-d",
+                  "text": "Bentuk frenulum dan kemampuan pasien memasang alat saja"
+                },
+                {
+                  "id": "pedo-uam-q0380-e",
+                  "text": "Kebutuhan ruang tanpa memperhatikan keberadaan atau perkembangan gigi pengganti"
+                }
+              ],
+              "correctOptionId": "pedo-uam-q0380-a",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Keberadaan dan tahap perkembangan gigi pengganti membantu memperkirakan erupsi serta kebutuhan mempertahankan ruang. Posisi gigi dan tulang yang masih menutupi mahkotanya ikut dinilai bersama pemeriksaan klinis."
+                }
+              ],
+              "references": [
+                {
+                  "id": "uam-jopin-380",
+                  "citation": "AAPD. Management of the developing dentition and occlusion in pediatric dentistry. Reference Manual2025, PDF halaman9: space maintenance treatment considerations. Materi lokal SPACE MAINTAINER halaman14.",
+                  "url": "https://www.aapd.org/globalassets/media/policies_guidelines/bp_developdentition25.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "pedo par 1 2024 jopin.pdf",
+                "location": "Halaman PDF 1",
+                "originalNumber": "A4",
+                "originalKey": "Catatan jawaban eksplisit; opsi pengecoh dibuat saat konversi hafalan"
+              }
+            },
+            {
+              "id": "pedo-uam-q0382",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Dalam klasifikasi Ellis dan Davey, cedera apakah yang termasuk kelas V?"
+                }
+              ],
+              "options": [
+                {
+                  "id": "pedo-uam-q0382-a",
+                  "text": "Fraktur email saja"
+                },
+                {
+                  "id": "pedo-uam-q0382-b",
+                  "text": "Avulsi, yaitu gigi terlepas seluruhnya dari soket akibat trauma"
+                },
+                {
+                  "id": "pedo-uam-q0382-c",
+                  "text": "Fraktur email dan dentin dengan pulpa terbuka"
+                },
+                {
+                  "id": "pedo-uam-q0382-d",
+                  "text": "Fraktur akar"
+                },
+                {
+                  "id": "pedo-uam-q0382-e",
+                  "text": "Perpindahan gigi yang masih berada di dalam soket"
+                }
+              ],
+              "correctOptionId": "pedo-uam-q0382-b",
+              "explanation": [
+                {
+                  "type": "paragraph",
+                  "text": "Kelas V menggambarkan hilangnya gigi akibat trauma atau avulsi. Pada avulsi, gigi keluar seluruhnya dari soket; keadaan ini berbeda dari luksasi yang masih menyisakan gigi di dalam soket."
+                }
+              ],
+              "references": [
+                {
+                  "id": "uam-jopin-382",
+                  "citation": "Baghdad College of Dentistry, Aseel Haidar. Pedodontics fifth stage, lecture11, 2020, PDF halaman6: Ellis and Davey classification. Materi lokal Trauma halaman21.",
+                  "url": "https://codental.uobaghdad.edu.iq/wp-content/uploads/sites/14/2020/03/5th-lec-11.pdf"
+                }
+              ],
+              "verification": "verified",
+              "source": {
+                "file": "pedo par 1 2024 jopin.pdf",
+                "location": "Halaman PDF 1",
+                "originalNumber": "C5",
+                "originalKey": "Catatan jawaban eksplisit; opsi pengecoh dibuat saat konversi hafalan"
+              }
             }
           ],
           "approval": {
             "status": "approved",
             "approvedBy": "Pemilik proyek melalui percakapan",
-            "approvedAt": "2026-12-17T13:07:18.785223Z",
-            "decisionReference": "Persetujuan langsung pengguna setelah laporan/preview165 soal dengan4 gambar, versi2864f507da5700836fc1b38961ab1e380c97d4aee593f862375786b1e3622822. Kutipan: Ya, silakan publikasikan dan push online ya. Tidak mencakup54skip/146penahanan, penggantian kunci, atau PDF mentah."
+            "approvedAt": "2026-12-17T17:14:36.729Z",
+            "decisionReference": "Instruksi pengguna pada batch sumber baru pedo par 1 2024 jopin.pdf: Silakan diproses dan update push onlinenya ya. Konversi hafalan hanya bila dapat diverifikasi sudah diizinkan. Tiga tambahan terverifikasi;165soal lama identik; tidak mengaktifkan soal skip/ambigu, tidak mengekspor PDF atau gambar baru."
           }
         }
       ]

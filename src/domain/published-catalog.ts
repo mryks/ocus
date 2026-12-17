@@ -4,6 +4,13 @@ export function recognizesVersion(pkg: ExamPackage, version: string) {
   return pkg.contentVersion === version || !!pkg.runtimeHistory?.versions.some(v => v.contentVersion === version)
 }
 
+/** Cache only actual service responses; retain other owners during a partial outage. */
+export function mergeServiceCatalogs(previous: Catalog | null, next: Catalog): Catalog {
+  const modules = previous?.modules.map(module => next.modules.find(m => m.id === module.id) ?? module) ?? []
+  for (const module of next.modules) if (!modules.some(m => m.id === module.id)) modules.push(module)
+  return { schemaVersion: 1, modules }
+}
+
 /** Keep newly released modules while accepting owner decisions based on this release. */
 export function mergePublishedCatalog(released: Catalog, runtime: Catalog): Catalog {
   const modules = released.modules.map(module => {

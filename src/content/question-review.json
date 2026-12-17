@@ -4325,6 +4325,4752 @@
           "version": "27f12db665b478285c6067c89d6363cb2746b68e8f016923ccad70c5696c0ed1"
         }
       ]
+    },
+    {
+      "id": "pedo-uam-c5afc7e6c2a4",
+      "title": "Pedo UAM",
+      "questions": [
+        {
+          "id": "pedo-uam-q0003",
+          "code": "U003",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki usia 11 tahun datang ke RSGM dengan keluhan gigi depan atas patah akibat jatuh membentur tangga kurang lebih 1 minggu yang lalu. Orang tua membawa patahan gigi. Pada pemeriksaan intraoral gigi 11 fraktur pada sudut mesial melibatkan email dan dentin fraktur mencapai ⅓ tengah mahkota, test vitalitas (+). Pada pemeriksaan radiologis terlihat selapis tipis dentin, tidak terdapat fraktur akar dan akar sudah terbentuk sempurna. Apakah perawatan yang tepat pada kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0003-a",
+              "text": "Pulpotomi diikuti dengan reattachment fragmen fraktur"
+            },
+            {
+              "id": "pedo-uam-q0003-b",
+              "text": "Apeksifikasi diikuti dengan reattachment fragmen fraktur"
+            },
+            {
+              "id": "pedo-uam-q0003-c",
+              "text": "Pulp capping diikuti dengan reattachment fragmen fraktur"
+            },
+            {
+              "id": "pedo-uam-q0003-d",
+              "text": "Apeksogenesis diikuti dengan reattachment fragmen fraktur"
+            },
+            {
+              "id": "pedo-uam-q0003-e",
+              "text": "Partial pulpotomi diikuti dengan reattachment fragmen fraktur"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 1",
+            "originalNumber": "3"
+          },
+          "version": "7f6b2167c985e6985dcf13143626946740a3f887b6d364c94cdedb17f6ec5de9"
+        },
+        {
+          "id": "pedo-uam-q0004",
+          "code": "U004",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun diantar ibunya ke RSGM dengan keluhan gigi belakang bawah kiri sakit yang berlubang. Pemeriksaan intra oral tampak gigi 55 karies mengenai pulpa, terdapat fistula pada gingiva regio gigi 55. Dan pada pemeriksaan radiografis tampak radiolusen yang luas dari periapikal sampai ke daerah furkasi. Berdasarkan hasil pemeriksaan klinis dan radiografis, gigi 55 harus dicabut. Gigi 16 belum erupsi tetapi sudah tidak tertutup oleh tulang alveolar. Apakah tujuan pembuatan radiograf pada kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0004-a",
+              "text": "Melihat ada tidaknya maloklusi pada pasien"
+            },
+            {
+              "id": "pedo-uam-q0004-b",
+              "text": "Melihat ada tidaknya kelainan ortodonti pada pasien ini"
+            },
+            {
+              "id": "pedo-uam-q0004-c",
+              "text": "Melihat besarnya ruang yang terjadi akibat pencabutan dini gigi 75"
+            },
+            {
+              "id": "pedo-uam-q0004-d",
+              "text": "Untuk melihat ada tidaknya kelainan jaringan lunak pada rahang bawah"
+            },
+            {
+              "id": "pedo-uam-q0004-e",
+              "text": "Melihat ada tidaknya selapis tulang di atas gigi 35 dan perkembangan gigi 36"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 1, 2",
+            "originalNumber": "4"
+          },
+          "version": "764bbfbb0a8e99d123517b2e6fe56b29fcd89905e4032aa9919684018df2c882"
+        },
+        {
+          "id": "pedo-uam-q0005",
+          "code": "U005",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bahan obat yang digunakan saat perawatan pulp capping indirek gigi permanen muda adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0005-a",
+              "text": "Aquades"
+            },
+            {
+              "id": "pedo-uam-q0005-b",
+              "text": "Sodium hipoklorit"
+            },
+            {
+              "id": "pedo-uam-q0005-c",
+              "text": "NaOcl"
+            },
+            {
+              "id": "pedo-uam-q0005-d",
+              "text": "MTA"
+            },
+            {
+              "id": "pedo-uam-q0005-e",
+              "text": "Ca(OH)2"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 2",
+            "originalNumber": "5"
+          },
+          "version": "23a23f6d534fdf247b63b3e1cdc1ee132457ce24bff0aeb35ce7ace5640b578d"
+        },
+        {
+          "id": "pedo-uam-q0007",
+          "code": "U007",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki usia 7 tahun datang ke RSGM bersama ibunya dengan keluhan gigi belakang bawah kiri berlubang. Pasien mengeluh gigi sakit sehabis makan. Pemeriksaan klinis menunjukkan gigi 75 karies mengenai pulpa pada permukaan proksimal. Tes S(-), Chlor ethyl (-), perkusi, palpasi (-). Gingiva di sekitar gigi tidak ada kelainan pemeriksaan radiologis menunjukan resorpsi akar mencapai ⅓ apikal. Teknik perawatan pada kasus di atas adalah :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0007-a",
+              "text": "Pembersihan karies, pembuatan outline form, pembukaan atap pulpa, pengambilan jaringan pulpa di kamar pulpa, aplikasi formokresol. Aplikasi ZnOE di atas orifice"
+            },
+            {
+              "id": "pedo-uam-q0007-b",
+              "text": "Pembersihan karies, anestesi, pembuatan outline form, pembukaan atap pulpa, ekstirpasi pulpa, preparasi biomekanis, pengisian saluran akar"
+            },
+            {
+              "id": "pedo-uam-q0007-c",
+              "text": "anestesi , pembersihan karies, pembuatan outline form, pembukaan atap pulpa, pengambilan jaringan pulpa di kamar pulpa, aplikasi formokresol. Aplikasi ZnOE di atas orifice"
+            },
+            {
+              "id": "pedo-uam-q0007-d",
+              "text": "anestesi , pembersihan karies, pembuatan outline form, pembukaan atap pulpa, ekstirpasi pulpa, preparasi biomekanis, pengisian saluran akar"
+            },
+            {
+              "id": "pedo-uam-q0007-e",
+              "text": "Pembersihan karies, pembuatan outline form, pembukaan atap pulpa, preparasi biomekanis, pengisian akar"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 2, 3",
+            "originalNumber": "7"
+          },
+          "version": "0d04222bac2244bce6ba0150c89f03be4c1981ccdf339e17b7cb1bb5a9cf6643"
+        },
+        {
+          "id": "pedo-uam-q0008",
+          "code": "U008",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Keadaan-keadaan berikut yang bukan merupakan indikasi perawatan pulp capping direk pada gigi permanen muda"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0008-a",
+              "text": "Gigi vital dan sehat"
+            },
+            {
+              "id": "pedo-uam-q0008-b",
+              "text": "Pulpa terbuka oleh karena proses karies"
+            },
+            {
+              "id": "pedo-uam-q0008-c",
+              "text": "Pulpa terbuka oleh karena instrumentasi"
+            },
+            {
+              "id": "pedo-uam-q0008-d",
+              "text": "Pulpa terbuka dengan diameter ≤ 1 mm2"
+            },
+            {
+              "id": "pedo-uam-q0008-e",
+              "text": "Pulpa terbuka dengan apikal belum menutup sempurna"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 3",
+            "originalNumber": "8"
+          },
+          "version": "f9513ca177892c8bc20c726af24e5d18e3b7a3c1121bc1e677fc7fd21de20bbc"
+        },
+        {
+          "id": "pedo-uam-q0009",
+          "code": "U009",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan usia 8 tahun diantar ibunya ke RSGM dengan keluhan gigi belakang bawah kanan sejak tumbuh berwarna kekuningan. Pemeriksaan intra oral gigi 46 hipoplasia email. Dokter gigi merencanakan untuk dilakukan restorasi SSC. apakah alasan dilakukan restorasi pada kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0009-a",
+              "text": "Mencegah migrasi gigi tetangga"
+            },
+            {
+              "id": "pedo-uam-q0009-b",
+              "text": "Mengembalikan fungsi estetik"
+            },
+            {
+              "id": "pedo-uam-q0009-c",
+              "text": "Mengembalikan fungsi bicara gigi pasca endodontik rapuh"
+            },
+            {
+              "id": "pedo-uam-q0009-d",
+              "text": "Gigi paska endodontik rapuh"
+            },
+            {
+              "id": "pedo-uam-q0009-e",
+              "text": "Mencegah terjadinya karies"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 3",
+            "originalNumber": "9"
+          },
+          "version": "54dac10f98b8ec7d90bbe39df5b71baddf4b826b696e7529c2820b2c5965a27e"
+        },
+        {
+          "id": "pedo-uam-q0010",
+          "code": "U010",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Keadaan dibawah ini yang bukan merupakan indikasi untuk melakukan perawatan pulpotomi adalah :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0010-a",
+              "text": "Gigi yang mengalami pulpitis irreversible"
+            },
+            {
+              "id": "pedo-uam-q0010-b",
+              "text": "Gigi yang mengalami pulpitis reversible"
+            },
+            {
+              "id": "pedo-uam-q0010-c",
+              "text": "Pembentukan akar belum sempurna"
+            },
+            {
+              "id": "pedo-uam-q0010-d",
+              "text": "Pulpa dalam keadaan baik dan sehat"
+            },
+            {
+              "id": "pedo-uam-q0010-e",
+              "text": "Pulpa terbuka >1mm"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 3",
+            "originalNumber": "10"
+          },
+          "version": "83439affd04d064c7cc9c24cd955fa9efe331829d977f043185ce953364a5a5d"
+        },
+        {
+          "id": "pedo-uam-q0011",
+          "code": "U011",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 5 tahun diantar ayahnya ke RSGM dengan keluhan gigi belakang bawah kanan sakit waktu makan. Pemeriksaan gigi 85 karies mengenai pulpa. Terdapat benjolan berwarna merah didalam kamar pulpa. Sondasi (++), chlor ethyl (++), perkusi, palpasi (-). Pemeriksaan radiografis tidak ada kelainan di sekitar akar gigi. Belum terlihat resorpsi akar. Perawatan yang tepat pada kasus tersebut adalah …."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0011-a",
+              "text": "Pulp capping Ca(OH)2"
+            },
+            {
+              "id": "pedo-uam-q0011-b",
+              "text": "Pulpotomi formokresol"
+            },
+            {
+              "id": "pedo-uam-q0011-c",
+              "text": "Perawatan saluran akar"
+            },
+            {
+              "id": "pedo-uam-q0011-d",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-uam-q0011-e",
+              "text": "Ekstraksi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 3, 4",
+            "originalNumber": "11"
+          },
+          "version": "845f62d6f33d886c7fbf2183a94bcb81a86e8a4aa47d99e0e21378ceaa2bd5ec"
+        },
+        {
+          "id": "pedo-uam-q0017",
+          "code": "U017",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Kasus pada kedokteran gigi anak yang memerlukan rujukan antara lain"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0017-a",
+              "text": "Ulkus dekubitus, lingual frenektomi"
+            },
+            {
+              "id": "pedo-uam-q0017-b",
+              "text": "Labial frenektomi, apical fenestration"
+            },
+            {
+              "id": "pedo-uam-q0017-c",
+              "text": "Gigi impaksi, labial frenektomi"
+            },
+            {
+              "id": "pedo-uam-q0017-d",
+              "text": "Gigi persistensi, gigi impaksi"
+            },
+            {
+              "id": "pedo-uam-q0017-e",
+              "text": "Mucocele, ulkus dekubitus"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 5",
+            "originalNumber": "17"
+          },
+          "version": "08e16b6723be6eae1cd1cdc756488f4f66c3cd639082a78653d285709f39b576"
+        },
+        {
+          "id": "pedo-uam-q0018",
+          "code": "U018",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 8 tahun datang diantar ibunya ke Klinik Gigi dengan keluhan gigi belakang bawah kanan berlubang besar. Ada benjolan merah di kavitas dan sakit bila makan. Pemeriksaan intra oral gigi 85 karies mengenai pulpa, sondasi (- ), chlor ethyl (-), perkusi (-), palpasi (-), terdapat polip di dalam kavitas. Pemeriksaan dengan eksavator lantai pulpa lunak. Pada pemeriksaan radiologis terlihat resorpsi akar ⅓ apikal. Rencana perawatan untuk kasus di atas adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0018-a",
+              "text": "Pulp capping Ca(OH)2"
+            },
+            {
+              "id": "pedo-uam-q0018-b",
+              "text": "Pulpotomi Formokresol"
+            },
+            {
+              "id": "pedo-uam-q0018-c",
+              "text": "Perawatan saluran akar"
+            },
+            {
+              "id": "pedo-uam-q0018-d",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-uam-q0018-e",
+              "text": "Ekstraksi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 5",
+            "originalNumber": "18"
+          },
+          "version": "13c4bbc38aeed9ba1ee886c4ab1416c9c01c1793252c0d8aeede325aa9b2d71d"
+        },
+        {
+          "id": "pedo-uam-q0020",
+          "code": "U020",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Perawatan pulpa yang dapat dilakukan pada gigi permanen muda dengan pulpitis irreversible ialah :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0020-a",
+              "text": "Direct pulp capping"
+            },
+            {
+              "id": "pedo-uam-q0020-b",
+              "text": "Pulpotomi dengan Ca(OH)2"
+            },
+            {
+              "id": "pedo-uam-q0020-c",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-uam-q0020-d",
+              "text": "Apeksifikasi"
+            },
+            {
+              "id": "pedo-uam-q0020-e",
+              "text": "Pencabutan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 6",
+            "originalNumber": "20"
+          },
+          "version": "aa350d3afdd193ba3e5a935439f4025baf917e3d45ec19c8540a2bc004cfc5b8"
+        },
+        {
+          "id": "pedo-uam-q0025",
+          "code": "U025",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki usia 7 tahun datang ke RSGM bersama ibunya dengan keluhan gigi belakang atas kiri berlubang. Pasien mengeluh sakit pada malam hari. Pemeriksaan klinis menunjukkan gigi 65 karies mengenai pulpa pada permukaan mesial. Tes S(+), chlor ethyl (++), perkusi palpasi (-). Tidak ada kelainan pada gingiva di sekitar gigi. Pemeriksaan radiologis menunjukkan resorpsi akar mencapai ⅓ apikal. Rencana perawatan pada kasus di atas adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0025-a",
+              "text": "Ekstraksi"
+            },
+            {
+              "id": "pedo-uam-q0025-b",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-uam-q0025-c",
+              "text": "Pulp capping Ca(OH)2"
+            },
+            {
+              "id": "pedo-uam-q0025-d",
+              "text": "Pulpotomi Formokresol"
+            },
+            {
+              "id": "pedo-uam-q0025-e",
+              "text": "Perawatan saluran akar"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 7",
+            "originalNumber": "25"
+          },
+          "version": "16bdd011f5f4096d25302f335aad8088e21f19127f8aef03e3164482cdd5a9ec"
+        },
+        {
+          "id": "pedo-uam-q0031",
+          "code": "U031",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 8 tahun datang diantar ibunya ke klinik gigi dengan keluhan gigi belakang bawah kanan berlubang besar. Ada benjolan merah di kavitas dan sakit bila makan. Pemeriksaan intra oral gigi 85 karies mengenai pulpa. Sondasi (- ) chlor ethyl (-) perkusi (-) palpasi (-) terdapat polip di dalam kavitas. Pemeriksaan dengan ekskavator lantai pulpa lunak. Pada pemeriksaan radiologis terlihat resorpsi akar ⅓ apikal. Apakah diagnosis gigi 85 pada kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0031-a",
+              "text": "KMP vital dengan polip pulpa"
+            },
+            {
+              "id": "pedo-uam-q0031-b",
+              "text": "KMP non vital dengan polip pulpa"
+            },
+            {
+              "id": "pedo-uam-q0031-c",
+              "text": "KMP non vital dengan polip gingiva"
+            },
+            {
+              "id": "pedo-uam-q0031-d",
+              "text": "Abses dento alveolar akut disebabkan 85 KMP vital"
+            },
+            {
+              "id": "pedo-uam-q0031-e",
+              "text": "Abses dento alveolar kronis disebabkan 85 KMP non vital"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 8, 9",
+            "originalNumber": "31"
+          },
+          "version": "c9dd4b102aacfb637bcd308e23880546dec302265e848c78aa0bdbedb3f13c77"
+        },
+        {
+          "id": "pedo-uam-q0035",
+          "code": "U035",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 6 tahun diantar ibunya ke RSGM dengan keluhan gigi belakang bawah kanan berlubang, ngilu bila kemasukan makanan. Pemeriksaan intraoral gigi 85 karies dentin di permukaan oklusal, Dokter gigi akan melakukan restorasi dengan bahan kompomer. Apakah kebaikan bahan kompomer?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0035-a",
+              "text": "Durable"
+            },
+            {
+              "id": "pedo-uam-q0035-b",
+              "text": "Ekonomis"
+            },
+            {
+              "id": "pedo-uam-q0035-c",
+              "text": "Estetik baik"
+            },
+            {
+              "id": "pedo-uam-q0035-d",
+              "text": "Sewarna gigi"
+            },
+            {
+              "id": "pedo-uam-q0035-e",
+              "text": "Memerlukan etsa"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 9, 10",
+            "originalNumber": "35"
+          },
+          "version": "70f0396984e71e0c3cd985c61d2db42ec62015bd914b852b13cad3c90e569f8e"
+        },
+        {
+          "id": "pedo-uam-q0037",
+          "code": "U037",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki usia 8 tahun datang bersama ibunya ke RSGM dengan keluhan gigi depan atas lepas akibat jatuh membentur tangga kurang lebih 30 menit yang lalu. Ibu membawa gigi yang dibungkus menggunakan tissue. Pada pemeriksaan intraoral mahkota gigi 21 terlihat 1/3 insisal. Gigi 52 dan 62 tidak ada secara klinis. Apakah fiksasi yang tepat pada kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0037-a",
+              "text": "Kawat orthodonti dengan bracket"
+            },
+            {
+              "id": "pedo-uam-q0037-b",
+              "text": "Titanium trauma splint"
+            },
+            {
+              "id": "pedo-uam-q0037-c",
+              "text": "Cross suture splint"
+            },
+            {
+              "id": "pedo-uam-q0037-d",
+              "text": "Resin komposit"
+            },
+            {
+              "id": "pedo-uam-q0037-e",
+              "text": "Arch bar"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 10",
+            "originalNumber": "37"
+          },
+          "version": "2fbaaefd06553277e895fdf7fff6861cb4eed8ce09d46df0a3299acee67512ed"
+        },
+        {
+          "id": "pedo-uam-q0039",
+          "code": "U039",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 7 tahun datang diantar ibunya RSGM dengan keluhan gigi belakang bawah kiri sakit setelah makan. Pemeriksaan klinis intra oral terlihat gingiva di sekitar gigi 75 tidak ada kelainan. Karies 75 di mesial mengenai dentin dalam dan lunak. Saat di ekskavasi pulpa terbuka dan mengeluarkan darah. Sondase (+) , chlor ethyl (++) , perkusi dan palpasi (-). Pada pemeriksaan radiologis terlihat resorpsi akar ⅓ apikal. Pilihan perawatan untuk kasus di atas adalah :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0039-a",
+              "text": "Tumpatan kompomer kelas II"
+            },
+            {
+              "id": "pedo-uam-q0039-b",
+              "text": "Pulp capping Ca (OH)2"
+            },
+            {
+              "id": "pedo-uam-q0039-c",
+              "text": "Pulpotomi Formokresol"
+            },
+            {
+              "id": "pedo-uam-q0039-d",
+              "text": "Perawatan Saluran Akar"
+            },
+            {
+              "id": "pedo-uam-q0039-e",
+              "text": "Pulpektomi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 11",
+            "originalNumber": "39"
+          },
+          "version": "1219ddadf03c6cce7571c2ae34652960f18e0632c756aa42fa41f7f94e956333"
+        },
+        {
+          "id": "pedo-uam-q0041",
+          "code": "U041",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Keberhasilan perawatan pulpotomi gigi permanen muda dapat ditandai :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0041-a",
+              "text": "Apeks melanjutkan perkembangannya"
+            },
+            {
+              "id": "pedo-uam-q0041-b",
+              "text": "Terbentuk dentin sekunder"
+            },
+            {
+              "id": "pedo-uam-q0041-c",
+              "text": "Terbentuk dentin tersier"
+            },
+            {
+              "id": "pedo-uam-q0041-d",
+              "text": "Ada resorpsi internal"
+            },
+            {
+              "id": "pedo-uam-q0041-e",
+              "text": "Terbentuk calcific metamorfosis"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 11",
+            "originalNumber": "41"
+          },
+          "version": "ccfa42f95fe841a14e62ebb6ceb1967288fd9bf8c012b5f91bcea293bd96c633"
+        },
+        {
+          "id": "pedo-uam-q0042",
+          "code": "U042",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Perawatan yang terbaik untuk kasus avulsi gigi 51 dan 61 pada anak usia 4 tahun adalah :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0042-a",
+              "text": "PSA dan flexible splint"
+            },
+            {
+              "id": "pedo-uam-q0042-b",
+              "text": "Pulpektomi dan rigid splint"
+            },
+            {
+              "id": "pedo-uam-q0042-c",
+              "text": "Apeksifikasi dan rigid splint"
+            },
+            {
+              "id": "pedo-uam-q0042-d",
+              "text": "Replantasi dan flexible splint"
+            },
+            {
+              "id": "pedo-uam-q0042-e",
+              "text": "Debridement dan space maintainer"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 11",
+            "originalNumber": "42"
+          },
+          "version": "8d57b2545afeff8d453e0087698875e2fe979305e93e19cc09a445c91606761c"
+        },
+        {
+          "id": "pedo-uam-q0043",
+          "code": "U043",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan usia 8 tahun datang ke Rumah sakit gigi dan mulut bersama ibunya dengan keluhan gigi belakang bawah kanan sering bengkak. Pada pemeriksaan klinis terlihat gigi 85 karies profunda terbuka dan terdapat polip di tengah karies. Pada pemeriksaan radiografis terlihat karies melibatkan furkasi. Pasien direncanakan akan dilakukan pencabutan gigi 85. Apakah komplikasi yang mungkin terjadi pada perawatan kasus tersebut diatas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0043-a",
+              "text": "Benih gigi tetap pengganti ikut tercabut"
+            },
+            {
+              "id": "pedo-uam-q0043-b",
+              "text": "Depresi saluran pernafasan"
+            },
+            {
+              "id": "pedo-uam-q0043-c",
+              "text": "Depresi sistem saraf pusat"
+            },
+            {
+              "id": "pedo-uam-q0043-d",
+              "text": "Hematoma"
+            },
+            {
+              "id": "pedo-uam-q0043-e",
+              "text": "Kejang"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 11, 12",
+            "originalNumber": "43"
+          },
+          "version": "4dd17192f607bea1ab0e038301db56ff7aa4dec05bf08769efcf77454a64a5ad"
+        },
+        {
+          "id": "pedo-uam-q0045",
+          "code": "U045",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 7 tahun datang diantar ibunya klinik gigi dengan keluhan gigi belakang bawah kiri sakit setelah makan. Pemeriksaan klinis intra oral terlihat gingiva di sebelah bukal gigi 75 berwarna kemerahan. Karies 75 di mesial mengenai dentin dalam dan lunak di mesial. Saat di ekskavasi pulpa terbuka. Sondase (-) , chlor ethyl (-) , perkusi dan palpasi (-). Perabaan dengan ekskavator lantai pulpa intak. Pada pemeriksaan radiologis terlihat radiolusensi di daerah bifurkasi. Resorbsi akar ⅓ apikal. Rencana perawatan gigi di atas adalah :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0045-a",
+              "text": "Tumpatan kompomer kelas II"
+            },
+            {
+              "id": "pedo-uam-q0045-b",
+              "text": "Pulp capping Ca (OH)2"
+            },
+            {
+              "id": "pedo-uam-q0045-c",
+              "text": "Pulpotomi formokresol"
+            },
+            {
+              "id": "pedo-uam-q0045-d",
+              "text": "Perawatan saluran akar"
+            },
+            {
+              "id": "pedo-uam-q0045-e",
+              "text": "Pulpektomi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 12",
+            "originalNumber": "45"
+          },
+          "version": "fba0c7d14084db1bde5a22ed3c022471d216c9db53b929b6d9e863ad74a92207"
+        },
+        {
+          "id": "pedo-uam-q0046",
+          "code": "U046",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun diantar ibunya ke RSGM dengan keluhan gigi belakang bawah kiri sakit yang berulang. Pemeriksaan intra oral tampak gigi 85 karies mengenai pulpa. Terdapat fistula pada gingiva regio gigi 55. Dan pada pemeriksaan radiografis tampak radiolusen yang luas dari periapikal sampai ke daerah furkasi. Berdasarkan hasil pemeriksaan klinis dan radiografis, gigi 55 harus dicabut. Gigi 16 belum erupsi tetapi sudah tidak tertutup oleh tulang alveolar. Apakah kelebihan/keuntungan jenis alat penahan ruang yang dibuat pada pasien diatas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0046-a",
+              "text": "Dapat berfungsi sebagai penuntun erupsi molar tetap pertama pada posisi yang normal"
+            },
+            {
+              "id": "pedo-uam-q0046-b",
+              "text": "Dapat mencegah gigi molar tetap pertama bergerak ke posterior"
+            },
+            {
+              "id": "pedo-uam-q0046-c",
+              "text": "Dapat mencegah supra erupsi gigi antagonis"
+            },
+            {
+              "id": "pedo-uam-q0046-d",
+              "text": "Dapat mengembalikan fungsi pengunyahan"
+            },
+            {
+              "id": "pedo-uam-q0046-e",
+              "text": "Alat mudah dibersihkan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 12, 13",
+            "originalNumber": "46"
+          },
+          "version": "814bf40e2a93ffbf6e3c1f581110d8a48a27d6d52323bfbd30ae7107a35c0871"
+        },
+        {
+          "id": "pedo-uam-q0050",
+          "code": "U050",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Untuk melakukan perawatan dengan bahan kompomer, bahan apakah yang diperlukan ?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0050-a",
+              "text": "Glass ionomer cement powder dan liquid"
+            },
+            {
+              "id": "pedo-uam-q0050-b",
+              "text": "Non rinse conditioner"
+            },
+            {
+              "id": "pedo-uam-q0050-c",
+              "text": "Dentin conditioner"
+            },
+            {
+              "id": "pedo-uam-q0050-d",
+              "text": "Zinc oxide eugenol"
+            },
+            {
+              "id": "pedo-uam-q0050-e",
+              "text": "Etsa"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 13",
+            "originalNumber": "50"
+          },
+          "version": "1d588216190c74fe77970e2c7e980c6bc292d22fd769772bc592367b87a0a483"
+        },
+        {
+          "id": "pedo-uam-q0051",
+          "code": "U051",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki usia 3 tahun dibawa ibunya ke RSGM dengan keluhan gigi depan lepas kurang lebih 30 menit yang lalu. Gigi tersebut disimpan dalam susu di wadah tertutup. Pada pemeriksaan klinis gigi 51 tidak ada secara klinis dan tidak terdapat kripitasi pada soket gigi 51 dan radiografis diketahui tidak ada keterlibatan tulang alveolar. Apakah perawatan yang tepat pada kasus diatas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0051-a",
+              "text": "Debridement , replantasi, dan fiksasi fisiologis"
+            },
+            {
+              "id": "pedo-uam-q0051-b",
+              "text": "Debridement , perawatan pulpektomi diikuti dengan replantasi"
+            },
+            {
+              "id": "pedo-uam-q0051-c",
+              "text": "Debridement , perawatan pulpektomi diikuti dengan replantasi dan fiksasi rigid"
+            },
+            {
+              "id": "pedo-uam-q0051-d",
+              "text": "Debridement , perawatan pulpektomi diikuti dengan replantasi dan fiksasi fisiologis"
+            },
+            {
+              "id": "pedo-uam-q0051-e",
+              "text": "Debridement dan dilanjutkan dengan pembuatan alat penahan ruang pada kunjungan berikutnya"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 13, 14",
+            "originalNumber": "51"
+          },
+          "version": "649a012845cab6329d1c923747922c5365edcce2d92508839ea110efe05401c0"
+        },
+        {
+          "id": "pedo-uam-q0052",
+          "code": "U052",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pada perawatan pulp capping direk gigi permanen muda, ketika terjadi pin point maka perdarahan dapat dikontrol menggunakan :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0052-a",
+              "text": "Chlorhexidine"
+            },
+            {
+              "id": "pedo-uam-q0052-b",
+              "text": "Kapas steril"
+            },
+            {
+              "id": "pedo-uam-q0052-c",
+              "text": "NaOCl"
+            },
+            {
+              "id": "pedo-uam-q0052-d",
+              "text": "Ca(OH)2"
+            },
+            {
+              "id": "pedo-uam-q0052-e",
+              "text": "MTA"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 14",
+            "originalNumber": "52"
+          },
+          "version": "1cc5f7a254e14ad30b0a8f2bf2b6f8baa60ffebb2747fb894b331a4348ac383b"
+        },
+        {
+          "id": "pedo-uam-q0053",
+          "code": "U053",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Teknik perawatan gigi tetap muda non vital dengan apikal yang terbuka adalah sebagai berikut :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0053-a",
+              "text": "Opening, cleansing and shaping, induction, conventional endodontic"
+            },
+            {
+              "id": "pedo-uam-q0053-b",
+              "text": "Cleansing and shaping, opening, induction, conventional endodontic"
+            },
+            {
+              "id": "pedo-uam-q0053-c",
+              "text": "Induction, opening, cleansing and shaping, conventional endodontic"
+            },
+            {
+              "id": "pedo-uam-q0053-d",
+              "text": "Induction, opening, conventional endodontic , cleansing and shaping"
+            },
+            {
+              "id": "pedo-uam-q0053-e",
+              "text": "Conventional endodontic , Induction, opening , cleansing and shaping"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 14",
+            "originalNumber": "53"
+          },
+          "version": "1cbc860d050099d7f4f99ae6bd3db7ffb6b1ba898380703f8513e27a02ba4914"
+        },
+        {
+          "id": "pedo-uam-q0054",
+          "code": "U054",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 8 tahun datang ke RSGM diantar ibunya dengan keluhan gigi berwarna kehitaman. Pada pemeriksaan intra oral tampak oral hygiene pasien buruk. Gigi 21 terlihat ada karies dalam dan pada pemeriksaan rontgen foto terlihat selapis tipis dentin mendekati pulpa. Perawatan apakah yang dapat dilakukan pada gigi 21?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0054-a",
+              "text": "Pulp capping indirek"
+            },
+            {
+              "id": "pedo-uam-q0054-b",
+              "text": "Pulp capping direk"
+            },
+            {
+              "id": "pedo-uam-q0054-c",
+              "text": "Pulpotomi"
+            },
+            {
+              "id": "pedo-uam-q0054-d",
+              "text": "Apeksifikasi"
+            },
+            {
+              "id": "pedo-uam-q0054-e",
+              "text": "Revaskularisasi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 14",
+            "originalNumber": "54"
+          },
+          "version": "1fc8b1f0d49490e29d74c2c25fbb241362aa0ae313ac75ba33aa6cb8669a6e10"
+        },
+        {
+          "id": "pedo-uam-q0055",
+          "code": "U055",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan usia 8 tahun diantar ibunya ke RSGM dengan keluhan gigi belakang bawah kanan sakit. Pemeriksaan intra oral tampak gigi 75 sisa akar. Gigi 85 karies profunda dengan polip di tengah kavitas. Hasil radiografis tampak gigi 85 daerah bifurkasi pecah tampak masih ada selapis tulang di atas benih gigi premolar dua kanan bawah dan di atas benih gigi premolar dua kiri bawah. Keempat gigi molar tetap pertama sudah erupsi dan keempat gigi molar pertama sulung masih ada. Direncanakan akan dilakukan ekstraksi pada gigi 85 dan 75. Apakah kontra indikasi pembuatan alat penahan ruang pada pasien di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0055-a",
+              "text": "Gigi 35 dan 45 masih lama erupsi"
+            },
+            {
+              "id": "pedo-uam-q0055-b",
+              "text": "Pasien menderita penyakit sistemik"
+            },
+            {
+              "id": "pedo-uam-q0055-c",
+              "text": "Bila alat menghalangi erupsi gigi 35 dan 45"
+            },
+            {
+              "id": "pedo-uam-q0055-d",
+              "text": "Bila tidak ada lagi selapis tulang diatas benih gigi 35 dan 45 yang akan erupsi"
+            },
+            {
+              "id": "pedo-uam-q0055-e",
+              "text": "Bila dibutuhkan penuntun erupsi gigi molar tetap pertama pada posisi yang normal"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 15",
+            "originalNumber": "55"
+          },
+          "version": "eec445768417f4bdacf5f265f7b21dbc462dffae26e733781368c672de88c04c"
+        },
+        {
+          "id": "pedo-uam-q0057",
+          "code": "U057",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki umur 6 tahun datang ke RSGM Bersama ibunya dengan keluhan gigi belakang atas kiri sakit waktu makan. Pemeriksaan klinis menunjukkan gigi 65 karies pada permukaan oklusal. Tes S(-), Chlor ethyl(-), perkusi, palpasi (+). Ditemukan peninggian mucobuccal fold. Pemeriksaan radiologis menunjukkan resorpsi akar mencapai 1/3 apikal. Rencana perawatan gigi pada kasus diatas adalah :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0057-a",
+              "text": "Ekstraksi"
+            },
+            {
+              "id": "pedo-uam-q0057-b",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-uam-q0057-c",
+              "text": "Pulp capping Ca(OH)2"
+            },
+            {
+              "id": "pedo-uam-q0057-d",
+              "text": "Pulpotomi formokresol"
+            },
+            {
+              "id": "pedo-uam-q0057-e",
+              "text": "Perawatan saluran akar"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 15",
+            "originalNumber": "57"
+          },
+          "version": "1812c26c357cac9440f110026dad24321d82a8f71d64b811606a8c7318668a56"
+        },
+        {
+          "id": "pedo-uam-q0060",
+          "code": "U060",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki usia 11 tahun datang dengan keluhan gigi patah membentur lantai dan sakit. Pemeriksaan intraoral terlihat gigi 11 patah ⅓ tengah mahkota, pulpa terbuka, vitalitas (+), perkusi (+), mobilitas goyang o2. Pada pemeriksaan radiografis terlihat pembentukan akar sudah terbentuk sempurna, tidak ada keterlibatan fraktur akar. Apakah perawatan untuk kasus diatas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0060-a",
+              "text": "Direct pulp capping diikuti dengan rigid splint"
+            },
+            {
+              "id": "pedo-uam-q0060-b",
+              "text": "Pulpektomi diikuti dengan flexible splint"
+            },
+            {
+              "id": "pedo-uam-q0060-c",
+              "text": "Pulpotomi diikuti dengan flexible splint"
+            },
+            {
+              "id": "pedo-uam-q0060-d",
+              "text": "Apeksifikasi diikuti dengan rigid splint"
+            },
+            {
+              "id": "pedo-uam-q0060-e",
+              "text": "PSA diikuti dengan rigid splint"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 16",
+            "originalNumber": "60"
+          },
+          "version": "50ac20309e750bd365aa613a0b98bd6d9955edd77d97fe42a5c4db305df97005"
+        },
+        {
+          "id": "pedo-uam-q0064",
+          "code": "U064",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan usia 2 tahun datang ke RSGM bersama ibunya dengan keluhan gigi depan atas berlubang. Tidak ada keluhan rasa sakit. Pemeriksaan klinis menunjukkan gigi 51 dan 61 karies mengenai dentin pada permukaan mesial. Pada pembersihan karies terlihat pink spot pada gigi 51. Tes S(+), Chlor ethyl (+), perkusi palpasi (-) pada kedua gigi. Tidak ada kelainan gingiva sekitar gigi. Pemeriksaan radiologis menunjukkan belum ada resorpsi akar. Rencana perawatan untuk gigi 51 adalah:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0064-a",
+              "text": "Ekstraksi"
+            },
+            {
+              "id": "pedo-uam-q0064-b",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-uam-q0064-c",
+              "text": "Pulp capping Ca(OH)2"
+            },
+            {
+              "id": "pedo-uam-q0064-d",
+              "text": "Pulpotomi formokresol"
+            },
+            {
+              "id": "pedo-uam-q0064-e",
+              "text": "Perawatan saluran akar"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 17",
+            "originalNumber": "64"
+          },
+          "version": "5064e401dee664f36478b48a72f0fc915a978928ad8a4d760bb3b68641dd0946"
+        },
+        {
+          "id": "pedo-uam-q0066",
+          "code": "U066",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 8 tahun diantar ayahnya ke Klinik Gigi dengan keluhan gigi belakang bawah kanan sakit sehabis makan. Pemeriksaan klinis gigi 85 karies mengenai seluruh mahkota gigi sampai daerah servikal. Pulpa terbuka, gingiva bagian bukal terlihat bengkak. Sondasi (+), chlor ethyl (-), perkusi, palpasi (-). Pemeriksaan radiografis terlihat radiolusensi di bifurkasi, resorpsi akar mencapai ⅓ apikal. Apakah diagnosis yang sesuai kasus diatas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0066-a",
+              "text": "Karies mencapai pulpa vital dengan polip gingiva"
+            },
+            {
+              "id": "pedo-uam-q0066-b",
+              "text": "Karies mencapai pulpa non vital dengan polip gingiva"
+            },
+            {
+              "id": "pedo-uam-q0066-c",
+              "text": "Abses dento alveolar akut regio 84 karena 84 KMP vital"
+            },
+            {
+              "id": "pedo-uam-q0066-d",
+              "text": "Abses dento alveolar akut regio 84 karena 84 KMP non vital"
+            },
+            {
+              "id": "pedo-uam-q0066-e",
+              "text": "Abses dento alveolar kronis regio 84 karena 84 KMP non vital"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 17, 18",
+            "originalNumber": "66"
+          },
+          "version": "3b941ddd530351ce48f79fb7bba10e36cb3caa749a6a171c4b711021e26fce57"
+        },
+        {
+          "id": "pedo-uam-q0068",
+          "code": "U068",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki usia 8 tahun datang bersama ibunya ke RSGM dengan keluhan gigi depan atas lepas akibat jatuh membentur tangga kurang lebih 30 menit yang lalu. Pada kunjungan pertama telah dilakukan perawatan darurat pada kasus diatas. Apakah tanda kegagalan perawatan pada kasus diatas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0068-a",
+              "text": "Terjadi proses ankilosis"
+            },
+            {
+              "id": "pedo-uam-q0068-b",
+              "text": "Terjadi replacement resorption"
+            },
+            {
+              "id": "pedo-uam-q0068-c",
+              "text": "Terjadi inflammatory resorption"
+            },
+            {
+              "id": "pedo-uam-q0068-d",
+              "text": "Terjadi interposisi jaringan tulang"
+            },
+            {
+              "id": "pedo-uam-q0068-e",
+              "text": "Terjadi reattachment ligamen periodontal"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 18",
+            "originalNumber": "68"
+          },
+          "version": "76c111ce2597b8c16cb6327f8b50b83854a11abd4e5aea9f099f0c48b051d25c"
+        },
+        {
+          "id": "pedo-uam-q0072",
+          "code": "U072",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki usia 8 tahun datang bersama ibunya ke RSGM dengan keluhan gigi depan atas lepas akibat jatuh membentur tangga kurang lebih 30 menit yang lalu. Ibu membawa gigi dalam wadah yang berisi susu. Pemeriksaan intraoral terlihat gigi 11 tidak ada secara klinis, palpasi terdapat kripitasi pada soket gigi 11. Gigi 11 terlihat apeks masih terbuka lebar. Pada pemeriksaan radiologis terlihat dinding soket gigi 11 fraktur. Apakah perawatan yang tepat pada kasus diatas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0072-a",
+              "text": "Debridement luka dan direncanakan pembuatan GTSL"
+            },
+            {
+              "id": "pedo-uam-q0072-b",
+              "text": "Pulpotomi Ca(OH)2 diikuti dengan rigid splint"
+            },
+            {
+              "id": "pedo-uam-q0072-c",
+              "text": "Apeksifikasi diikuti dengan rigid splint"
+            },
+            {
+              "id": "pedo-uam-q0072-d",
+              "text": "Pulpektomi diikuti dengan flexible splint"
+            },
+            {
+              "id": "pedo-uam-q0072-e",
+              "text": "Replantasi diikuti dengan flexible splint"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 19",
+            "originalNumber": "72"
+          },
+          "version": "2992cfbb9abb2aa12c8abec07ba73b3ea209ad9c11b0350ed674c63b62664cf6"
+        },
+        {
+          "id": "pedo-uam-q0075",
+          "code": "U075",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pembengkakan intraoral yang terlokalisasi pada gigi infeksi biasanya terlihat di :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0075-a",
+              "text": "Sebelah bukal sebab tulang di bagian bukal lebih tebal dibandingkan bagian palatal atau lingual"
+            },
+            {
+              "id": "pedo-uam-q0075-b",
+              "text": "Sebelah lingual sebab tulang di bagian bukal lebih tebal dibandingkan bagian palatal atau lingual"
+            },
+            {
+              "id": "pedo-uam-q0075-c",
+              "text": "Sebelah bukal sebab tulang di bagian lingual lebih tipis dibandingkan bagian bukal"
+            },
+            {
+              "id": "pedo-uam-q0075-d",
+              "text": "Sebelah bukal sebab tulang di bagian bukal lebih tipis dibandingkan bagian palatal atau lingual"
+            },
+            {
+              "id": "pedo-uam-q0075-e",
+              "text": "Sama saja sebelah bukal dan lingual"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/3. UAM GSM6519 2019 (1).pdf",
+            "location": "Halaman PDF 20",
+            "originalNumber": "75"
+          },
+          "version": "56ec6d6777d712d7f88970048e4be07bbc4a92fc3b11d881232af964ad9e671b"
+        },
+        {
+          "id": "pedo-uam-q0076",
+          "code": "U076",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan umur 7 tahun datang ke RSGM bersama ibunya dengan keluhan gigi belakang atas kanan berlubang. Kadang-kadang sakit waktu makan. Pemeriksaan klinis menunjukkan gigi 65 karies mengenai dentin pada permukaan mesial. Dentin lunak, pada waktu dilakukan ekskavasi terlihat pulpa terbuka. Tes S(-), Chlor ethyl (-), Perkusi, Palpasi (-). Gingiva kemerahan. Pemeriksaan radiologis menunjukkan resorpsi akar mencapai 1/3 apikal. Rencana perawatan pada pasien tersebut adalah:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0076-a",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-uam-q0076-b",
+              "text": "Pulp capping Ca(OH)2"
+            },
+            {
+              "id": "pedo-uam-q0076-c",
+              "text": "Pulpotomi formokresol"
+            },
+            {
+              "id": "pedo-uam-q0076-d",
+              "text": "Perawatan saluran akar"
+            },
+            {
+              "id": "pedo-uam-q0076-e",
+              "text": "Tumpatan Kompomer kelas II"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6519 2022 PAR 1. fix.pdf",
+            "location": "Halaman PDF 4",
+            "originalNumber": "12"
+          },
+          "version": "db379bab9c4660477e4dc096165652ef5dea571110e557944fced51d658b0095"
+        },
+        {
+          "id": "pedo-uam-q0077",
+          "code": "U077",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan usia 8 tahun di antar ibunya ke RSGM dengan keluhan gigi belakang bawah kanan sakit. Pemeriksaan intra oral tampak gigi 75 sisa akar, gigi 85 karies profunda dengan polip di tengah kavitas. Hasil radiografis tampak gigi 85 daerah bifurkasi pecah; tampak masih ada selapis tulang di atas benih gigi premolar dua kanan bawah dan di atas benih gigi premolar dua kiri bawah. Keempat gigi molar tetap pertama sudah erupsi dan keempat gigi molar pertama sulung masih ada. Direncanakan akan dilakukan ekstraksi pada gigi 85 dan 75. Apakah keuntungan Alat Penahan Ruang jenis tersebut di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0077-a",
+              "text": "Dapat mempertahankan lengkung rahang yang sudah baik"
+            },
+            {
+              "id": "pedo-uam-q0077-b",
+              "text": "Dapat mencegah gigi anterior bergerak ke posterior"
+            },
+            {
+              "id": "pedo-uam-q0077-c",
+              "text": "Mengembalikan fungsi pengunyahan"
+            },
+            {
+              "id": "pedo-uam-q0077-d",
+              "text": "Menahan ekstrusi gigi antagonis"
+            },
+            {
+              "id": "pedo-uam-q0077-e",
+              "text": "Mencegah rotasi gigi molar"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6519 2022 PAR 1. fix.pdf",
+            "location": "Halaman PDF 4, 5",
+            "originalNumber": "14"
+          },
+          "version": "2396b8a1fcca421c6fbea678d443cb01583d9fff72970bcba661253ea5c397a8"
+        },
+        {
+          "id": "pedo-uam-q0081",
+          "code": "U081",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki usia 7 tahun datang diantar ibunya ke klinik gigi dengan keluhan gigi belakang bawah kanan berlubang dan kadang-kadang terasa ngilu waktu makan manis. Pemeriksaan intraoral gigi 85 karies dentin dalam. Waktu dilakukan preparasi kavitas terlihat titik berwarna merah di dasar kavitas. Apakah rencana perawatan yang sesuai untuk kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0081-a",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-uam-q0081-b",
+              "text": "Direct pulp capping"
+            },
+            {
+              "id": "pedo-uam-q0081-c",
+              "text": "Indirect pulp capping"
+            },
+            {
+              "id": "pedo-uam-q0081-d",
+              "text": "Pulpotomi Formokresol"
+            },
+            {
+              "id": "pedo-uam-q0081-e",
+              "text": "Pulpotomi Kalsium hidroksid"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6519 2022 PAR 1. fix.pdf",
+            "location": "Halaman PDF 6, 7",
+            "originalNumber": "20"
+          },
+          "version": "42c5e8fb8db25ee045fd322455fed7380462224de263e5f18fd0125e260e4e87"
+        },
+        {
+          "id": "pedo-uam-q0083",
+          "code": "U083",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan usia 8 tahun diantar ibunya ke RSGM dengan keluhan gigi belakang bawah kanan sejak tumbuh berwarna kekuningan. Pemeriksaan intra oral gigi 46 hipoplasia email. Apakah restorasi sementara yang tepat untuk gigi pada kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0083-a",
+              "text": "Glass Ionomer Cement"
+            },
+            {
+              "id": "pedo-uam-q0083-b",
+              "text": "Kompomer"
+            },
+            {
+              "id": "pedo-uam-q0083-c",
+              "text": "Resin Komposit"
+            },
+            {
+              "id": "pedo-uam-q0083-d",
+              "text": "RM GIC"
+            },
+            {
+              "id": "pedo-uam-q0083-e",
+              "text": "SSC"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6519 2022 PAR 1. fix.pdf",
+            "location": "Halaman PDF 10",
+            "originalNumber": "33"
+          },
+          "version": "5b8ccea1e55e6662f249d2d32f5e160b8acea0d776fbde026ed88083223d3ec2"
+        },
+        {
+          "id": "pedo-uam-q0084",
+          "code": "U084",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun di antar ibunya ke RSGM dengan keluhan gigi belakang bawah kiri sakit yang berulang. Pemeriksaan intra oral tampak gigi 55 karies mengenai pulpa, terdapat fistula pada gingiva regio gigi 55. dan pada pemeriksaan radiografis tampak radiolusen yang luas dari periapikal sampai ke daerah furkasi. Berdasarkan hasil pemeriksaan klinis dan radiografis, gigi 55 harus dicabut. Gigi 16 belum erupsi tetapi sudah tidak tertutup oleh tulang alveolar. Apakah kerugian jenis alat penahan ruang tersebut diatas ?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0084-a",
+              "text": "Menghalangi erupsi gigi 35"
+            },
+            {
+              "id": "pedo-uam-q0084-b",
+              "text": "Kemungkinan alat tidak dipakai"
+            },
+            {
+              "id": "pedo-uam-q0084-c",
+              "text": "Kemungkinan alat bila jatuh mudah patah"
+            },
+            {
+              "id": "pedo-uam-q0084-d",
+              "text": "Tidak dapat mencegah gigi molar tetap pertama bergerak ke anterior"
+            },
+            {
+              "id": "pedo-uam-q0084-e",
+              "text": "Membutuhkan pemeriksaan yang teliti dan pengawasan ketat selama pemakaian alat"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6519 2022 PAR 1. fix.pdf",
+            "location": "Halaman PDF 12",
+            "originalNumber": "38"
+          },
+          "version": "f799db140b8ae0e5eae0b604763c22d2685cae9ff71e2f9f892749820227717c"
+        },
+        {
+          "id": "pedo-uam-q0087",
+          "code": "U087",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Apakah yang terjadi bila SSC yang dipilih ukuran terlalu besar?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0087-a",
+              "text": "Menutupi seluruh gigi"
+            },
+            {
+              "id": "pedo-uam-q0087-b",
+              "text": "Crown mudah dipasang"
+            },
+            {
+              "id": "pedo-uam-q0087-c",
+              "text": "Menghalangi erupsi gigi tetangga"
+            },
+            {
+              "id": "pedo-uam-q0087-d",
+              "text": "Adaptasi crown menjadi lebih mudah"
+            },
+            {
+              "id": "pedo-uam-q0087-e",
+              "text": "Daerah mesial distal gigi tertutup rapat"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6519 2022 PAR 1. fix.pdf",
+            "location": "Halaman PDF 16",
+            "originalNumber": "49"
+          },
+          "version": "87402fee2745b065ac95f8017ba6ff8d2621c213ed21ee527f403ee607750f06"
+        },
+        {
+          "id": "pedo-uam-q0088",
+          "code": "U088",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Alasan GIC tidak digunakan untuk restorasi kelas IV, adalah:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0088-a",
+              "text": "Pengikatan mekanis ke email"
+            },
+            {
+              "id": "pedo-uam-q0088-b",
+              "text": "Mengeluarkan Fluor"
+            },
+            {
+              "id": "pedo-uam-q0088-c",
+              "text": "Adhesive"
+            },
+            {
+              "id": "pedo-uam-q0088-d",
+              "text": "Durable"
+            },
+            {
+              "id": "pedo-uam-q0088-e",
+              "text": "Estetik"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6519 2022 PAR 1. fix.pdf",
+            "location": "Halaman PDF 17, 18",
+            "originalNumber": "55"
+          },
+          "version": "3964fe744099b799fcdacf76366c22ea23179c3c2a3e5874dfa13f93d8ee61a2"
+        },
+        {
+          "id": "pedo-uam-q0090",
+          "code": "U090",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun di antar ibunya ke RSGM dengan keluhan gigi belakang bawah kiri sakit yang berulang. Pemeriksaan intra oral tampak gigi 55 karies mengenai pulpa, terdapat fistula pada gingiva regio gigi 55. dan pada pemeriksaan radiografis tampak radiolusen yang luas dari periapikal sampai ke daerah furkasi. Berdasarkan hasil pemeriksaan klinis dan radiografis, gigi 55 harus dicabut. Gigi 16 belum erupsi tetapi sudah tidak tertutup oleh tulang alveolar. Apakah pertimbangan dibuatkan alat penahan ruang jenis tersebut pada kasus di atas ?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0090-a",
+              "text": "Pasien penderita penyakit sistemik"
+            },
+            {
+              "id": "pedo-uam-q0090-b",
+              "text": "Gigi 75 harus dicabut sedangkan gigi 36 belum erupsi"
+            },
+            {
+              "id": "pedo-uam-q0090-c",
+              "text": "Pada pasien atau orangtua pasien yang kurang kooperatif"
+            },
+            {
+              "id": "pedo-uam-q0090-d",
+              "text": "Ruang yang terjadi terletak diantara 2 gigi yang masih ada"
+            },
+            {
+              "id": "pedo-uam-q0090-e",
+              "text": "Pasien memerlukan perawatan ortodonsi selama pemakaian alat ini"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6519 2022 PAR 1. fix.pdf",
+            "location": "Halaman PDF 20",
+            "originalNumber": "63"
+          },
+          "version": "f9858012a6e8da7c96b86deba9ba0b4fd5129cbeb853f73af1e7fa0aa4072d47"
+        },
+        {
+          "id": "pedo-uam-q0091",
+          "code": "U091",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 8 tahun diantar ayahnya ke Klinik Gigi dengan keluhan gigi belakang bawah kanan sakit sehabis makan. Pemeriksaan klinis gigi 85 karies mengenai seluruh mahkota gigi sampai daerah servikal. Pulpa terbuka, gingiva bagian bukal terlihat bengkak. Sondasi (-), chlor ethyl (-), perkusi, palpasi (-). Pemeriksaan radiografis terlihat radiolusensi di bifurkasi. Rencana perawatan pada kasus di atas adalah:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0091-a",
+              "text": "Pulp capping Ca (OH)2"
+            },
+            {
+              "id": "pedo-uam-q0091-b",
+              "text": "Pulpotomi Formokresol"
+            },
+            {
+              "id": "pedo-uam-q0091-c",
+              "text": "Perawatan saluran akar"
+            },
+            {
+              "id": "pedo-uam-q0091-d",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-uam-q0091-e",
+              "text": "Ekstraksi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM GSM 6519 2022 PAR 1. fix.pdf",
+            "location": "Halaman PDF 20, 21",
+            "originalNumber": "65"
+          },
+          "version": "1f1ade38cadef1594d46eb3e8b73df36ad75738bdddccc01ed2a8556587c9e51"
+        },
+        {
+          "id": "pedo-uam-q0093",
+          "code": "U093",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "kegunaan vasokonstriktor pada anestesi"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0093-a",
+              "text": "menurunkan gula darah"
+            },
+            {
+              "id": "pedo-uam-q0093-b",
+              "text": "memperpanjang masa kerja"
+            },
+            {
+              "id": "pedo-uam-q0093-c",
+              "text": "menambah dosis"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 20",
+            "originalNumber": "1"
+          },
+          "version": "cf5a1abd502cb58a2e7f06006b3b3876262fe332ce4557341d379a62a46f035e"
+        },
+        {
+          "id": "pedo-uam-q0096",
+          "code": "U096",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Perawatan yang harus dilakukan pada gigi permanen muda dengan kondisi pulpitis akut"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0096-a",
+              "text": "Pulp capping direct"
+            },
+            {
+              "id": "pedo-uam-q0096-b",
+              "text": "Pulpotomi Ca(OH)2"
+            },
+            {
+              "id": "pedo-uam-q0096-c",
+              "text": "Apeksifikasi"
+            },
+            {
+              "id": "pedo-uam-q0096-d",
+              "text": "Pulpektomi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 20",
+            "originalNumber": "4"
+          },
+          "version": "f168ca5db88841b83fc06c276e4a85f597a6ab7902af69430fa30f26b56a22f5"
+        },
+        {
+          "id": "pedo-uam-q0097",
+          "code": "U097",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pemberian dosis anestesi yang berlebihan dapat mengakibatkan"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0097-a",
+              "text": "Hipertensi"
+            },
+            {
+              "id": "pedo-uam-q0097-b",
+              "text": "Hiperglikemia"
+            },
+            {
+              "id": "pedo-uam-q0097-c",
+              "text": "Cardiac arrest"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 21",
+            "originalNumber": "6"
+          },
+          "version": "a3171e92b8ef00ff15559d216cbe24c7531695d99523df6418e8d6536e0e077b"
+        },
+        {
+          "id": "pedo-uam-q0098",
+          "code": "U098",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Lesi non karies yang banyak terjadi pada lansia"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0098-a",
+              "text": "Atrisi"
+            },
+            {
+              "id": "pedo-uam-q0098-b",
+              "text": "Erosi"
+            },
+            {
+              "id": "pedo-uam-q0098-c",
+              "text": "Abrasi"
+            },
+            {
+              "id": "pedo-uam-q0098-d",
+              "text": "Abfraksi"
+            },
+            {
+              "id": "pedo-uam-q0098-e",
+              "text": "Semua benar"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 21",
+            "originalNumber": "17"
+          },
+          "version": "e097ba1a867891b24051045789ffc63dde33b7205bede33e95f3e1f0ca604af8"
+        },
+        {
+          "id": "pedo-uam-q0100",
+          "code": "U100",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "seorang anak 8 taun datang ke RSGM dengan keluhan gigi depan fraktur akibat jatuh saat bermain seminggu yang lalu. pemeriksaan intra oral OH buruk. gigi 11 fraktur melibatkan dentin dan foto rontgen menunjukkan selapis tipis dentin mendekati pulpa. akan dilakukan perawatan pulp capping indirect. obat yang digunakan pada perawatan tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0100-a",
+              "text": "pasta zoe formokresol"
+            },
+            {
+              "id": "pedo-uam-q0100-b",
+              "text": "pasta zoe"
+            },
+            {
+              "id": "pedo-uam-q0100-c",
+              "text": "pasta gic"
+            },
+            {
+              "id": "pedo-uam-q0100-d",
+              "text": "pasta putri durmo"
+            },
+            {
+              "id": "pedo-uam-q0100-e",
+              "text": "pasta Ca(OH)2"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 22",
+            "originalNumber": "17"
+          },
+          "version": "2846f889d1a82d92b25ae60f73ffe0fb136eb6ad4b3c2dc844a2245093da00cd"
+        },
+        {
+          "id": "pedo-uam-q0102",
+          "code": "U102",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan usia 5 tahun datang dengan keluhan gigi depan atas sering bengkak. Pemeriksaan klinis menunjukkan gigi 62,61,51, dan 52 dengan diagnosis. Gigi tersebut akan dilakukan pencabutan dengan menggunakan teknik blok. Apakah foramen yang dituju pada teknik anestesi di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0102-a",
+              "text": "Foramen mentalis"
+            },
+            {
+              "id": "pedo-uam-q0102-b",
+              "text": "Foramen insisifum"
+            },
+            {
+              "id": "pedo-uam-q0102-c",
+              "text": "Foramen infraorbital"
+            },
+            {
+              "id": "pedo-uam-q0102-d",
+              "text": "Foramen mandibularis"
+            },
+            {
+              "id": "pedo-uam-q0102-e",
+              "text": "Foramen palatinus mayus"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 29",
+            "originalNumber": "13"
+          },
+          "version": "6fbb7ab85dda8a50f67f81b273673f39bd01d03fdbbb198e22057016096572e6"
+        },
+        {
+          "id": "pedo-uam-q0103",
+          "code": "U103",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Penyimpanan terbaik untuk gigi fraktur"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0103-a",
+              "text": "Hank balance salt solution"
+            },
+            {
+              "id": "pedo-uam-q0103-b",
+              "text": "Sodium hipoklorit"
+            },
+            {
+              "id": "pedo-uam-q0103-c",
+              "text": "Aquades steril"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 29",
+            "originalNumber": "15"
+          },
+          "version": "d5dd540987ec076eebf9181132c9c51ec0fc6516c8e96438ed1bb7d6e8ccef08"
+        },
+        {
+          "id": "pedo-uam-q0104",
+          "code": "U104",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Umur 19 tahun, mau anestesi pakai lidokain 2% 1:100.00 2 ml. Berapkah dosis max per kg berat badan dan berapa ampul max untuk pasien tersebut"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0104-a",
+              "text": "4,4 mg/kgbb, max 2 ampul"
+            },
+            {
+              "id": "pedo-uam-q0104-b",
+              "text": "7 mg/kgbb, max 3 ampul"
+            },
+            {
+              "id": "pedo-uam-q0104-c",
+              "text": "2,4 mg/kgbb, max 2 ampul"
+            },
+            {
+              "id": "pedo-uam-q0104-d",
+              "text": "6 mg/kgbb, max 3 ampul"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 30",
+            "originalNumber": "18"
+          },
+          "version": "3bfd43eddefe10d6d334ef9652d3d4403653622af7dec3490051e036a339a599"
+        },
+        {
+          "id": "pedo-uam-q0105",
+          "code": "U105",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Medikamen sterilisasi untuk perawatan saluran akar"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0105-a",
+              "text": "Biodentin"
+            },
+            {
+              "id": "pedo-uam-q0105-b",
+              "text": "Cresophene"
+            },
+            {
+              "id": "pedo-uam-q0105-c",
+              "text": "MTA"
+            },
+            {
+              "id": "pedo-uam-q0105-d",
+              "text": "Formokresol"
+            },
+            {
+              "id": "pedo-uam-q0105-e",
+              "text": "Eugenol"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 30",
+            "originalNumber": "20"
+          },
+          "version": "d29e0e620494d06c2e7878ccd4f3ca57804d6ad71523a77a85b9a6bc9df59618"
+        },
+        {
+          "id": "pedo-uam-q0107",
+          "code": "U107",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Keuntungan fixed space maintainer"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0107-a",
+              "text": "Mudah lepas pasang"
+            },
+            {
+              "id": "pedo-uam-q0107-b",
+              "text": "Tidak mudah patah karena tidak banyak berubah/gerak"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 31",
+            "originalNumber": "25"
+          },
+          "version": "6fedc081039f5aaed2195c9d6c2c12dccd6d079da2912a5ed1e5b019b7ee62c7"
+        },
+        {
+          "id": "pedo-uam-q0108",
+          "code": "U108",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Yang bukan komplikasi yang ditimbulkan pada gigi tetap pengganti"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0108-a",
+              "text": "Diskolorasi email"
+            },
+            {
+              "id": "pedo-uam-q0108-b",
+              "text": "Hipoplasia email"
+            },
+            {
+              "id": "pedo-uam-q0108-c",
+              "text": "Germinasi"
+            },
+            {
+              "id": "pedo-uam-q0108-d",
+              "text": "Terhentinya pembenihan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 31, 32",
+            "originalNumber": "27"
+          },
+          "version": "72597f73668edef50dde395bd66f58480e030984de6a7b20c3e8965f0391255f"
+        },
+        {
+          "id": "pedo-uam-q0109",
+          "code": "U109",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Indikasi space maintainer"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0109-a",
+              "text": "Gigi sulung hilang tapi gigi penggantinya masih erupsi lama"
+            },
+            {
+              "id": "pedo-uam-q0109-b",
+              "text": "Sudah tidak ada lapisan tulang"
+            },
+            {
+              "id": "pedo-uam-q0109-c",
+              "text": "Tidak ada kelainan orthodonsi"
+            },
+            {
+              "id": "pedo-uam-q0109-d",
+              "text": "ABC"
+            },
+            {
+              "id": "pedo-uam-q0109-e",
+              "text": "AC"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/(kosong) UAM 6519.pdf",
+            "location": "Halaman PDF 32",
+            "originalNumber": "28"
+          },
+          "version": "29b54a17126a3fb5e0e7e79e87ee6d19a4d6bae105174197f2454d7946ae0144"
+        },
+        {
+          "id": "pedo-uam-q0111",
+          "code": "U111",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Epinefrin dipake buat apa"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0111-a",
+              "text": "anestesi"
+            },
+            {
+              "id": "pedo-uam-q0111-b",
+              "text": "syok anafilaktik"
+            },
+            {
+              "id": "pedo-uam-q0111-c",
+              "text": "trismus"
+            },
+            {
+              "id": "pedo-uam-q0111-d",
+              "text": "depresi"
+            },
+            {
+              "id": "pedo-uam-q0111-e",
+              "text": "suntik jarum"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/1 UAM 6519 (22)_251024_041450.pdf",
+            "location": "Halaman PDF 1",
+            "originalNumber": "3"
+          },
+          "version": "8fac58f666dd78db35da2b0bae77a68b5c252b917a4f5d580057036f654f02e4"
+        },
+        {
+          "id": "pedo-uam-q0113",
+          "code": "U113",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun diantar ayahnya dengan keluhan gigi belakang atas kiri berlubang. Pemeriksaan intra oral gigi 74 karies dentin di permukaan oklusal melibatkan cusp. Direncanakan akan dilakukan restorasi dengan SSC. Bagaimanakah urutan restorasi pada kasus diatas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0113-a",
+              "text": "Preparasi, trimming, counturing, crimping, poles, sementasi"
+            },
+            {
+              "id": "pedo-uam-q0113-b",
+              "text": "Preparasi, counturing, trimming, crimping, poles, sementasi"
+            },
+            {
+              "id": "pedo-uam-q0113-c",
+              "text": "Preparasi, trimming, crimping, countering, poles, sementasi"
+            },
+            {
+              "id": "pedo-uam-q0113-d",
+              "text": "Preparasi, trimming, counturing, crimping, sementasi, poles"
+            },
+            {
+              "id": "pedo-uam-q0113-e",
+              "text": "Preparasi, counturing, trimming, crimping, sementasi, poles"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/1 UAM 6519 (22)_251024_041450.pdf",
+            "location": "Halaman PDF 2",
+            "originalNumber": "9"
+          },
+          "version": "f58b10264b3813e0b9bc2f95de8f5b553eee06829a4f03ea92225ee6a06e38c1"
+        },
+        {
+          "id": "pedo-uam-q0115",
+          "code": "U115",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bahan saluran akar yang digunakan untuk perawatan saluran akar gigi permanen muda"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0115-a",
+              "text": "Biodentine"
+            },
+            {
+              "id": "pedo-uam-q0115-b",
+              "text": "Formokresol + ZOE"
+            },
+            {
+              "id": "pedo-uam-q0115-c",
+              "text": "Caoh2 + iodoform"
+            },
+            {
+              "id": "pedo-uam-q0115-d",
+              "text": "MTA"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/1 UAM 6519 (22)_251024_041450.pdf",
+            "location": "Halaman PDF 3",
+            "originalNumber": "19"
+          },
+          "version": "2a558f2fbb8d8c346edc9b52e67575dd98261fdcff62ae8a6d95f9835b9d8f1d"
+        },
+        {
+          "id": "pedo-uam-q0117",
+          "code": "U117",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak dengan berat badan 28 kg. Akan diberikan obat dengan teknik blok pakai Lidocain 2% 1.100.000 2ml. berapa dosis maksimum yang dpt diberikan?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0117-a",
+              "text": "2 ampul"
+            },
+            {
+              "id": "pedo-uam-q0117-b",
+              "text": "2,5 ampul"
+            },
+            {
+              "id": "pedo-uam-q0117-c",
+              "text": "3 ampul"
+            },
+            {
+              "id": "pedo-uam-q0117-d",
+              "text": "1,5 ampul"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/1 UAM 6519 (22)_251024_041450.pdf",
+            "location": "Halaman PDF 4",
+            "originalNumber": "26"
+          },
+          "version": "07f945e1bb7774f3d88109e6e9addf052d9aecbeea65e3688f44b2c3e710349f"
+        },
+        {
+          "id": "pedo-uam-q0120",
+          "code": "U120",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Apa yang dilakukan setelah apeksifikasi dan akar telah terbentuk sempurna?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0120-a",
+              "text": "Membuat restorasi"
+            },
+            {
+              "id": "pedo-uam-q0120-b",
+              "text": "Perawatan endodontik konvensional"
+            },
+            {
+              "id": "pedo-uam-q0120-c",
+              "text": "Mengulang kembali prosedur"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/23 UAM 6519 GITAR 🎸.pdf",
+            "location": "Halaman PDF 3",
+            "originalNumber": "11"
+          },
+          "version": "a9a3b45c73a76bc7ece1c1f984d3bfd8c039058025bee5b117f98db93424e52a"
+        },
+        {
+          "id": "pedo-uam-q0140",
+          "code": "U140",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pemeriksaan dilakukan oleh dokter dan didapatkan tampak sakit ringan, gizi baik, anak terlihat kurang aktif, tinggi badan 90cm, suhu 38c, nadi 72/menit, tekanan darah 95/65mmHg. Pada mulut didapatkan bercak putih keabuan pada tonsil yang membesar dan hiperemis. Pada gusi didapatkan perdarahan. Diagnosis kerja dari penyakit yang dialami oleh amir adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0140-a",
+              "text": "Tonsillitis difter"
+            },
+            {
+              "id": "pedo-uam-q0140-b",
+              "text": "Stomatitis aftosa"
+            },
+            {
+              "id": "pedo-uam-q0140-c",
+              "text": "Angina plaut Vincent"
+            },
+            {
+              "id": "pedo-uam-q0140-d",
+              "text": "Tonsilitis folikarani"
+            },
+            {
+              "id": "pedo-uam-q0140-e",
+              "text": "aplastik"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 4",
+            "originalNumber": "13"
+          },
+          "version": "f24773c913a7bbd409c28a0088c535605612b8f93f6839d3a84b498a66dc59d5"
+        },
+        {
+          "id": "pedo-uam-q0143",
+          "code": "U143",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang pasien laki2 7 tahun datang ke praktek drg dengan keluhan sakit pada seluruh lidah dan gusi rahang atas juga bawah sudah 1 minggu . sudah dibawa ke dokter tpi tidak ada perbaikan. Rasa sakit menyebabkan tidak dapat makan minum sehingga berat badan turun 5kg. pada pemeriksaan klinis intraoral terlihat lesi berbentuk oval pada lidah dan gingival rahang atas bawah, tepinya merah bermutipel dan bergerombol. Ekstraoral tidak ada kelainan. Perawatan awal kasus diatas alah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0143-a",
+              "text": "Antivirus acyclovir"
+            },
+            {
+              "id": "pedo-uam-q0143-b",
+              "text": "Anti inflamasi non steroid"
+            },
+            {
+              "id": "pedo-uam-q0143-c",
+              "text": "Antibiotic"
+            },
+            {
+              "id": "pedo-uam-q0143-d",
+              "text": "Observasi"
+            },
+            {
+              "id": "pedo-uam-q0143-e",
+              "text": "Antiinflamasi steroid"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 4, 5",
+            "originalNumber": "16"
+          },
+          "version": "7a0585904f7a834d5e3d9accc943d39cc3e05cc7a57a5706cc937f7ba59e36d6"
+        },
+        {
+          "id": "pedo-uam-q0144",
+          "code": "U144",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang pasien laki2 7 tahun datang ke praktek drg dengan keluhan sakit pada seluruh lidah dan gusi rahang atas juga bawah sudah 1 minggu . sudah dibawa ke dokter tpi tidak ada perbaikan. Rasa sakit menyebabkan tidak dapat makan minum sehingga berat badan turun 5kg. pada pemeriksaan klinis intraoral terlihat lesi berbentuk oval pada lidah dan gingival rahang atas bawah, tepinya merah bermutipel dan bergerombol. Ekstraoral tidak ada kelainan. Bila kasus diatas setelah dilakukan perawatan tidak mengalami perbaikan . maka langkah selanjutnya yang tepat"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0144-a",
+              "text": "Ganti obat"
+            },
+            {
+              "id": "pedo-uam-q0144-b",
+              "text": "Oral cytological smear"
+            },
+            {
+              "id": "pedo-uam-q0144-c",
+              "text": "Oral mycological smear"
+            },
+            {
+              "id": "pedo-uam-q0144-d",
+              "text": "pemeriksaan histopatologi"
+            },
+            {
+              "id": "pedo-uam-q0144-e",
+              "text": "pemeriksaan antibody virus"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 5",
+            "originalNumber": "17"
+          },
+          "version": "9697a665fd768fa7822aab8b71148ae480169db43b62cad692c8952aec938f20"
+        },
+        {
+          "id": "pedo-uam-q0145",
+          "code": "U145",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang pasien laki2 7 tahun datang ke praktek drg dengan keluhan sakit pada seluruh lidah dan gusi rahang atas juga bawah sudah 1 minggu . sudah dibawa ke dokter tpi tidak ada perbaikan. Rasa sakit menyebabkan tidak dapat makan minum sehingga berat badan turun 5kg. pada pemeriksaan klinis intraoral terlihat lesi berbentuk oval pada lidah dan gingival rahang atas bawah, tepinya merah bermutipel dan bergerombol. Ekstraoral tidak ada kelainan. Diagnosis banding pada kasus diatas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0145-a",
+              "text": "Herpangina"
+            },
+            {
+              "id": "pedo-uam-q0145-b",
+              "text": "Beheet syndrome"
+            },
+            {
+              "id": "pedo-uam-q0145-c",
+              "text": "Stomatitis alergika"
+            },
+            {
+              "id": "pedo-uam-q0145-d",
+              "text": "Stomatitis aftosa rekuren"
+            },
+            {
+              "id": "pedo-uam-q0145-e",
+              "text": "Penyakit kaki, tangan, dan mulut"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 5",
+            "originalNumber": "18"
+          },
+          "version": "112e87ceece131505464d4880ac42a39fbd082a591e3fb3568ec3b68dea95fa8"
+        },
+        {
+          "id": "pedo-uam-q0147",
+          "code": "U147",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Gingivitis pada anak yang secara klinis ditandai dengan adanya bagian gingival yang mengalami nekrosis adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0147-a",
+              "text": "gingivitis diabetic"
+            },
+            {
+              "id": "pedo-uam-q0147-b",
+              "text": "gingivitis pubertas"
+            },
+            {
+              "id": "pedo-uam-q0147-c",
+              "text": "gingivitis logam berat"
+            },
+            {
+              "id": "pedo-uam-q0147-d",
+              "text": "gingivitis hiperplastika"
+            },
+            {
+              "id": "pedo-uam-q0147-e",
+              "text": "gingivitis hepertik akut primer"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 7",
+            "originalNumber": "24"
+          },
+          "version": "c0891a5c131a41d1e7a3f4fee7d7725d6888161be7324a44d0c4a9213409fa04"
+        },
+        {
+          "id": "pedo-uam-q0148",
+          "code": "U148",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "hal2 berikut ini adalah salah tentang penyakit periodontal pada anak"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0148-a",
+              "text": "insiden yang berat jarang terjadi pada anak2"
+            },
+            {
+              "id": "pedo-uam-q0148-b",
+              "text": "insiden yang berat sering terjadi pada anak2"
+            },
+            {
+              "id": "pedo-uam-q0148-c",
+              "text": "pada jenis tertentu factor herediter ikut berperan"
+            },
+            {
+              "id": "pedo-uam-q0148-d",
+              "text": "pada umumnya mengenai gigi insisif atau molar pertama permanen"
+            },
+            {
+              "id": "pedo-uam-q0148-e",
+              "text": "yang menyerang anak mulai usia 4 tahun adalh prePubertal Periodontitis"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 7",
+            "originalNumber": "25"
+          },
+          "version": "cf4d89b05b2c7a665a4049b42bcc056f916ce59e9a52d529c31251b03dd3956c"
+        },
+        {
+          "id": "pedo-uam-q0149",
+          "code": "U149",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan 11 tahun diantar ibunya datang ke RSGM karena bibirnya tiba-tiba membesar, tetapi tidak gatal. Dari anamnesis diketahui pasien akhir2 ini sering makan coklat dalam jumlah banyak. Pemeriksaan intraoral terlihat lidah membesar juga, dan sakit. Pemeriksaan ekstraoral terlihat bibir bawah dan bibir atas edema, licin, vesikel, tidak ada krusta, dan tidak sakit diagnosis yang paling tepat untuk kelainan pada bibir pasien tersebut adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0149-a",
+              "text": "hereditary angioneurotic edema"
+            },
+            {
+              "id": "pedo-uam-q0149-b",
+              "text": "syndrome steven Johnson"
+            },
+            {
+              "id": "pedo-uam-q0149-c",
+              "text": "acquired angioedema"
+            },
+            {
+              "id": "pedo-uam-q0149-d",
+              "text": "cheilits allergic"
+            },
+            {
+              "id": "pedo-uam-q0149-e",
+              "text": "herpes labialis"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 7",
+            "originalNumber": "26"
+          },
+          "version": "76fe6e540d040ad25f43327b45e4e7103ebbb0321ae9660d01b060d126f38ccf"
+        },
+        {
+          "id": "pedo-uam-q0150",
+          "code": "U150",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan 11 tahun diantar ibunya datang ke RSGM karena bibirnya tiba-tiba membesar, tetapi tidak gatal. Dari anamnesis diketahui pasien akhir2 ini sering makan coklat dalam jumlah banyak. Pemeriksaan intraoral terlihat lidah membesar juga, dan sakit. Pemeriksaan ekstraoral terlihat bibir bawah dan bibir atas edema, licin, vesikel, tidak ada krusta, dan tidak sakit penyebab paling tepat untuk kelainan pada bibir tersebut diatas"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0150-a",
+              "text": "defisiensi komplementer"
+            },
+            {
+              "id": "pedo-uam-q0150-b",
+              "text": "defisiensi inhibitor C1, esterase"
+            },
+            {
+              "id": "pedo-uam-q0150-c",
+              "text": "defisiensi inhibitor C2, Esterase"
+            },
+            {
+              "id": "pedo-uam-q0150-d",
+              "text": "defisiensi inhibitor C4, esterase"
+            },
+            {
+              "id": "pedo-uam-q0150-e",
+              "text": "coklat"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 7, 8",
+            "originalNumber": "27"
+          },
+          "version": "62b0863d57ca56fe4ac069e926754815736d67aa98f93ae0fc99c90b9b1c84e9"
+        },
+        {
+          "id": "pedo-uam-q0152",
+          "code": "U152",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berumur 10 tahun datang diantar ibunya ke RSGM dengan keluhan lapisan putih tebal pada dorsum lidah sejak menderita Typhoid Fever, dengan panas yang tinggi. Pemeriksaan intra oral terlihat dorsum lidah tertutup lapisan keputihan Keadaan-keadaan di bawah ini dapat menyebabkan menebalnya lapisan keputihan lidah, kecuali:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0152-a",
+              "text": "Sisa-sisa makanan"
+            },
+            {
+              "id": "pedo-uam-q0152-b",
+              "text": "Deskuamasi sel-sel epitel"
+            },
+            {
+              "id": "pedo-uam-q0152-c",
+              "text": "Bakteri-bakteri yang tersangkut di antara papilla filiformis dan fungiformis"
+            },
+            {
+              "id": "pedo-uam-q0152-d",
+              "text": "Saliva yang mengering di atas mulut"
+            },
+            {
+              "id": "pedo-uam-q0152-e",
+              "text": "Penebalan lapisan keratin"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 8",
+            "originalNumber": "29"
+          },
+          "version": "ebdf98e40ad3edbbcbb71ecb01d8081318cc715902afa2a6a8356102d7e0f020"
+        },
+        {
+          "id": "pedo-uam-q0164",
+          "code": "U164",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pertumbuhan tumor jaringan lunak karena respon yang berlebihan dari trauma:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0164-a",
+              "text": "Bohn’s nodules"
+            },
+            {
+              "id": "pedo-uam-q0164-b",
+              "text": "Pyogenic granuloma"
+            },
+            {
+              "id": "pedo-uam-q0164-c",
+              "text": "Mucocele"
+            },
+            {
+              "id": "pedo-uam-q0164-d",
+              "text": "Congenital epulis"
+            },
+            {
+              "id": "pedo-uam-q0164-e",
+              "text": "Giant cell granuloma"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 13, 14",
+            "originalNumber": "55"
+          },
+          "version": "e55709ded6bc4fb05183dc901361e3cdff1e1d07cb81f315e9062ee1733152f5"
+        },
+        {
+          "id": "pedo-uam-q0167",
+          "code": "U167",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki laki berumur 8 tahun datang diantar ibunya ke RSGM dengan keluhan gigi depan tidak ada karena jatuh dari sepeda 3 jam yang lalu. Dari data anamnesis diketahui pasien pernah mengalami benturan yang mengenai gigi depan atas 6 bulan yang lalu. pada pemeriksaan klinis ekstra oral bibir luka dan bengkak dan pemeriksaan intra oral gingival regio 11 bengkak,palpasi tidak ada krepitasi dan konsistensi jaringan keras. Pada pemeriksaan penunjang Radiografi gigi 11 masuk ke dalam tulang alveolar dan merusak soket, tidak ada gambaran fraktur pada akar dan foramen apikal gigi 11 sudah terbentuk sempurna apa perawatan gigi 11 tersebut?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0167-a",
+              "text": "Reposisi dengan tindakan alat ortho"
+            },
+            {
+              "id": "pedo-uam-q0167-b",
+              "text": "Fiksasi dengan komposit"
+            },
+            {
+              "id": "pedo-uam-q0167-c",
+              "text": "Observasi erupsi"
+            },
+            {
+              "id": "pedo-uam-q0167-d",
+              "text": "Pencabutan"
+            },
+            {
+              "id": "pedo-uam-q0167-e",
+              "text": "Replantasi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 14, 15",
+            "originalNumber": "58"
+          },
+          "version": "e3bb45a1fddcc3bdb83c5ec7088aae24c8260d176f41e336ebf3ea4231b21365"
+        },
+        {
+          "id": "pedo-uam-q0174",
+          "code": "U174",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "RO-foto pada kasus trauma gigi anterior anak mengungkapkan dibawah ini,kecuali:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0174-a",
+              "text": "adanya fraktur akar"
+            },
+            {
+              "id": "pedo-uam-q0174-b",
+              "text": "jarak garis fraktur dari pulpa"
+            },
+            {
+              "id": "pedo-uam-q0174-c",
+              "text": "Tahap perkembangan akar"
+            },
+            {
+              "id": "pedo-uam-q0174-d",
+              "text": "adanya fraktur mahkota"
+            },
+            {
+              "id": "pedo-uam-q0174-e",
+              "text": "adanya fraktur tulang alveolar"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 17",
+            "originalNumber": "70"
+          },
+          "version": "5ba0babe4c1c391e8c60c614ad90877e5fe9f6e8ba545a8eb0c62c5e110ad1e3"
+        },
+        {
+          "id": "pedo-uam-q0177",
+          "code": "U177",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Kontraindikasi pembuatan alat penahan ruang distal shoe adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0177-a",
+              "text": "pada kasus pasien DM yang kehilang dini gigi dm2 sblum gigi m1 erupsi"
+            },
+            {
+              "id": "pedo-uam-q0177-b",
+              "text": "Kasus pasien yang mempunyai kelainan darah"
+            },
+            {
+              "id": "pedo-uam-q0177-c",
+              "text": "pada keadaan dimana gigi penyanggah tidak kuat"
+            },
+            {
+              "id": "pedo-uam-q0177-d",
+              "text": "Semua benar"
+            },
+            {
+              "id": "pedo-uam-q0177-e",
+              "text": "Semua salah"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 18",
+            "originalNumber": "73"
+          },
+          "version": "dca0694f3ad60eb45d9e19eb7559b5f55c061c862247460eea594596308c11fc"
+        },
+        {
+          "id": "pedo-uam-q0178",
+          "code": "U178",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Semua dibawah ini merupakan kontraindikasi pembuatan alat penahan ruang, kecuali"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0178-a",
+              "text": "Pasien dengan kekurangan ruang yang besar sehingga memerlukan perawatan orthodonti"
+            },
+            {
+              "id": "pedo-uam-q0178-b",
+              "text": "Bila tidak ada selapis tulang alveolar yang menutupi gigi yang akan erupsi"
+            },
+            {
+              "id": "pedo-uam-q0178-c",
+              "text": "Bila ada kelainan orthodonti"
+            },
+            {
+              "id": "pedo-uam-q0178-d",
+              "text": "Bila gigi tetap pengganti mengalami agenesis"
+            },
+            {
+              "id": "pedo-uam-q0178-e",
+              "text": "pada pencabutan gigi sulung dan gigi tetap pengganti yang sedang erupsi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 18",
+            "originalNumber": "74"
+          },
+          "version": "77d8f0d6d1ca2f8c5d6f7ec52868701ec44c877bbfad7ad6849f147b36796dcb"
+        },
+        {
+          "id": "pedo-uam-q0182",
+          "code": "U182",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan usia 4 tahun dating dengan keluhan gigi depan atassering bengkak. Pemeriksaan klinis menunjukan berat badan 19 kg. gigi 62, 61, 51 dan 52 dengan diagnosis radiks. Gigi tersebut akan dilakukan pencabutan dengan menggunakan teknik blok dengan lidocain 2% 1:100.000 mL Apakah komplikasi yang mungkin terjadi pada tindakan anastesi jika pemberiannya melebihi dosis maksimum:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0182-a",
+              "text": "Synkop"
+            },
+            {
+              "id": "pedo-uam-q0182-b",
+              "text": "Urtikaria"
+            },
+            {
+              "id": "pedo-uam-q0182-c",
+              "text": "Hipertensi"
+            },
+            {
+              "id": "pedo-uam-q0182-d",
+              "text": "Hipergikemia"
+            },
+            {
+              "id": "pedo-uam-q0182-e",
+              "text": "Cardiac arrest"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 30",
+            "originalNumber": "8"
+          },
+          "version": "7f26343c1bd7d7424ef4cfcbba659bc74c7c996e64f590afe495c0daf1661514"
+        },
+        {
+          "id": "pedo-uam-q0186",
+          "code": "U186",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Gigi permanen muda yang mengalami trauma dan menyebabkan terbukanya pulpa panjang lebih dari 1mm merupakan indikasi perawatan"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0186-a",
+              "text": "Pulp capping direk"
+            },
+            {
+              "id": "pedo-uam-q0186-b",
+              "text": "Pulp capping indirek"
+            },
+            {
+              "id": "pedo-uam-q0186-c",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-uam-q0186-d",
+              "text": "Apeksifikasi"
+            },
+            {
+              "id": "pedo-uam-q0186-e",
+              "text": "Pulpotomi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 29",
+            "originalNumber": "3"
+          },
+          "version": "ca30134f57dd50b995c2ab7b4775987043bae29a775690f1d621dc05b4061c7e"
+        },
+        {
+          "id": "pedo-uam-q0189",
+          "code": "U189",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "kasus yang memerlukan rujukan adalah berikut"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0189-a",
+              "text": "DHE"
+            },
+            {
+              "id": "pedo-uam-q0189-b",
+              "text": "kista traumatik"
+            },
+            {
+              "id": "pedo-uam-q0189-c",
+              "text": "pencabutan sederhana"
+            },
+            {
+              "id": "pedo-uam-q0189-d",
+              "text": "penambalan kelas II"
+            },
+            {
+              "id": "pedo-uam-q0189-e",
+              "text": "insisi abses"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 31",
+            "originalNumber": "14"
+          },
+          "version": "7cf68aefa469dd0738842c5fc62914da6335e9d260c7ec3e6b9feffc355602f0"
+        },
+        {
+          "id": "pedo-uam-q0190",
+          "code": "U190",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Perwatan Pulp capping Gigi permanen muda, keberhasilan dapat diliat dari. kecuali"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0190-a",
+              "text": "Kavitas Menjadi keras"
+            },
+            {
+              "id": "pedo-uam-q0190-b",
+              "text": "Masih Vital dan sehat"
+            },
+            {
+              "id": "pedo-uam-q0190-c",
+              "text": "terbentuk Dentin sekunder"
+            },
+            {
+              "id": "pedo-uam-q0190-d",
+              "text": "Terbentuk kalsific barier"
+            },
+            {
+              "id": "pedo-uam-q0190-e",
+              "text": "Gigi tidak ada keluhan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 32",
+            "originalNumber": "15"
+          },
+          "version": "97bf7702af0dac94d7717c3f438071c294a52902d67bc3e859e4a37acb9a69a2"
+        },
+        {
+          "id": "pedo-uam-q0191",
+          "code": "U191",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Indikasi Perawatan pulpotomi pada gigi permanen muda sebagai berikut kecuali"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0191-a",
+              "text": "Pulpa terbuka oleh karena proses instrumental"
+            },
+            {
+              "id": "pedo-uam-q0191-b",
+              "text": "Pulpa terbuka oleh karena proses karies"
+            },
+            {
+              "id": "pedo-uam-q0191-c",
+              "text": "Gigi masih vital dan Sehat"
+            },
+            {
+              "id": "pedo-uam-q0191-d",
+              "text": "apical akar sudah terbentuk sempurna"
+            },
+            {
+              "id": "pedo-uam-q0191-e",
+              "text": "tidak ada Keluhan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 32",
+            "originalNumber": "16"
+          },
+          "version": "e237114728d27845124d3e2a80b649a7546d1ea6725508e807181894a8f9ef6b"
+        },
+        {
+          "id": "pedo-uam-q0192",
+          "code": "U192",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pada gigi yang berisiko tinggi seperti ceruk dan fissure yang dalam jenis gel fluor yang dipilih adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0192-a",
+              "text": "SnF2"
+            },
+            {
+              "id": "pedo-uam-q0192-b",
+              "text": "Apf"
+            },
+            {
+              "id": "pedo-uam-q0192-c",
+              "text": "NaF"
+            },
+            {
+              "id": "pedo-uam-q0192-d",
+              "text": "CPP-ACP"
+            },
+            {
+              "id": "pedo-uam-q0192-e",
+              "text": "Amine fluoride"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 32",
+            "originalNumber": "1"
+          },
+          "version": "5fb440531ce48c108baf5fb53578fbe100fec22e826ebc9136a3ebafe4fbc9d3"
+        },
+        {
+          "id": "pedo-uam-q0194",
+          "code": "U194",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Indikasi surgical exposure of crown adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0194-a",
+              "text": "Gigi yang tidak erupsi dalam lengkung rahang dalam waktu yang cukup lama"
+            },
+            {
+              "id": "pedo-uam-q0194-b",
+              "text": "Gigi yang susunan nya baik sehingga dapat erupsi"
+            },
+            {
+              "id": "pedo-uam-q0194-c",
+              "text": "Gigi terhalang oleh gigi lain"
+            },
+            {
+              "id": "pedo-uam-q0194-d",
+              "text": "Gigi sulung yang tidak tanggal secara normal dan tidak dapat diesktrasi dengan tang biasa"
+            },
+            {
+              "id": "pedo-uam-q0194-e",
+              "text": "Tidak dibutuhkan dalam susunan gigi geligi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 32",
+            "originalNumber": "1"
+          },
+          "version": "134c0b5636f95757cf71614a9e8c9c53e262f34cceb9b11d42ca7fa187e15159"
+        },
+        {
+          "id": "pedo-uam-q0195",
+          "code": "U195",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Apabila melakukan tindakan pencabutan pada penderita penyakit jantung maka perlu diberikan"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0195-a",
+              "text": "Antibiotik sebelum pencabutan"
+            },
+            {
+              "id": "pedo-uam-q0195-b",
+              "text": "Analgesik sebelum dan setelah pencabutan"
+            },
+            {
+              "id": "pedo-uam-q0195-c",
+              "text": "Antibiotik sebelum dan setelah pencabutan"
+            },
+            {
+              "id": "pedo-uam-q0195-d",
+              "text": "Antialergi sebelum pencabutan"
+            },
+            {
+              "id": "pedo-uam-q0195-e",
+              "text": "Anti pendarahan sebelum pencabutan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 32, 33",
+            "originalNumber": "1"
+          },
+          "version": "9e4ba991c8b4b72454935046cc74406ef845f0c7e945b225e9b7be0c8d31599c"
+        },
+        {
+          "id": "pedo-uam-q0196",
+          "code": "U196",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Perawatan Pulp Capping GP muda, keberhasilan dapat dilihat dari"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0196-a",
+              "text": "Kavitas menjadi keras"
+            },
+            {
+              "id": "pedo-uam-q0196-b",
+              "text": "Masih Vital dan sehat"
+            },
+            {
+              "id": "pedo-uam-q0196-c",
+              "text": "Dentin tersier"
+            },
+            {
+              "id": "pedo-uam-q0196-d",
+              "text": "Terbentuk kalsific barier"
+            },
+            {
+              "id": "pedo-uam-q0196-e",
+              "text": "Gigi tidak ada keluhan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 33",
+            "originalNumber": "1"
+          },
+          "version": "c543079776b3aacee72c525b33112c2474e2da6e9bacf199bd43453db327a43f"
+        },
+        {
+          "id": "pedo-uam-q0197",
+          "code": "U197",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Hal – hal yang menyebabkan kegagalan perawatan fissure sealant kecuali"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0197-a",
+              "text": "Kontaminasi saliva"
+            },
+            {
+              "id": "pedo-uam-q0197-b",
+              "text": "Remineralisasi microspaces"
+            },
+            {
+              "id": "pedo-uam-q0197-c",
+              "text": "Kontaminasi minyak dari syringe"
+            },
+            {
+              "id": "pedo-uam-q0197-d",
+              "text": "Aplikasi fluor pasca perawatan fissure sealant"
+            },
+            {
+              "id": "pedo-uam-q0197-e",
+              "text": "Aplikasi fluor pre-perawatan fissure sealant"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 33",
+            "originalNumber": "7"
+          },
+          "version": "904a97b3d22f5820379b2033c9c0e7e32c31ca5d1df62d9a3926cd4b2d7c1aa5"
+        },
+        {
+          "id": "pedo-uam-q0200",
+          "code": "U200",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Gigi 85 ada sisa akar, anaknya kesakitan dan ada ulkus di mukosa samping 85 itu diagnosisnya apa"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0200-a",
+              "text": "apical fenestrasi"
+            },
+            {
+              "id": "pedo-uam-q0200-b",
+              "text": "persistensi radix"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/dr tasya.pdf",
+            "location": "Halaman PDF 26",
+            "originalNumber": "12"
+          },
+          "version": "d7d61a1ae2f22a609d1313421ba24436a2b7871aa0ca3b8e23710c4782ff90e4"
+        },
+        {
+          "id": "pedo-uam-q0209",
+          "code": "U209",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pernyataan di bwh ini adalah indikasi SSC kecuali"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0209-a",
+              "text": "Karies email gigi m sulung pada penderita cacat mental"
+            },
+            {
+              "id": "pedo-uam-q0209-b",
+              "text": "pada gigi yang telah mnglami perawatan pulpa"
+            },
+            {
+              "id": "pedo-uam-q0209-c",
+              "text": "Karies luas pada gigi m sulung yang akan diganti dalam waktu 6 bulan"
+            },
+            {
+              "id": "pedo-uam-q0209-d",
+              "text": "Pada penderita karies yang mengalami perubahan dimensi vertikal"
+            },
+            {
+              "id": "pedo-uam-q0209-e",
+              "text": "Pada penderita bruxism berat"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 29",
+            "originalNumber": "14"
+          },
+          "version": "9948d57ccba6938a6cdc72ecd90cb30df86a5d97c8f2a98b34a64b2689148d59"
+        },
+        {
+          "id": "pedo-uam-q0212",
+          "code": "U212",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bahan pengisi pada perawatan pulpotomi gigi sulung adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0212-a",
+              "text": "Oxpara pasta"
+            },
+            {
+              "id": "pedo-uam-q0212-b",
+              "text": "Putrex"
+            },
+            {
+              "id": "pedo-uam-q0212-c",
+              "text": "Zno eugenol + fomokresol"
+            },
+            {
+              "id": "pedo-uam-q0212-d",
+              "text": "Zno eugenol"
+            },
+            {
+              "id": "pedo-uam-q0212-e",
+              "text": "Putri dumor"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 30",
+            "originalNumber": "35"
+          },
+          "version": "03468aa3abc77ce694da0cbf2aca497d1a776c5ddde8c1efc6c96219e507feed"
+        },
+        {
+          "id": "pedo-uam-q0213",
+          "code": "U213",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Keuntungan dari bahan tumpat gic adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0213-a",
+              "text": "Kuat menahan tekanan kunyah"
+            },
+            {
+              "id": "pedo-uam-q0213-b",
+              "text": "Dapat melepaskan fluor"
+            },
+            {
+              "id": "pedo-uam-q0213-c",
+              "text": "Manipulasi mudah"
+            },
+            {
+              "id": "pedo-uam-q0213-d",
+              "text": "Menyerap cairan mulut"
+            },
+            {
+              "id": "pedo-uam-q0213-e",
+              "text": "Murah"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 31",
+            "originalNumber": "42"
+          },
+          "version": "c196846f9e35914fbf323b011801e67fbf3e4b80a63f884d1ee8299f5910aade"
+        },
+        {
+          "id": "pedo-uam-q0216",
+          "code": "U216",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan 6 tahun datang dengan keluhan gigi bawah kanan ngilu saat minum air dingin. Pada pemeriksaan klinis tampak gigi 84 karies dentin dalam yang mengenai lebih dari ½ permukaan oklusal. Tampak pada gigi 65 ada gigi dengan karies besar dan tes sondasi (-), tes kloro ethyl (-), perkusi (-). Apabila pada pemberisihan karies gigi 84 ada darah merembes di atap pulpa maka perawatan yang dilakukan pada gigi 84 adalah?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0216-a",
+              "text": "Penambalan dengan ionomer kaca"
+            },
+            {
+              "id": "pedo-uam-q0216-b",
+              "text": "Direct pulp capping"
+            },
+            {
+              "id": "pedo-uam-q0216-c",
+              "text": "Indirect pulpcaping"
+            },
+            {
+              "id": "pedo-uam-q0216-d",
+              "text": "Pulpotomy"
+            },
+            {
+              "id": "pedo-uam-q0216-e",
+              "text": "PSA / ekstraksi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 34",
+            "originalNumber": "7"
+          },
+          "version": "eba7749650ecf2408db86273d583fa9a1d5cd0e42c47463ec2265271e333dff8"
+        },
+        {
+          "id": "pedo-uam-q0217",
+          "code": "U217",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laku-lai umur 9 tahun diantar ibunya dengan keluhan gigi belakang bawah kanan berlubang besar dan ngilu bila kemasukan makanan. Pemeriksaan intraoral gigi 85 karies media pada permukaan oklusal, mesial, dan lingual. Apakah rencana perawatan yang tepat pada kasus diatas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0217-a",
+              "text": "Restorasi resin komposit"
+            },
+            {
+              "id": "pedo-uam-q0217-b",
+              "text": "Stainless steel crown"
+            },
+            {
+              "id": "pedo-uam-q0217-c",
+              "text": "PRR GIC/Kompomer"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 34",
+            "originalNumber": "8"
+          },
+          "version": "dc8b3703aaed5bb690ac58ff52ed095f94850eb5e2f4436b5fe40241d9b35996"
+        },
+        {
+          "id": "pedo-uam-q0220",
+          "code": "U220",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pada permukaan manakah bahan pelindung pulpa diletakkan?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0220-a",
+              "text": "Seluruh permukaan kavitas"
+            },
+            {
+              "id": "pedo-uam-q0220-b",
+              "text": "Dinding kavitas"
+            },
+            {
+              "id": "pedo-uam-q0220-c",
+              "text": "Sudut kavitas"
+            },
+            {
+              "id": "pedo-uam-q0220-d",
+              "text": "Dasar kavitas"
+            },
+            {
+              "id": "pedo-uam-q0220-e",
+              "text": "Tepi kavitas"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 37",
+            "originalNumber": "33"
+          },
+          "version": "0de794475a20d4249b0d51f6d2a4d6977ac4c7c9a94e4234e38038b6b048cd0e"
+        },
+        {
+          "id": "pedo-uam-q0223",
+          "code": "U223",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan usia 4 tahun datang diantar ibunya ke klinik gigi dengan keluhan gigi depan atas kanan dan kiri berlubang dan ngilu bila minum dingin. Pemeriksaan intraoral gigi 51 dan 61 karies dentin melibatkan labial, mesial dan palatal Apakah bahan restorasi yang tepat untuk kasus diatas:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0223-a",
+              "text": "Kompomer"
+            },
+            {
+              "id": "pedo-uam-q0223-b",
+              "text": "Stainless steel crown"
+            },
+            {
+              "id": "pedo-uam-q0223-c",
+              "text": "Glass ionomer cement"
+            },
+            {
+              "id": "pedo-uam-q0223-d",
+              "text": "Selluloid crown dengan kompomer"
+            },
+            {
+              "id": "pedo-uam-q0223-e",
+              "text": "Seluloid crown dengan resin komposit"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 39",
+            "originalNumber": "43"
+          },
+          "version": "bedc36af8dd4f0e9fb02dd16fa9ac42182cc2cbd28a20179c4dbce34a7aeb93f"
+        },
+        {
+          "id": "pedo-uam-q0224",
+          "code": "U224",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki 7 tahun diantar ibunya ke RSGM dengan keluhan gigi belakang bawah kanan berlubang dan ngilu bila minum dingin. Pemeriksaan intraoral gigi 84 karies dentin pada permukaan oklusal. Direncanakan akan dilakukan restorasi dengan bahan glass ionomer cement. Apakah konsistensi bahan restorasi yang tepat untuk kasus diatas:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0224-a",
+              "text": "Cair"
+            },
+            {
+              "id": "pedo-uam-q0224-b",
+              "text": "Pasta"
+            },
+            {
+              "id": "pedo-uam-q0224-c",
+              "text": "Keras"
+            },
+            {
+              "id": "pedo-uam-q0224-d",
+              "text": "Encer"
+            },
+            {
+              "id": "pedo-uam-q0224-e",
+              "text": "Dempul"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 39",
+            "originalNumber": "44"
+          },
+          "version": "3e21ebb92783a37864d7b229dd015c7259fe5bf597794f3187808cabe2042eb7"
+        },
+        {
+          "id": "pedo-uam-q0225",
+          "code": "U225",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Pada keadaan normal umumnya gigi insisivus permanen muda akan erupsi setelah:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0225-a",
+              "text": "Panjang akar terbentuk seluruhnya"
+            },
+            {
+              "id": "pedo-uam-q0225-b",
+              "text": "Panjang akar terbentuk 2/3"
+            },
+            {
+              "id": "pedo-uam-q0225-c",
+              "text": "Panjang akar terbentuk 1/2"
+            },
+            {
+              "id": "pedo-uam-q0225-d",
+              "text": "Panjang akar terbentuk 1/3"
+            },
+            {
+              "id": "pedo-uam-q0225-e",
+              "text": "Panjang akar terbentuk 1/4"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 39",
+            "originalNumber": "45"
+          },
+          "version": "8ba928e37007daf1c13a5c0dcd8489c06a104a942fb1d8a52dcd7067d49e107e"
+        },
+        {
+          "id": "pedo-uam-q0228",
+          "code": "U228",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 7 tahun diantar ibunya ke RSGM dengan keluhan gigi belakang bawah kanan berlubang dan ngilu bila minum air dingin. Pemeriksaan intra oral gigi 84 karies dentin pada permukaan oklusal. Direncanakan akan dilakukan restorasi dengan bahan GIC. Bagaimana tahapan restorasi untuk kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0228-a",
+              "text": "Aduk bahan tumpat, aplikasi kedalam kavitas, varnish, cek oklusi"
+            },
+            {
+              "id": "pedo-uam-q0228-b",
+              "text": "Dentin conditioner, aduk bahan tumpat, aplikasi ke kavitas, varnish, cek oklusi"
+            },
+            {
+              "id": "pedo-uam-q0228-c",
+              "text": "Dentin conditioner, cuci, keringkan, aduk bahan tumpat, aplikasi ke kavitas, cek oklusi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 41",
+            "originalNumber": "52"
+          },
+          "version": "2acea0cb30987aa80604e9382639a164ab4c43e574a7af8201a1eb3b228fa627"
+        },
+        {
+          "id": "pedo-uam-q0229",
+          "code": "U229",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki-laki berusia 8 tahun diantar ibunya dengan keluhan gigi blakang atas kiri berlubang dan sering terselip makanan. Pemeriksaan intraoral gigi 65 karies dentin pada permukaan mesioklusal. Apakah bahan restorasi yang tepat untuk kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0229-a",
+              "text": "Amalgam"
+            },
+            {
+              "id": "pedo-uam-q0229-b",
+              "text": "Kompomer"
+            },
+            {
+              "id": "pedo-uam-q0229-c",
+              "text": "Resin komposit"
+            },
+            {
+              "id": "pedo-uam-q0229-d",
+              "text": "Glass ionomer cement tipe I"
+            },
+            {
+              "id": "pedo-uam-q0229-e",
+              "text": "Glass ionomer cement tipe II"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 41",
+            "originalNumber": "53"
+          },
+          "version": "7ad68a4b13628e70e1c890693ac0cafb5a8f995743846e479ef0109a7ae4248d"
+        },
+        {
+          "id": "pedo-uam-q0231",
+          "code": "U231",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 7 tahun di antar ibunya ke RSGM dengan keluhan gigi belakang bawah kiri berlubang dan ngilu bila minum dingin dan panas. Pemeriksaan intraoral gigi 75 karies dentin pada permukaan oklusal. Apakah bahan restorasi yang tepat untuk kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0231-a",
+              "text": "Semen fosfat"
+            },
+            {
+              "id": "pedo-uam-q0231-b",
+              "text": "Resin komposit"
+            },
+            {
+              "id": "pedo-uam-q0231-c",
+              "text": "Zinc oxide eugenol"
+            },
+            {
+              "id": "pedo-uam-q0231-d",
+              "text": "Glass ionomer tipe I"
+            },
+            {
+              "id": "pedo-uam-q0231-e",
+              "text": "Glass ionomer tipe IX"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 41, 42",
+            "originalNumber": "56"
+          },
+          "version": "8bfdd2dd754be8f1d39926ac3b2fe7d52c0d82f93a0aa7a1e83a6b5d2d3f0c03"
+        },
+        {
+          "id": "pedo-uam-q0233",
+          "code": "U233",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun datang dengan keluhan gig bawah kanannya ngilu saat minum air dingin. Pada pemeriksaan klinis tampak gigi 84 karies dentin dalam yang mengenai lebih dari setengah permukaan oklusal. Tampak pada gigi 65 ada gigi dengan karies yang besar dan test sondasi (-), test chlorethyl (-), test perkusi (-). Saat melakukan amputasi pulpa bila pada gigi 84 dilakukan perawatan pulpotomi terjadi pendarahan berlebihan dan berwarna merah tua maka rencana perawatan harus di ubah menjadi perawatan?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0233-a",
+              "text": "Apeksifikasi"
+            },
+            {
+              "id": "pedo-uam-q0233-b",
+              "text": "Pulpektomi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 42",
+            "originalNumber": "58"
+          },
+          "version": "13c53ad9f1da845d1c287d70b8366e23221c5bce3c9cae3624ca7a671c0fa7b2"
+        },
+        {
+          "id": "pedo-uam-q0235",
+          "code": "U235",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun datang dengan keluhan gigi bawah kanannya ngilu saat minum air dingin. Pada pemeriksaan klinis tampak gigi 84 karies dentin dalam yang mengenai lebih dari setengah permukaan oklusal. Tampak pada gigi 65 ada gigi dengan karies yang besar dan test sondasi (-), tes chloretyl (-), tes perkusi (-). Perawatan pada gigi 84 adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0235-a",
+              "text": "Perawatan dengan stainless steel crown"
+            },
+            {
+              "id": "pedo-uam-q0235-b",
+              "text": "Penambalan dengan amalgam"
+            },
+            {
+              "id": "pedo-uam-q0235-c",
+              "text": "Penambalan dengan komposit"
+            },
+            {
+              "id": "pedo-uam-q0235-d",
+              "text": "Perawatan pulpotomi"
+            },
+            {
+              "id": "pedo-uam-q0235-e",
+              "text": "Perawatan pulpektomi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 43",
+            "originalNumber": "64"
+          },
+          "version": "31178bca141f57a54577829e94a4d9e0638068461d414f579976ef7184d9a8b5"
+        },
+        {
+          "id": "pedo-uam-q0236",
+          "code": "U236",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun datang dengan keluhan gigi bawah kanannya ngilu saat minum air dingin. Pada pemeriksaan klinis tampak gigi 84 karies dentin dalam yang mengenai lebih dari setengah permukaan oklusal. Tampak pada gigi 65 ada gigi dengan karies yang besar dan test sondasi (-), tes chloretyl (-), tes perkusi (-). Periode kritis untuk mengevaluasi ulang perawatan pulpotomi adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0236-a",
+              "text": "6 minggu"
+            },
+            {
+              "id": "pedo-uam-q0236-b",
+              "text": "1 bulan"
+            },
+            {
+              "id": "pedo-uam-q0236-c",
+              "text": "3 bulan"
+            },
+            {
+              "id": "pedo-uam-q0236-d",
+              "text": "6-12 bulan"
+            },
+            {
+              "id": "pedo-uam-q0236-e",
+              "text": "12 bulan"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 43, 44",
+            "originalNumber": "65"
+          },
+          "version": "6f96d9626d053b9a352a4d5b638a8bea061750608eee7a6e6bad94a3656fe9ac"
+        },
+        {
+          "id": "pedo-uam-q0242",
+          "code": "U242",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang perempuan 30 tahun datang dengan keluhan gigi belakang bawah kanan sering terselip makanan. Pada gigi 46 terdapat tumpatan resin komposit mesial berlebih pada gingival proksimal. Masalah yang dialami pasien adalah..."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0242-a",
+              "text": "Karies sekunder"
+            },
+            {
+              "id": "pedo-uam-q0242-b",
+              "text": "Terjadi diskolorasi"
+            },
+            {
+              "id": "pedo-uam-q0242-c",
+              "text": "Seharusnya pakai matriks di proksimal"
+            },
+            {
+              "id": "pedo-uam-q0242-d",
+              "text": "Nyeri pulpa gigi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM PEDO 2023.pdf",
+            "location": "Halaman PDF 2",
+            "originalNumber": "12"
+          },
+          "version": "3748ce55a80addba0a2e25e34d462dfabfaea73518ca24548029fa1cceeda53b"
+        },
+        {
+          "id": "pedo-uam-q0243",
+          "code": "U243",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Etiologi penyakit Alkaptonuria, Congenital Erythropoitic porphyria, Congenital Hyperbilirubinaemia ..."
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0243-a",
+              "text": "Metabolik"
+            },
+            {
+              "id": "pedo-uam-q0243-b",
+              "text": "Inherited"
+            },
+            {
+              "id": "pedo-uam-q0243-c",
+              "text": "Iatrogenik"
+            },
+            {
+              "id": "pedo-uam-q0243-d",
+              "text": "Idiopatik"
+            },
+            {
+              "id": "pedo-uam-q0243-e",
+              "text": "Traumatik"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM PEDO 2023.pdf",
+            "location": "Halaman PDF 2, 3",
+            "originalNumber": "15"
+          },
+          "version": "85a8f90451353789da5d3b5320651cf45a99e5aaecec3e9d60cb47b153a99b80"
+        },
+        {
+          "id": "pedo-uam-q0254",
+          "code": "U254",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bagaimana teknik ekstraksi gigi anterior atas?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/1 UAM 6519 (22)_251024_041450.pdf",
+            "location": "Halaman PDF 5",
+            "originalNumber": "30"
+          },
+          "version": "e0cf94802f6b75336c3a0d14ea568e95faaa0110437014eb43c498e0800a1c7f"
+        },
+        {
+          "id": "pedo-uam-q0258",
+          "code": "U258",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Gigi 74 akan dicabut dan molar pertama permanen sudah erupsi. Alat penahan ruang apa yang sesuai?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/23 UAM 6519 GITAR 🎸.pdf",
+            "location": "Halaman PDF 5",
+            "originalNumber": "29"
+          },
+          "version": "56ffdeb255e1d1f537d17c753216087ea90d37d3fb0a888ca67e84b9b7292d55"
+        },
+        {
+          "id": "pedo-uam-q0272",
+          "code": "U272",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Beda gigi sulung dan gigi permanen antara lain:"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0272-a",
+              "text": "Kontak proksimal gigi sulung merupakan kontak titik"
+            },
+            {
+              "id": "pedo-uam-q0272-b",
+              "text": "Tanduk pulpa gigi sulung lebih tinggi dibanding gigi tetap"
+            },
+            {
+              "id": "pedo-uam-q0272-c",
+              "text": "Lantai pulpa gigi sulung lebih tebal dibandingkan gigi tetap"
+            },
+            {
+              "id": "pedo-uam-q0272-d",
+              "text": "Gigi sulung lebih kuning dibandingkan gigi tetap"
+            },
+            {
+              "id": "pedo-uam-q0272-e",
+              "text": "Enamel rods gigi sulung di daerah servikal horizontal"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 37",
+            "originalNumber": "34"
+          },
+          "version": "aacdeb1d126525c2bfcf95be34a2e948f336440f0de70ef5b41e59ef78ebd3c9"
+        },
+        {
+          "id": "pedo-uam-q0273",
+          "code": "U273",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak laki laki usia 8 tahun diantar ibunya dengan keluhan gigi belakang atas kiri berlubang dan sering terselip makanan. Pemeriksaan intraoral gigi 65 karies dentin pada pemeriksaan mesioklusal. Direncanakan akan dilakukan restorasi dengan bahan kompomer. Apakah keunggulan bahan restorasi di atas dibandingkan dengan resin komposit?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0273-a",
+              "text": "kekerasan lebih baik"
+            },
+            {
+              "id": "pedo-uam-q0273-b",
+              "text": "translusensi lebih baik"
+            },
+            {
+              "id": "pedo-uam-q0273-c",
+              "text": "permukaan poles lebih baik"
+            },
+            {
+              "id": "pedo-uam-q0273-d",
+              "text": "lebih banyak pilihan warna"
+            },
+            {
+              "id": "pedo-uam-q0273-e",
+              "text": "penggunaan non rinse conditioner"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 34",
+            "originalNumber": "6"
+          },
+          "version": "dfec9bf71d19241c04016c9cabd463b2084ff2fb5ced46b20ec14e91a9c37ea6"
+        },
+        {
+          "id": "pedo-uam-q0277",
+          "code": "U277",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Apa pertimbangan penggunaan alat penahan ruang pada kehilangan gigi 74 dan 84?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 19",
+            "originalNumber": "4"
+          },
+          "version": "41bac173800f5037370653917ac081a98153c238602eef7c5deca7af6a03a9fa"
+        },
+        {
+          "id": "pedo-uam-q0285",
+          "code": "U285",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Gigi mengalami ekstrusi dan goyang derajat 4. Apa perawatan yang sesuai?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 21",
+            "originalNumber": "30"
+          },
+          "version": "3822ddf3eb64466420c792de685847d1f56bef1fb5a5735d36f34dea6ca2dcae"
+        },
+        {
+          "id": "pedo-uam-q0298",
+          "code": "U298",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang laki-laki 7 tahun datang ke RSGM bersama ibunya dengan keluhan gigi kanan bawah sering bengkak dan sakit. Pada pemeriksaan gigi 36 karies melibatkan furkasi dan direncanakan dilakukan pencabutan. Anamesis diketahui pasien tidak memiliki riwayat alergi. Apakah teknik anastesi untuk kasus diatas"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0298-a",
+              "text": "Teknik infiltrasi interdental papilla"
+            },
+            {
+              "id": "pedo-uam-q0298-b",
+              "text": "Teknik infiltrasi bukal dan lingual"
+            },
+            {
+              "id": "pedo-uam-q0298-c",
+              "text": "Teknik blok nasopalatinus"
+            },
+            {
+              "id": "pedo-uam-q0298-d",
+              "text": "Teknik blok mandibular"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 28, 29",
+            "originalNumber": "49"
+          },
+          "version": "bd6883c2f4f50eb934434a623e88905640f728d05453022713d5ff843c55e6b2"
+        },
+        {
+          "id": "pedo-uam-q0306",
+          "code": "U306",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Gigi 11 fraktur pada sepertiga tengah mahkota dan pembentukan akar belum sempurna. Apa perawatan yang sesuai?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/dr tasya.pdf",
+            "location": "Halaman PDF 26",
+            "originalNumber": "2"
+          },
+          "version": "bca5fc65c4780f8060eb40b2971e619fb27c1c13ccf0758a5f1dbe35aafa7827"
+        },
+        {
+          "id": "pedo-uam-q0309",
+          "code": "U309",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Anak 9 tahun, mengalami nyeri saat minum dingin, ditemukan karies dengan profunda tertutup pada gigi 36 , saat preparasi terjadi perforasi pinpoint 1mm, rencana perawatan?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/dr tasya.pdf",
+            "location": "Halaman PDF 26",
+            "originalNumber": "13"
+          },
+          "version": "478a9d290b0cbcd0ba4ef90f350d2acf2595b1a75308a42fe5ea3f4be4a13fd9"
+        },
+        {
+          "id": "pedo-uam-q0310",
+          "code": "U310",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Anak 8 tahun, mengalami sakit pada gigi 46 saat makan karena makanannya masuk, di pemeriksaan klinis terdapat karies profunda tertutup, rencana perawatan?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/dr tasya.pdf",
+            "location": "Halaman PDF 26",
+            "originalNumber": "14"
+          },
+          "version": "65c8b429cf8c426a40e4050b2403e9e6e22dc3c536c681fcd515a40e56dab0ea"
+        },
+        {
+          "id": "pedo-uam-q0313",
+          "code": "U313",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Menurut klasifikasi Ellis dan Davey, avulsi gigi 51 termasuk kelas berapa?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/dr tasya.pdf",
+            "location": "Halaman PDF 27",
+            "originalNumber": "25"
+          },
+          "version": "4c439aa26278d4bed0969f6d293a0c652b8be901c606f651912ed7168882faa9"
+        },
+        {
+          "id": "pedo-uam-q0318",
+          "code": "U318",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bahan obat yang digunakan saat perawatan pulp capping direk gigi permanen muda adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0318-a",
+              "text": "Aquades"
+            },
+            {
+              "id": "pedo-uam-q0318-b",
+              "text": "Sodium hipoklorit"
+            },
+            {
+              "id": "pedo-uam-q0318-c",
+              "text": "NaOcl"
+            },
+            {
+              "id": "pedo-uam-q0318-d",
+              "text": "MTA"
+            },
+            {
+              "id": "pedo-uam-q0318-e",
+              "text": "Ca(OH)2"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/dr tasya.pdf",
+            "location": "Halaman PDF 115",
+            "originalNumber": "3"
+          },
+          "version": "48d71602120fbe7ecf7bd6710172cfcee2b24e8c04aa10c96b77f476da9c4b17"
+        },
+        {
+          "id": "pedo-uam-q0321",
+          "code": "U321",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Kapan periode kritis untuk mengevaluasi perawatan pulpektomi?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 30",
+            "originalNumber": "25"
+          },
+          "version": "4715fc0df40cdd563cf74f643ccc9a7a3dbc9a3474416245aaaafec904478bb1"
+        },
+        {
+          "id": "pedo-uam-q0325",
+          "code": "U325",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Perawatan apa yang sesuai untuk karies pada pit dan fisura?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 30",
+            "originalNumber": "29"
+          },
+          "version": "1e9d69cd2c11f3dcf88728decb1d71363e990e76a0a692528d70955f97a44206"
+        },
+        {
+          "id": "pedo-uam-q0331",
+          "code": "U331",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bahan restorasi apa yang sesuai untuk karies kelas III?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 31",
+            "originalNumber": "40"
+          },
+          "version": "58dbb657f3a49189f63318f9fdef81c37623b66047a76002741a90cb0f05440f"
+        },
+        {
+          "id": "pedo-uam-q0335",
+          "code": "U335",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bahan restorasi apa yang sesuai untuk karies dentin pada gigi molar sulung?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 31",
+            "originalNumber": "50"
+          },
+          "version": "efa9624812c9748c1d6f21737778a21cde848ee3c7778014c2f974ca5b644f50"
+        },
+        {
+          "id": "pedo-uam-q0342",
+          "code": "U342",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "keadaan berikut yang bukan merupakan indikasi perawatan pulpotomi pada gigi permanen muda adalah?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0342-a",
+              "text": "Pulpa terbuka oleh karena proses karies dan gejala pulpitis"
+            },
+            {
+              "id": "pedo-uam-q0342-b",
+              "text": "Gigi vital, sehat, dan apeks masih terbuka lebar"
+            },
+            {
+              "id": "pedo-uam-q0342-c",
+              "text": "Pulpa terbuka oleh karena proses instrumentasi"
+            },
+            {
+              "id": "pedo-uam-q0342-d",
+              "text": "Daerah peri apical tidak terdapat radiolusensi"
+            },
+            {
+              "id": "pedo-uam-q0342-e",
+              "text": "Pulpa terbuka dengan diameter > 1mm"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 33",
+            "originalNumber": "4"
+          },
+          "version": "0ffe546d94319687ff17c0191df9452ad611fde3c2c780ce9d4c33344b89825b"
+        },
+        {
+          "id": "pedo-uam-q0359",
+          "code": "U359",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bahan-bahan yang tidak dapat digunakan untuk perawatan Preventive Resin Restoration (PRR) adalah :"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0359-a",
+              "text": "Komposit"
+            },
+            {
+              "id": "pedo-uam-q0359-b",
+              "text": "Kompomer"
+            },
+            {
+              "id": "pedo-uam-q0359-c",
+              "text": "Silikat sealant"
+            },
+            {
+              "id": "pedo-uam-q0359-d",
+              "text": "Glassionomer"
+            },
+            {
+              "id": "pedo-uam-q0359-e",
+              "text": "Resin based sealant"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 38",
+            "originalNumber": "kuis-11"
+          },
+          "version": "0ee2ad3b1223d5c20e4d9a542b6d4355b0d6b0a25138cab6a97796b58d2c82b1"
+        },
+        {
+          "id": "pedo-uam-q0360",
+          "code": "U360",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Kontra indikasi dari alat penahan ruang adalah"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0360-a",
+              "text": "Congenital missing / agenesis"
+            },
+            {
+              "id": "pedo-uam-q0360-b",
+              "text": "Pencabutan dini gigi M1 permanen dan gigi M2 telah erupsi"
+            },
+            {
+              "id": "pedo-uam-q0360-c",
+              "text": "Kehilangan dini gigi sulung anterior yang menggangu estetis dan psikologis"
+            },
+            {
+              "id": "pedo-uam-q0360-d",
+              "text": "Bila tidak ada lagi jaringan tulang alveolus di atas mahkota gigi yang akan erupsi"
+            },
+            {
+              "id": "pedo-uam-q0360-e",
+              "text": "Kehilangan dini gigi sulung di regio posterior dan gigi pengganti masih lama erupsi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 38",
+            "originalNumber": "kuis-12"
+          },
+          "version": "8bea9c0d6d98434686429eceeafc9ba6e64bf70a90305c95abadce9b4ab005fc"
+        },
+        {
+          "id": "pedo-uam-q0362",
+          "code": "U362",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bagaimana bentuk margin gingiva gigi sulung dibandingkan dengan gigi permanen?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/byk UAM 513 soal kating.pdf",
+            "location": "Halaman PDF 36",
+            "originalNumber": "gingival-margin-note"
+          },
+          "version": "418290006e6f5713f8fb98a896a4d67949256b1e345b4a109d96c66f9ee0bf06"
+        },
+        {
+          "id": "pedo-uam-q0364",
+          "code": "U364",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "20. Indikasi PFM"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0364-a",
+              "text": "Gigi vital permanen muda"
+            },
+            {
+              "id": "pedo-uam-q0364-b",
+              "text": "Kelas III"
+            },
+            {
+              "id": "pedo-uam-q0364-c",
+              "text": "Kerusakan struktur gigi <50%"
+            },
+            {
+              "id": "pedo-uam-q0364-d",
+              "text": "Penyakit periodontal"
+            },
+            {
+              "id": "pedo-uam-q0364-e",
+              "text": "Kerusakan luas, pasca PSA"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM PEDO 2023.pdf",
+            "location": "Halaman PDF 2",
+            "originalNumber": "pfm-indications"
+          },
+          "version": "a18ce1ad481f1f1639393de602df5ae96709bfbccb3adfcf4feed88976714c4d"
+        },
+        {
+          "id": "pedo-uam-q0366",
+          "code": "U366",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "18. Dokter preparasi gigi 35. Pada salah satu tahap, dokter membentuk gingival wall 90 derajat terhadap external wall. Apa tahapan tersebut"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0366-a",
+              "text": "external wall finishing"
+            },
+            {
+              "id": "pedo-uam-q0366-b",
+              "text": "pembentukan resistance form"
+            },
+            {
+              "id": "pedo-uam-q0366-c",
+              "text": "pembentukan retention form"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/UAM PEDO 2023.pdf",
+            "location": "Halaman PDF 3",
+            "originalNumber": "gingival-wall-90"
+          },
+          "version": "208b1fb755b9829be1c0815a37851b74be23c47d64200c1c9f3ebd21fbbf4f44"
+        },
+        {
+          "id": "pedo-uam-q0368",
+          "code": "U368",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bahan restorasi intrakoronal apakah yang direkomendasikan untuk ditempatkan pada restorasi pada margin dengan struktur gigi yang mineralisasinya buruk?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0368-a",
+              "text": "Amalgam"
+            },
+            {
+              "id": "pedo-uam-q0368-b",
+              "text": "Glass ionomer"
+            },
+            {
+              "id": "pedo-uam-q0368-c",
+              "text": "Composite resin"
+            },
+            {
+              "id": "pedo-uam-q0368-d",
+              "text": "Zinc Oxide Eugenol"
+            },
+            {
+              "id": "pedo-uam-q0368-e",
+              "text": "Zinc Phosphat cements"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 26",
+            "originalNumber": "hypomineral-margin"
+          },
+          "version": "b144ffa04e429cd0e596f20e8defdca224b8f6218193350b76c5f7aaf7a6df52"
+        },
+        {
+          "id": "pedo-uam-q0370",
+          "code": "U370",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Seorang anak perempuan berusia 6 tahun diantar ayahnya dengan keluhan gigi belakang atas kiri berlubang. Pemeriksaan intra oral gigi 74 karies dentin di permukaan oklusal melibatkan cusp. Direncanakan akan dilakukan restorasi dengan SSC. Apakah syarat preparasi gigi untuk kasus di atas?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0370-a",
+              "text": "Permukaan oklusal rata"
+            },
+            {
+              "id": "pedo-uam-q0370-b",
+              "text": "Bukal dan lingual harus di preparasi minimal intervention"
+            },
+            {
+              "id": "pedo-uam-q0370-c",
+              "text": "Terdapat bahu pada proksimal bagian servikal"
+            },
+            {
+              "id": "pedo-uam-q0370-d",
+              "text": "Tepi gingival proksimal berbentuk feather edge"
+            },
+            {
+              "id": "pedo-uam-q0370-e",
+              "text": "Reduksi oklusal sampai 1/3 tengah jarak serviko oklusal"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/SUKSES KILOOWWW 6519 UAM🤲🏻.pdf",
+            "location": "Halaman PDF 27",
+            "originalNumber": "ssc-prep-criterion"
+          },
+          "version": "809df12403792c7a80bbd46511e18a69db3f390c703dcb3b4451828333de64b8"
+        },
+        {
+          "id": "pedo-uam-q0378",
+          "code": "U378",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Bagaimana urutan bur yang digunakan untuk pemolesan?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/pedo par 1 2024 jopin.pdf",
+            "location": "Halaman PDF 1",
+            "originalNumber": "A2"
+          },
+          "version": "142ef62a524ce83894cbc81a8eb2b7545c5e59a00181d9a5a6ed8a32de9cb776"
+        },
+        {
+          "id": "pedo-uam-q0379",
+          "code": "U379",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "gigi fraktur ⅓ tengah mahkota, sondasi (-), perkusi palpasi (+), sakit pas minum dingin. perawatannya apa?"
+            }
+          ],
+          "options": [],
+          "issue": "incomplete-options",
+          "source": {
+            "file": "soal/pedo par 1 2024 jopin.pdf",
+            "location": "Halaman PDF 1",
+            "originalNumber": "A3"
+          },
+          "version": "fa35b8352f800617bf919bb3d8a6fbce2e0aa980e422e75f26d038aab89e8e26"
+        },
+        {
+          "id": "pedo-uam-q0383",
+          "code": "U383",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Gigi anak lepas 30 menit lalu, dimasukin ke dalam susu. Perawatan apa"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0383-a",
+              "text": "Debridement luka dan pembuatan gtsl"
+            },
+            {
+              "id": "pedo-uam-q0383-b",
+              "text": "Pulpotomi lalu rigid splint"
+            },
+            {
+              "id": "pedo-uam-q0383-c",
+              "text": "Replantasi lalu rigid splint"
+            },
+            {
+              "id": "pedo-uam-q0383-d",
+              "text": "Replantasi lalu fisiologis splint"
+            },
+            {
+              "id": "pedo-uam-q0383-e",
+              "text": "Apesifikasi lalu fisiologis splint"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/pedo par 1 2024 jopin.pdf",
+            "location": "Halaman PDF 2",
+            "originalNumber": "C9"
+          },
+          "version": "03018fd2383c6db97e33c26c84ddf337606b7015f7a0e7869fba0cbdfb5e949c"
+        },
+        {
+          "id": "pedo-uam-q0384",
+          "code": "U384",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Teknik mencabut gigi anterior"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0384-a",
+              "text": "Rotasi saja"
+            },
+            {
+              "id": "pedo-uam-q0384-b",
+              "text": "Luksasi saja"
+            },
+            {
+              "id": "pedo-uam-q0384-c",
+              "text": "Luksasi dan rotasi tetapi lepas perlekatan periodontal dulu"
+            },
+            {
+              "id": "pedo-uam-q0384-d",
+              "text": "Luksasi dan rotasi saja"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/pedo par 1 2024 jopin.pdf",
+            "location": "Halaman PDF 2",
+            "originalNumber": "C11"
+          },
+          "version": "3b700316e8f59619c99713579c7db62ac41425b50bc9374875cbc02dea086210"
+        },
+        {
+          "id": "pedo-uam-q0385",
+          "code": "U385",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Anak datang ke RSGM setelah jatuh 2 Minggu lalu. temuan klinis perkusi & palpasi (+), adanya fistula lalu peninggian muccobucal fold, diagnosis apa?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0385-a",
+              "text": "Kmp non vital"
+            },
+            {
+              "id": "pedo-uam-q0385-b",
+              "text": "Karies dentin"
+            },
+            {
+              "id": "pedo-uam-q0385-c",
+              "text": "Dentoalveolar abses akut kmp vital"
+            },
+            {
+              "id": "pedo-uam-q0385-d",
+              "text": "Dentoalveolar abses kronis kmp non vital"
+            },
+            {
+              "id": "pedo-uam-q0385-e",
+              "text": "Dentoalveolar abses kronis kmp vital"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/pedo par 1 2024 jopin.pdf",
+            "location": "Halaman PDF 2",
+            "originalNumber": "C12"
+          },
+          "version": "4dcd995ba976220c6de88fc57ee464579263e310db550d8d1d09339ebdb2de4c"
+        },
+        {
+          "id": "pedo-uam-q0386",
+          "code": "U386",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Anak ke RSGM temuan perkusi & palpasi (+), ada radiolusensi di bifurkasi. Perawatannya apa?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0386-a",
+              "text": "Ekstraksi"
+            },
+            {
+              "id": "pedo-uam-q0386-b",
+              "text": "PSA"
+            },
+            {
+              "id": "pedo-uam-q0386-c",
+              "text": "Pulpektomi"
+            },
+            {
+              "id": "pedo-uam-q0386-d",
+              "text": "Pulpotomi"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/pedo par 1 2024 jopin.pdf",
+            "location": "Halaman PDF 2",
+            "originalNumber": "D1"
+          },
+          "version": "03a75e4485c610afc490210854e547649edf39161af182772bd861460b94a4c8"
+        },
+        {
+          "id": "pedo-uam-q0387",
+          "code": "U387",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Gigi avulsi, paling optimal disimpan dimana?"
+            }
+          ],
+          "options": [
+            {
+              "id": "pedo-uam-q0387-a",
+              "text": "HBSS"
+            },
+            {
+              "id": "pedo-uam-q0387-b",
+              "text": "Povidon iodine"
+            },
+            {
+              "id": "pedo-uam-q0387-c",
+              "text": "Aquades"
+            },
+            {
+              "id": "pedo-uam-q0387-d",
+              "text": "Susu"
+            }
+          ],
+          "issue": "answer-review",
+          "source": {
+            "file": "soal/pedo par 1 2024 jopin.pdf",
+            "location": "Halaman PDF 2",
+            "originalNumber": "D2"
+          },
+          "version": "2557c7e8c1d5b8f3384c3f27db6c942832e9e1a533022c75778b337f2fa9edd3"
+        }
+      ]
     }
   ]
 }

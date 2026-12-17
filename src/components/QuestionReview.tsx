@@ -2,16 +2,10 @@ import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ArrowLeft, CheckCircle2 } from 'lucide-react'
 import { reviewDetailSchema, reviewIndexSchema, type ReviewDetail, type ReviewIndex, type SuggestionInput } from '../domain/question-review'
-import { apiUrl } from '../config'
+import { loadReviewIndex, reviewEndpoint, reviewRequest } from '../services/review-api'
+export { reviewEndpoint, reviewRequest } from '../services/review-api'
 import { Blocks } from './Blocks'
 
-export const reviewEndpoint = (path: string, admin = false, isDev = false) => apiUrl((import.meta.env.DEV && isDev ? (admin ? '/api/dev-admin-review' : '/api/dev-review') : admin ? '/api/admin/review' : '/api/review') + path)
-export async function reviewRequest(url: string, options: RequestInit = {}) {
-  const response = await fetch(url, { credentials: 'omit', cache: 'no-store', ...options })
-  const body = await response.json().catch(() => null)
-  if (!response.ok) throw Error(typeof body?.error === 'string' && body.error.length < 300 ? body.error : 'This request could not complete. Please try again.')
-  return body
-}
 const issueText = { 'answer-review': 'Answer under review', 'incomplete-options': 'Answer choices need completion', 'wording-review': 'Question wording needs clarification', 'image-review': 'Image-based question under review' }
 const dateText = (text: string) => new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(text))
 
@@ -26,7 +20,7 @@ export function QuestionReview({ isDev = false }: { isDev?: boolean }) {
   useEffect(() => {
     const current = ++requestId.current
     let cancelled = false
-    void reviewRequest(reviewEndpoint(questionId ? `/questions/${encodeURIComponent(questionId)}` : '', false, isDev)).then(body => {
+    void (questionId ? reviewRequest(reviewEndpoint(`/questions/${encodeURIComponent(questionId)}`, false, isDev)) : loadReviewIndex(false, isDev)).then(body => {
       if (cancelled || current !== requestId.current) return
       if (questionId) { setDetail(reviewDetailSchema.parse(body)); setIndex(null) }
       else { setIndex(reviewIndexSchema.parse(body)); setDetail(null) }

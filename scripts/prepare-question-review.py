@@ -54,6 +54,17 @@ def main():
         module['questions'].append(question)
         edits.append({'code': question['code'], 'before': original['blocks'], 'after': blocks})
     modules = list(by_module.values())
+    uam_overlay = PRIVATE / 'pedo-uam-overlay.json'
+    if uam_overlay.exists():
+        uam = json.loads(uam_overlay.read_text(encoding='utf-8'))
+        assert uam['id'] == 'pedo-uam-c5afc7e6c2a4' and uam['title'] == 'Pedo UAM'
+        assert uam['id'] not in by_module
+        for question in uam['questions']:
+            assert set(question) <= {'id', 'code', 'blocks', 'options', 'issue', 'source', 'version', 'replacesQuestionId'}
+            assert question['version'] == digest({k: v for k, v in question.items() if k != 'version'})
+            source_file = ROOT / 'modul' / 'Pedo UAM' / question['source']['file']
+            assert source_file.resolve().is_relative_to((ROOT / 'modul/Pedo UAM').resolve()) and source_file.is_file()
+        modules.append(uam)
     overlay_path = PRIVATE / 'jopin-review-overlay.json'
     if overlay_path.exists():
         for item in json.loads(overlay_path.read_text(encoding='utf-8'))['questions']:

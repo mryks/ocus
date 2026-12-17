@@ -224,3 +224,11 @@ Aset yang diizinkan disalin secara sadar ke `public/assets/content/<id-aman>/<na
 Integrasi lokal bukan deployment. Tunggu izin push/deploy dan pastikan repository/branch tidak memicu deployment tak disengaja. Untuk update, ulangi inventarisasi → ekstraksi → normalisasi → pemeriksaan teknis/ilmiah → laporan → persetujuan versi → integrasi → QA → deployment setelah izin.
 
 Jangan menghapus/menggabungkan paket lama atau mengganti nama modul secara otomatis. Jika folder diganti nama, konsultasikan migrasi ID dan dampak pada sesi browser.
+# Jalur incremental Pedo UAM —18Desember2026
+
+Materi delapan PDF/523halaman memakai cache lama. Tambahan `pedo par 1 2024 jopin.pdf` (3halaman, SHA256`3b7aa619af554e7f5fd661ae6ee33215f492d31ef7e4998ce7c69f520485df67`) menghasilkan23entri:3tambahan terverifikasi,5padanan bank aktif,15ditahan/varian. Bank menjadi168. Seluruh165soal lama, GSM209 dan Pedo utm76statis/114runtime dipertahankan. Jangan menjalankan generator rilis165 untuk menimpa168.
+
+Ledger, receipt instruksi publikasi, pengecoh buatan, deduplikasi dan validasi disimpan di `content/private/pedo-uam/jopin-2024/`. Urutan batch: `prepare_batch.py` →`consolidate_e36.py` →`prepare_release.ts` →integrasi terfilter modul →`prepare_review.py`. Pembuat rilis memakai baseline165 yang dibekukan; ini reproduksi batch, bukan penemuan otomatis untuk berkas berikutnya. U377–U388 dicadangkan append-only;U388 adalah alias U310, bukan soal baru. C1/E35 tidak menghidupkan U113/U196 yang sudah di-skip. Jangan menjalankan ulang batch lama setelah kurasi sumber berikutnya.
+
+Review UAM memakai proyeksi allowlist133pertanyaan, tanpa kunci sumber. Overlay privat `content/private/question-review/pedo-uam-overlay.json` dibaca `scripts/prepare-question-review.py`, sehingga proyeksi GSM/Pedo lama tidak membuang modul baru. Utas dan usulan lama tidak dihapus. Perubahan publikasi review memerlukan `npm run content:check-review`, pemeriksaan bundle, serta deploy WorkerUAM dan frontend. Catatan tidak bermakna, opsi tercampur kasus lain, alias dan gambar wajib yang belum tersedia tetap dalam ledger privat; jumlah registry bukan jumlah soal publik.
+

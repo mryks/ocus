@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
-import { complaintListSchema, type StoredComplaint } from '../domain/complaints'
+import { type StoredComplaint } from '../domain/complaints'
 import { apiUrl } from '../config'
 import { Blocks } from './Blocks'
 import { Link } from 'react-router-dom'
+import { loadComplaintReports } from '../services/complaint-api'
 
 export function ComplaintAdmin() {
   const [token, setToken] = useState('')
@@ -19,12 +20,7 @@ export function ComplaintAdmin() {
     const currentRequest = ++requestId.current
     setPending(true); setError('')
     try {
-      const response = await fetch(apiUrl(`/api/admin/complaints${before ? `?before=${encodeURIComponent(before)}` : ''}`), { credentials: 'omit', headers: { Authorization: `Bearer ${token.trim()}` }, cache: 'no-store' })
-      const body = await response.json().catch(() => null)
-      if (!response.ok) throw Error(typeof body?.error === 'string' ? body.error : 'Reports could not load.')
-      const parsed = complaintListSchema.safeParse(body)
-      if (!parsed.success) throw Error('The report data could not be read. Please try again later.')
-      const data = parsed.data
+      const data = await loadComplaintReports(token.trim(), before)
       if (currentRequest !== requestId.current) return
       setAuthorized(true); setReports(previous => before ? [...previous, ...data.reports.filter(report => !previous.some(p => p.id === report.id))] : data.reports); setCursor(data.nextCursor)
     } catch (error) {

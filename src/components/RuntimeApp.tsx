@@ -2,8 +2,8 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { App } from '../App'
 import { catalogSchema, type Catalog } from '../domain/content'
 import { apiUrl } from '../config'
-import { mergePublishedCatalog } from '../domain/published-catalog'
-import { reviewIndexSchema } from '../domain/question-review'
+import { mergePublishedCatalog, mergeServiceCatalogs } from '../domain/published-catalog'
+import { loadReviewIndex, supplementalApiUrl } from '../services/review-api'
 import { PublishedServices } from './PublishedServices'
 
 const cacheKey = 'ocus:published-catalog:v1'
@@ -17,6 +17,7 @@ export function RuntimeApp({ initialCatalog, isDev, contentError }: { initialCat
   })
   const [ready, setReady] = useState(false)
   const [notice, setNotice] = useState('')
+  const serviceCache = useRef(state.serviceCatalog)
   const inFlight = useRef<Promise<void> | null>(null)
   const lastFetch = useRef(0)
   const refresh = useCallback((force = false) => {
@@ -28,34 +29,39 @@ export function RuntimeApp({ initialCatalog, isDev, contentError }: { initialCat
     const endpoint = import.meta.env.DEV && isDev ? '/api/dev-catalog' : '/api/catalog'
     const work = (async () => {
       try {
-        const reviewEndpoint = import.meta.env.DEV && isDev ? '/api/dev-review' : '/api/review'
         const [catalogResult, reviewResult] = await Promise.allSettled([
-          fetch(apiUrl(endpoint), { signal: controller.signal, credentials: 'omit', cache: 'no-store' }).then(async response => {
-            if (!response.ok) throw Error('Unavailable')
-            return catalogSchema.parse(await response.json())
-          }),
-          fetch(apiUrl(reviewEndpoint), { signal: controller.signal, credentials: 'omit', cache: 'no-store' }).then(async response => {
-            if (!response.ok) throw Error('Unavailable')
-            return reviewIndexSchema.parse(await response.json()).modules.map(m => m.id)
-          }),
+          (async () => {
+            const supplemental = !isDev ? supplementalApiUrl('/api/catalog') : null
+            const results = await Promise.allSettled([apiUrl(endpoint), ...(supplemental ? [supplemental] : [])].map(async url => {
+              const response = await fetch(url, { signal: controller.signal, credentials: 'omit', cache: 'no-store' })
+              if (!response.ok) throw Error('Unavailable')
+              return catalogSchema.parse(await response.json())
+            }))
+            const available = results.flatMap(r => r.status === 'fulfilled' ? r.value.modules : [])
+            if (!available.length || new Set(available.map(m => m.id)).size !== available.length) throw Error('Unavailable')
+            return { schemaVersion: 1 as const, modules: available }
+          })(),
+          loadReviewIndex(false, isDev, { signal: controller.signal }).then(index => index.modules.map(m => m.id)),
         ])
         const next = catalogResult.status === 'fulfilled' ? catalogResult.value : null
+        const service = next ? mergeServiceCatalogs(serviceCache.current, next) : null
+        if (service) serviceCache.current = service
         setState(previous => ({
-          catalog: next ? isDev ? next : mergePublishedCatalog(initialCatalog, next) : previous.catalog,
-          serviceCatalog: next ?? previous.serviceCatalog,
+          catalog: next ? isDev ? next : mergePublishedCatalog(previous.catalog, next) : previous.catalog,
+          serviceCatalog: service ?? previous.serviceCatalog,
           reviewModuleIds: reviewResult.status === 'fulfilled' ? reviewResult.value : previous.reviewModuleIds,
         }))
         if (!next) throw Error('Unavailable')
         setNotice('')
         // Cache the actual service response, not locally added modules: it also
         // tells the client which versions the reporting service can recognize.
-        if (!isDev) try { localStorage.setItem(cacheKey, JSON.stringify(next)) } catch { /* Progress storage takes priority over caching public data. */ }
+        if (!isDev) try { localStorage.setItem(cacheKey, JSON.stringify(service)) } catch { /* Progress storage takes priority over caching public data. */ }
       } catch { setNotice('Updates are unavailable. Showing the last available question banks.') }
       finally { clearTimeout(timeout); setReady(true); inFlight.current = null }
     })()
     inFlight.current = work
     return work
-  }, [isDev, initialCatalog])
+  }, [isDev])
   useEffect(() => {
     void refresh(true)
     const focus = () => {

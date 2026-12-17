@@ -51,3 +51,13 @@ Semua delapan PDF ditinjau secara lokal. Review ledger dan laporan lengkap tetap
 Setelah tinjauan, validator menghitung hash canonical, menyimpan receipt keputusan yang benar dan menguji katalog sebelum integrasi. Keputusan mengikuti kunci lama tetap terikat per-ID. Mengubah kunci yang diperselisihkan memerlukan keputusan eksplisit; izin deploy bukan pembenaran mengubah status ilmiah.
 
 Pipeline lama `content:prepare-review`/preview47 mereproduksi tinjauan R01–R34; bukan bank akhir semua sumber. Integrasi menolak receipt historis menimpa rilis yang lebih baru. Materi baru harus melalui inventarisasi dan peninjauan baru, bukan langsung disalin ke direktori publik.
+# Pembaruan Pedo UAM dan layanan usulan terpisah —18Desember2026
+
+Frontend tetap `https://mryks.github.io/ocus/`. Navigasi atas dan kartu modul menyediakan **Review questions**. Bank Pedo UAM168soal;165soal sebelumnya identik. Tiga tambahan berasal dari `pedo par 1 2024 jopin.pdf`: definisi Ellis-Davey IX/V dan penilaian radiografis sebelum alat penahan ruang. Rilis165 disimpan di `src/content/release-history.json` untuk sesi lama.
+
+Usulan/laporan/keputusan Pedo UAM memakai Worker gratis `https://ocus-review-uam.ocus-mryks.workers.dev` dan D1 terpisah `ocus-review-uam`, dikonfigurasi pada `wrangler.review.jsonc`.133soal yang dapat dibahas tersedia di review; fragmen, alias dan gambar wajib yang belum tersedia tetap privat. Sumber kunci, catatan klinis dan PDF mentah tidak ikut diproyeksikan. Pengguna mengizinkan backend gratis terpisah serta penggunaan ulang admin key secara eksplisit; kunci hanya berada pada secret Worker dan salinan lokal pemilik.
+
+GSM/Pedo utm tetap memakai backend lama. Frontend menggabungkan indeks/katalog melalui baca kedua layanan dan mengirim setiap thread ke layanan pemiliknya; tidak memindahkan atau mengosongkan data lama. Pengelola tetap di `#/admin/review` dan `#/admin/reports`, dengan kunci yang sama. Aktivasi bersifat append-only dan langsung muncul pada sesi baru; skor/sesi lama mempertahankan versinya.
+
+Pembaruan backend UAM: login Wrangler akun pemilik, kemudian `npx wrangler deploy --config wrangler.review.jsonc`. Untuk database baru saja, jalankan `npx wrangler d1 migrations apply ocus-review-uam --remote --config wrangler.review.jsonc`. Jangan reset database atau memasang secret dalam JSON/source. Origin frontend pada `src/content/services.json` harus cocok dengan CSP yang dibuat `scripts/build-pages.mjs`. Push GitHub hanya menerbitkan frontend; perubahan manifest/backend juga perlu deploy Worker tersendiri. Tidak memakai Sites untuk rilis ini dan tidak mengaktifkan paket berbayar.
+

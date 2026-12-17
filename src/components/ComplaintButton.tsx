@@ -8,6 +8,7 @@ import { Blocks } from './Blocks'
 import { Modal } from './Modal'
 import { PublishedServices } from './PublishedServices'
 import { supportsAnswerReports } from '../domain/published-catalog'
+import { supplementalApiUrl } from '../services/review-api'
 
 type Draft = { submissionId: string; reason: string; senderName: string; proposedOptionId: string; pending: boolean; receipt: string; error: string; reasonError: boolean }
 const blank = (): Draft => ({ submissionId: crypto.randomUUID(), reason: '', senderName: '', proposedOptionId: '', pending: false, receipt: '', error: '', reasonError: false })
@@ -23,7 +24,7 @@ export function ComplaintButton({ module, pkg, question, session, endpoint }: { 
   const reasonRef = useRef<HTMLTextAreaElement>(null), searchRef = useRef<HTMLInputElement>(null)
   const receiptRef = useRef<HTMLHeadingElement>(null)
   const draft = active ? drafts[active.id] : undefined
-  const target = endpoint ?? apiUrl('/api/complaints')
+  const target = endpoint ?? (module.id === 'pedo-uam-c5afc7e6c2a4' ? supplementalApiUrl('/api/complaints') ?? apiUrl('/api/complaints') : apiUrl('/api/complaints'))
   useEffect(() => {
     if (open) { if (!active) searchRef.current?.focus(); else if (draft?.receipt) receiptRef.current?.focus(); else reasonRef.current?.focus() }
   }, [open, active, draft?.receipt])

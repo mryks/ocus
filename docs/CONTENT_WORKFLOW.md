@@ -1,5 +1,48 @@
 # Workflow bahan dan konten
 
+## Soal Pedo UAM — kurasi incremental 17 Desember 2026
+
+Ada 18 PDF soal/447 halaman. Materi lama tetap memakai cache 8 PDF/523 halaman. Semua bukti, render, OCR, hubungan duplikat, dan keputusan berada di `content/private/pedo-uam/`; belum ada bank baru yang disetujui untuk publikasi.
+
+```powershell
+& $env:CBT_PYTHON scripts/scan_module_sources.py --module 'Pedo UAM' --out 'content/private/pedo-uam'
+& $env:CBT_PYTHON scripts/index_question_sources.py --out 'content/private/pedo-uam'
+& $env:CBT_PYTHON scripts/recover_uam_regions.py
+& $env:CBT_PYTHON scripts/prepare_uam_source_ledger.py
+& $env:CBT_PYTHON scripts/reconcile_uam_groups.py
+& $env:CBT_PYTHON scripts/refresh_uam_review_state.py
+```
+
+Pengindeks soal menghasilkan geometri teks/penanda, OCR lokal bila diperlukan, render dan lembar kontak. Salinan PDF identik memakai dokumen/cache yang sama dengan seluruh nama berkas tetap dicatat. Pengindeks tidak memilih kunci. Saran `suggest_uam_grouping.py` harus ditinjau; skor kemiripan tidak membuktikan target, angka, polaritas tes pulpa, gambar, atau kunci sama. Pencocokan otomatis memakai stem lengkap dan multiset isi opsi, termasuk satuan. Pembersih untuk pencarian tidak boleh dipakai sebagai bukti identitas: ia dapat memotong keterangan klinis. Skenario yang sama dengan target hitungan mg versus jumlah ampul diperiksa sebagai target terpisah. Relasi otomatis yang tidak lagi lolos disimpan pada `full-match-link-reassessment.json`; periksa lingkup skip historis dan envelope berisi beberapa soal sebelum menautkan kembali.
+
+`provisional-ledger.json` masih memuat entri parser dan anotasi. Region sumber yang ditinjau pada `source-supplements.json` memperbaiki kelompok kuis/Nim tanpa memberi nomor ulang pada registry. Envelope gabungan ditandai `supersededBy`, tidak dihapus. Skenario bersama pada `recovered-source-contexts.json` memiliki halaman/baris asal; jangan menebak skenario dari pilihan jawaban.
+
+`recover_uam_regions.py` mengompilasi batas baris/halaman dari `source-region-plan.json` tanpa mengulang OCR atau render. Rencana mengikat SHA sumber dan setiap koreksi anotasi memeriksa teks asal, yang tetap tersimpan pada `rawLines`. Prefix opsi yang tertutup coretan diperbaiki sebagai region tinjauan tersendiri; parser umum memberi peringatan bila urutan label terputus dan tidak memilih kunci berdasarkan warna secara otomatis. Konversi hafalan privat pada `recall-mcq-editorial.json` dirakit oleh compiler privat `content/private/pedo-uam/prepare_recall_editorial.py`; hanya klaim terverifikasi yang boleh dipakai, konteks harus cocok dengan hash sumber dan target, dan kode skip ditolak. Hasilnya belum bank final atau izin publikasi.
+
+`review-registry.json` merupakan ID tinjauan append-only, bukan daftar soal aktif. Tautan target pada `accepted-target-links.json` tidak menyetujui kunci. `clinical-review.json` memisahkan pemeriksaan varian kanonis dari penyelesaian seluruh sumber, redaksi, aset dan izin publikasi. `question-coverage.json` mencatat cakupan per berkas; jumlah kemunculan/record tidak boleh dilaporkan sebagai soal unik. Hafalan boleh dikonversi bila jawaban jelas dan dapat diverifikasi; fragmen tidak dipaksakan. Duplikat lintas modul tetap diperbolehkan sesuai keputusan pengguna.
+
+Keputusan skip dan klarifikasi asli disimpan pada `user-decisions.json`. Signature literal `rawReviewSignature` mengikat UID, SHA256 sumber, stem dan opsi lengkap, sehingga perubahan angka atau tanda +/- membatalkan kecocokan lama. Signature teks yang menghapus tanda baca hanya berguna untuk pencarian. Publikasi tetap memerlukan draf tervalidasi dan receipt hash dari keputusan pengguna; pipeline ini belum melakukan integrasi.
+
+Sebagian OCR materi yang tersimpan mengandung TSV akibat pembaca token kutip lama. Pencarian mengarantina teks OCR tersebut dan tetap menyediakan teks native/render asli; tidak melakukan OCR seluruh materi ulang. Pembaca baru memperlakukan kutip sebagai token literal. Hasil pencarian tetap alat bantu, bukan verifikasi isi klinis.
+
+## Materi Pedo UAM sebelum soal tersedia - 16 Desember 2026
+
+Delapan PDF materi berada di `modul/Pedo UAM/materi/`. Judul modul tetap `Pedo UAM`, ID `pedo-uam-c5afc7e6c2a4`. Pengguna mengizinkan penggunaan dan publikasi seluruh gambar pada unggahan ini; receipt per hash sumber disimpan privat di `content/private/pedo-uam/image-permission.json`. Belum ada bank soal atau persetujuan kunci untuk modul ini.
+
+Proses berulang menggunakan Python lokal yang memiliki pypdf, pypdfium2 dan Pillow, serta Tesseract lokal untuk OCR:
+
+```powershell
+& $env:CBT_PYTHON scripts/scan_module_sources.py --module 'Pedo UAM' --out 'content/private/pedo-uam'
+& $env:CBT_PYTHON scripts/index_module_materials.py --out 'content/private/pedo-uam'
+& $env:CBT_PYTHON scripts/index_module_materials.py --out 'content/private/pedo-uam' --query 'pulpotomi' 'formokresol'
+```
+
+Set `CBT_PYTHON` ke executable Python yang ditemukan pada runtime lokal. Proses ini tidak mengirim data ke layanan OCR eksternal. Scanner membaca hash untuk menemukan file baru/berubah dan memakai cache ekstraksi yang ada. Pengindeks hanya menangani role `materi`; direktori `soal` yang diunggah nanti tidak memicu render atau OCR ulang materi dengan hash yang sama. `material-index.json` memuat peta halaman dan topik, `image-index.json` memuat hash objek gambar dan penempatan pada PDF, serta `materials/<key>-<hash>/` menyimpan teks, OCR, render dan lembar tinjauan. Duplikat byte gambar atau render halaman hanya dicatat; bahan asli tidak dibuang.
+
+Saat soal menyusul, gunakan indeks yang sudah dibuat untuk mencari halaman bukti, cocokkan soal dengan bank/keputusan yang ada, lalu periksa konsep dan gambar yang relevan. Membuka halaman tersimpan untuk verifikasi suatu kunci merupakan kurasi soal; tidak perlu mengulang ekstraksi, OCR, atau inventaris gambar materi. Simpan peninjauan manusia dan izin dalam berkas terpisah agar pengindeks otomatis tidak menimpanya. Materi yang berubah hash memerlukan pemeriksaan versi baru. OCR membantu pencarian dan belum merupakan bukti ketepatan angka, label gambar atau klaim klinis.
+
+Belum ada paket latihan Pedo UAM yang diterbitkan; modul baru ditambahkan ke katalog setelah soal nyata dikurasi dan disetujui. Jangan membuat soal medis dari slide atau menjadikan contoh diskusi di dalam slide sebagai bank otomatis. Jangan menjalankan integrasi arsip GSM/Pedo UTM untuk tahap indeks materi ini. Katalog runtime Pedo UTM dan D1 tidak disentuh.
+
 ## Batch tambahan Jopin
 
 Permintaan pembaruan serta keputusan pengguna tercatat pada `content/private/pedo-utm/jopin-2024/user-decisions.json`. Laporan62entri dan22kandidat ada di `reports/pedo-utm-jopin-2024-review.md`. Bank terbaru Pedo76 mempertahankan54soal lama, ditambah17target baru dan5pemulihan ID lama. P036 dan catatanB9 tetap review; catatanB9 tidak mengganti P110 secara otomatis. Nomor P120–P138 disimpan sebagai overlay, tidak dipakai ulang.
@@ -137,6 +180,8 @@ npm run content:validate
 Laporan teknis memuat fingerprint, status sumber, jumlah/status soal dan kunci asli. Lengkapi laporan dengan soal bermasalah/ambigu, jawaban yang disarankan bila ada, alasan, referensi, file/bagian gagal baca, perubahan, dan keputusan yang diperlukan. Parser/schema error menghentikan validasi; perbaiki struktur tanpa mengubah isi akademik secara diam-diam.
 
 ## 4. Persetujuan eksplisit
+
+Pedo UAM, 17 Desember 2026: draf privat 165 soal dan empat gambar divalidasi dengan `node --experimental-strip-types scripts/validate-uam-draft.ts`, kemudian disetujui pengguna dan diintegrasikan melalui filter modul. Receipt ada pada `content/private/pedo-uam/release-approval.json`; perintah validator sendiri tetap tidak membuat persetujuan. Laporan berada di `reports/validation-pedo-uam.md`; preview ada di `docs/LOCAL_PREVIEW.md`. Pengguna menyetujui penahanan otomatis sisa soal ambigu, belum dapat diverifikasi, atau kurang konteks; alasan tetap dicatat per-ID dan koreksi penting tetap ditanyakan. Untuk sumber baru, gunakan baseline statis rilis165/cache materi yang sama, bukan mengulang pipeline untuk menimpa rilis berjalan.
 
 Tunjukkan laporan dan versi yang ditinjau kepada pengguna. Konfirmasikan konflik kunci, batas paket, izin publikasi soal/pembahasan, serta izin distribusi PDF/gambar secara terpisah bila diperlukan. Jangan meminta seluruh PDF boleh diunggah sebagai syarat membangun aplikasi.
 

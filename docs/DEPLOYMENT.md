@@ -1,5 +1,7 @@
 # Backend laporan OCUS.
 
+Instruksi terbaru untuk rilis Pedo UAM: publikasikan frontend melalui GitHub Pages saja. Backend yang sudah berjalan dipertahankan tanpa deployment atau perubahan D1. Lihat GITHUB_PAGES.md untuk perilaku katalog gabungan dan batas pelaporan pada modul baru. Prosedur Sites di bawah merupakan dokumentasi backend, bukan langkah yang diizinkan untuk rilis frontend ini.
+
 Frontend utama dipindah ke GitHub Pages sesuai instruksi terbaru. Lihat GITHUB_PAGES.md untuk build, routing dan URL pengelola. Prosedur di bawah mempertahankan backend Sites/D1 yang sama; keterangan rilis47 merupakan riwayat rilis pertama.
 
 Instruksi pengguna 18 November 2026 mengizinkan melanjutkan hingga selesai, deployment online dan akses publik. Versi GSM 47 soal yang sebelumnya ditinjau menjadi rilis pertama, termasuk gambar R18. Persetujuan terikat hash isi; PDF asli, ekstraksi, ledger kurasi dan database development tetap lokal.

@@ -16,6 +16,14 @@ const portable = (value: string) => value.split(path.sep).join('/')
 export interface InventoryFile { relativePath: string; bytes: number; hash: string; format: string; role: string; error?: string }
 export interface InventoryModule { id: string; title: string; sourceHash: string; files: InventoryFile[] }
 export interface Inventory { modules: InventoryModule[]; issues: string[] }
+/** Source metadata may use a module-relative path or an unambiguous PDF name. */
+export function resolveInventorySource(file: string, files: Pick<InventoryFile, 'relativePath'>[]) {
+  const exact = files.filter(item => item.relativePath === file)
+  if (exact.length === 1) return exact[0]
+  if (/[\\/]/.test(file)) return undefined
+  const matches = files.filter(item => path.posix.basename(item.relativePath) === file)
+  return matches.length === 1 ? matches[0] : undefined
+}
 async function writeJson(filename: string, value: unknown) { await mkdir(path.dirname(filename), { recursive: true }); await writeFile(filename, `${JSON.stringify(value, null, 2)}\n`, 'utf8') }
 async function exists(filename: string) { try { await lstat(filename); return true } catch { return false } }
 function sniff(data: Buffer, filename: string) {
@@ -186,7 +194,7 @@ export async function integrate(root: string, inv: Inventory, selectedModuleId?:
       if (pkg.contentVersion !== version || !approval) throw new Error(`Paket ${pkg.title} belum memiliki persetujuan untuk versi isi saat ini.`)
       const receipt = { approvedBy: approval.approvedBy, approvedAt: approval.approvedAt, decisionReference: approval.decisionReference, ...(approval.sourceKeyDecisions ? { sourceKeyDecisions: approval.sourceKeyDecisions } : {}) }
       const approved: ExamPackage = { ...pkg, approval: { status: 'approved', ...receipt } }
-      if (approved.questions.some((q) => !source.files.some((file) => file.relativePath === q.source.file))) throw new Error(`Sumber soal pada ${pkg.title} tidak tercatat dalam inventarisasi.`)
+      if (approved.questions.some((q) => !resolveInventorySource(q.source.file, source.files))) throw new Error(`Sumber soal pada ${pkg.title} tidak tercatat secara unik dalam inventarisasi.`)
       const existing = target.packages.findIndex((item) => item.id === pkg.id)
       if (existing >= 0 && target.packages[existing].contentVersion !== version && Date.parse(target.packages[existing].approval.approvedAt ?? '') > Date.parse(approval.approvedAt)) throw new Error('Draf historis tidak boleh menimpa rilis dengan persetujuan yang lebih baru. Gunakan draf tinjauan terkini; rollback melalui versi rilis yang tersimpan.')
       if (existing >= 0) target.packages[existing] = approved

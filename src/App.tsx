@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import { BrowserRouter, HashRouter, Link, NavLink, Navigate, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, BookOpen, Check, CheckCircle2, ChevronLeft, ChevronRight, Circle, Clock3, Flag, Grid2X2, Info, RotateCcw, ShieldCheck, X } from 'lucide-react'
 import type { Catalog, ExamPackage, LearningModule } from './domain/content'
@@ -12,6 +12,7 @@ import { ComplaintAdmin } from './components/ComplaintAdmin'
 import { QuestionReview } from './components/QuestionReview'
 import { QuestionReviewAdmin } from './components/QuestionReviewAdmin'
 import { publicAsset } from './config'
+import { PublishedServices } from './components/PublishedServices'
 
 const packagePath = (moduleId: string, ..._ignored: string[]) => { void _ignored; return '/module/' + moduleId }
 type PreviewOptions = { basePath: string; label: string; reportEndpoint: string; storageNamespace: string }
@@ -42,6 +43,7 @@ function Shell({ children, isDev, preview, onCatalogRefresh }: { children: React
 }
 
 function Home({ catalog }: { catalog: Catalog }) {
+  const services = useContext(PublishedServices)
   return <main className="container home-main"><PageTitle title="Modules"/>
     <div className="catalog-heading"><h1 id="content" tabIndex={-1}>Modules</h1><span className="catalog-count">{catalog.modules.length} {catalog.modules.length === 1 ? 'module' : 'modules'}</span></div>
     {catalog.modules.length === 0 ? <div className="empty-state"><span className="empty-state-symbol"><BookOpen size={26} aria-hidden="true"/></span><h2>No practice banks yet</h2></div> :
@@ -49,7 +51,7 @@ function Home({ catalog }: { catalog: Catalog }) {
         const pkg = module.packages[0]
         return <section className="module-item" key={module.id}>
           <div className="module-title"><div className="module-name"><BookOpen size={22} aria-hidden="true"/><h2>{module.title}</h2></div><span className="module-count">{pkg.questions.length} questions</span></div>
-          <div className="package-row"><div><span className="module-kicker">Question bank</span><p>Choose your question count and timer before you start.</p></div><div className="module-actions"><Link className="button primary" to={packagePath(module.id, pkg.id)}>Practice <ArrowRight size={17} aria-hidden="true"/></Link><Link className="text-link" to={`/question-review/${module.id}`}>Review questions</Link></div></div>
+          <div className="package-row"><div><span className="module-kicker">Question bank</span><p>Choose your question count and timer before you start.</p></div><div className="module-actions"><Link className="button primary" to={packagePath(module.id, pkg.id)}>Practice <ArrowRight size={17} aria-hidden="true"/></Link>{(!services || services.reviewModuleIds.includes(module.id)) && <Link className="text-link" to={`/question-review/${module.id}`}>Review questions</Link>}</div></div>
         </section>
       })}</div>}
   </main>

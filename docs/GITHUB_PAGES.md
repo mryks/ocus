@@ -2,6 +2,14 @@
 
 Frontend utama: https://mryks.github.io/ocus/ dengan repositori khusus https://github.com/mryks/ocus.
 
+## Rilis Pedo UAM — 17 Desember 2026
+
+Pengguna menyetujui 165 soal dan empat gambar Pedo UAM, versi `2864f507da5700836fc1b38961ab1e380c97d4aee593f862375786b1e3622822`. Katalog statis menjadi 450 soal dalam tiga modul; isi GSM209 dan Pedo utm76 tetap identik. Modul terbaru tampil pertama.54 kode skip dan146 penahanan lainnya tetap di luar latihan;11 alias tidak diterbitkan sebagai soal kedua. Materi identik memakai cache yang sama untuk pembaruan berikutnya.
+
+Instruksi publikasi terbaru memakai **GitHub Pages saja**, tanpa memperbarui Sites/backend. Katalog frontend mempertahankan modul baru ketika API/cache masih berisi modul lama, sekaligus memakai keputusan pengelola yang sesuai dengan versi rilis. Snapshot runtime tidak disalin menjadi data statis. Cache hanya menyimpan respons layanan asli.
+
+Pelaporan jawaban dan diskusi publik tetap memakai layanan lama untuk modul yang sudah dikenalnya. Pelaporan Pedo UAM belum tersedia dan dijelaskan pada persiapan/pembahasan; tidak ada kiriman yang diklaim berhasil. Link diskusi per modul mengikuti daftar layanan yang tersedia. Tidak ada database, kredensial atau pengaturan akses layanan yang diubah dalam rilis frontend ini.
+
 UI berbahasa Inggris; soal dan pembahasan berbahasa Indonesia. Panduan dan privasi memakai bahasa Indonesia. Satu bank gabungan per modul, subset soal pilihan mahasiswa, pengacakan soal/opsi wajib, timer opsional dengan deadline absolut.
 
 ## Build

@@ -1,4 +1,21 @@
-# Preview privat draf GSM
+# Preview privat
+
+## Pedo UAM - 17 Desember 2026
+
+Snapshot 165 soal dan 4 gambar tetap tersedia secara lokal. Versi ini telah disetujui pengguna untuk publikasi GitHub Pages; berkas preview mempertahankan status `pending` sebagai arsip tinjauan terpisah dari katalog publik. Jalankan di PowerShell:
+
+```powershell
+$env:OCUS_DRAFT_MODULE='pedo-uam'
+npm run dev -- --port 5181 --strictPort
+```
+
+Buka http://127.0.0.1:5181/preview . Selector hanya dibaca server development. Sumber/kurasi tetap privat; hanya snapshot pending dan empat aset yang tercatat dilayani melalui API/aset loopback. Katalog publik dan D1 tidak berubah.
+
+Snapshot memakai `content/private/pedo-uam/validated-draft.json`, `preview-selection.json` dan `preview-manifest.json`. `node --experimental-strip-types scripts/validate-uam-draft.ts` memvalidasi proposal, sumber, hash, bukti dan izin gambar tanpa membuat approval. Perubahan sumber, daftar file, input kurasi atau gambar membuat snapshot ditolak sampai disusun/ditinjau ulang. Materi identik tetap memakai cache yang sama.
+
+Untuk kembali ke arsip GSM, jalankan `Remove-Item Env:OCUS_DRAFT_MODULE -ErrorAction SilentlyContinue`, lalu server default. ID modul/paket memisahkan sesi dalam namespace preview. Rincian draf/penahanan ada pada laporan privat `reports/validation-pedo-uam.md`.
+
+## Arsip GSM
 
 Jalankan `npm run dev`, lalu buka **http://127.0.0.1:5173/preview**. Ini preview 47 soal draf lokal, terpisah dari katalog publik di `/` dan fixture empat soal nonmedis di `/dev`.
 

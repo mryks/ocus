@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useContext, useEffect, useRef, useState } from 'react'
 import { ArrowLeft, CheckCircle2, MessageSquare, Search } from 'lucide-react'
 import type { ExamPackage, LearningModule, Question } from '../domain/content'
 import type { Session } from '../domain/session'
@@ -6,10 +6,14 @@ import { complaintInput, complaintReceiptSchema } from '../domain/complaints'
 import { apiUrl } from '../config'
 import { Blocks } from './Blocks'
 import { Modal } from './Modal'
+import { PublishedServices } from './PublishedServices'
+import { supportsAnswerReports } from '../domain/published-catalog'
 
 type Draft = { submissionId: string; reason: string; senderName: string; proposedOptionId: string; pending: boolean; receipt: string; error: string; reasonError: boolean }
 const blank = (): Draft => ({ submissionId: crypto.randomUUID(), reason: '', senderName: '', proposedOptionId: '', pending: false, receipt: '', error: '', reasonError: false })
 export function ComplaintButton({ module, pkg, question, session, endpoint }: { module: LearningModule; pkg: ExamPackage; question?: Question; session?: Session; endpoint?: string }) {
+  const services = useContext(PublishedServices)
+  const available = !!endpoint || services === undefined || supportsAnswerReports(services.catalog, module, pkg, session?.contentVersion)
   const [open, setOpen] = useState(false)
   const [selectedId, setSelectedId] = useState('')
   const [query, setQuery] = useState('')
@@ -30,7 +34,7 @@ export function ComplaintButton({ module, pkg, question, session, endpoint }: { 
   const order = active ? session?.optionOrder[active.id] ?? active.options.map(o => o.id) : []
   const optionText = (id: string) => String.fromCharCode(65 + order.indexOf(id)) + '. ' + (active?.options.find(o => o.id === id)?.text ?? '')
   const send = async () => {
-    if (!active || !draft || draft.pending || draft.receipt) return
+    if (!available || !active || !draft || draft.pending || draft.receipt) return
     if (!draft.reason.trim()) { change({ reasonError: true, error: '' }); reasonRef.current?.focus(); return }
     const questionId = active.id
     change({ pending: true, error: '', reasonError: false })
@@ -53,6 +57,7 @@ export function ComplaintButton({ module, pkg, question, session, endpoint }: { 
     if (active && !draft) setDrafts(previous => ({ ...previous, [active.id]: blank() }))
     setOpen(true)
   }
+  if (!available) return <p className="muted">Answer reports are not available for this bank yet.</p>
   return <div className="complaint-entry">
     <button className="text-link" type="button" aria-haspopup="dialog" onClick={show}><MessageSquare size={16} aria-hidden="true"/> Report an answer</button>
     <Modal open={open} title={active ? 'Report an answer' : 'Choose a question'} onClose={() => setOpen(false)} className="complaint-modal">

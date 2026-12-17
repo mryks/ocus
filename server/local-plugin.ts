@@ -10,6 +10,7 @@ import { fixtureCatalog } from '../src/dev/fixture.ts'
 import { catalogSchema, moduleSchema } from '../src/domain/content.ts'
 import releaseHistory from '../src/content/release-history.json' with { type: 'json' }
 import { createDraftPreviewLoader, localPreviewRequestAllowed, previewHeaders } from './draft-preview.ts'
+import { createPendingModulePreviewLoader } from './pending-module-preview.ts'
 import { createApiHandler } from './site-handler.ts'
 import { createRuntimeCatalogLoader } from './runtime-catalog.ts'
 import { reviewMethod } from './question-review.ts'
@@ -19,7 +20,9 @@ import { fixtureReviewCatalog, fixtureReviewPracticeCatalog } from '../src/dev/r
 
 export function localReportingPlugin(secret: string): Plugin {
   return { name: 'ocus-local-reporting', apply: 'serve', configureServer(server) {
-    const loadDraftPreview = createDraftPreviewLoader()
+    const draftModule = process.env.OCUS_DRAFT_MODULE ?? 'gsm'
+    if (!['gsm', 'pedo-uam'].includes(draftModule)) throw Error('Modul preview tidak dikenal.')
+    const loadDraftPreview = draftModule === 'pedo-uam' ? createPendingModulePreviewLoader() : createDraftPreviewLoader()
     if (!secret) {
       const file = path.join(process.cwd(), '.env.local')
       const current = existsSync(file) ? readFileSync(file, 'utf8') : ''
@@ -44,7 +47,9 @@ export function localReportingPlugin(secret: string): Plugin {
     server.middlewares.use(async (req, res, next) => {
       const requestUrl = new URL(req.url ?? '/', `http://${req.headers.host ?? '127.0.0.1'}`)
       const draftApi = requestUrl.pathname.startsWith('/api/dev-preview/')
-      const draftImage = requestUrl.pathname === '/assets/content/gsm-569a327df59b/causal-pies-utm2019-q3.png'
+      const draftImage = draftModule === 'pedo-uam'
+        ? /^\/assets\/content\/pedo-uam-c5afc7e6c2a4\/u[0-9]{3}-[a-f0-9]{12}\.(png|jpg)$/.test(requestUrl.pathname)
+        : requestUrl.pathname === '/assets/content/gsm-569a327df59b/causal-pies-utm2019-q3.png'
       const fixtureReview = requestUrl.pathname.startsWith('/api/dev-review') || requestUrl.pathname.startsWith('/api/dev-admin-review') || requestUrl.pathname === '/api/dev-catalog'
       const fixtureReset = requestUrl.pathname === '/api/dev-review/reset'
       if (!draftApi && !draftImage && !fixtureReview && !reviewMethod(requestUrl.pathname) && !['/api/complaints', '/api/admin/complaints'].includes(requestUrl.pathname)) { next(); return }
@@ -61,7 +66,7 @@ export function localReportingPlugin(secret: string): Plugin {
             const snapshot = await loadDraftPreview()
             const data = draftImage ? snapshot.assets.get(requestUrl.pathname) : JSON.stringify(snapshot.catalog)
             if (!data) { res.writeHead(404, previewHeaders); res.end(); return }
-            res.writeHead(200, { ...previewHeaders, 'Content-Type': draftImage ? 'image/png' : 'application/json' }); res.end(data); return
+            res.writeHead(200, { ...previewHeaders, 'Content-Type': draftImage ? requestUrl.pathname.endsWith('.jpg') ? 'image/jpeg' : 'image/png' : 'application/json' }); res.end(data); return
           }
         }
         const chunks: Buffer[] = []; let length = 0
